@@ -1,0 +1,211 @@
+{
+  "image": "palette-native.png",
+  "reference_image": "mesh-native.png",
+  "resolution": [
+    1600,
+    900
+  ],
+  "palette_source": "scene.json.class_colors",
+  "class_names": [
+    "empty",
+    "road",
+    "ground",
+    "building",
+    "vegetation",
+    "water",
+    "infrastructure",
+    "vehicle",
+    "pole",
+    "barrier",
+    "other"
+  ],
+  "class_colors": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      128,
+      64,
+      128
+    ],
+    [
+      152,
+      251,
+      152
+    ],
+    [
+      70,
+      70,
+      70
+    ],
+    [
+      107,
+      142,
+      35
+    ],
+    [
+      45,
+      60,
+      150
+    ],
+    [
+      150,
+      100,
+      100
+    ],
+    [
+      0,
+      0,
+      142
+    ],
+    [
+      153,
+      153,
+      153
+    ],
+    [
+      102,
+      102,
+      156
+    ],
+    [
+      110,
+      190,
+      160
+    ]
+  ],
+  "source_raster_cache": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/native_raster/3dfb58bc7e99b8512e83.pt",
+  "source_raster_sha256": "cb54ae67010e5d3f1a9b635d7697a8211b7bfe098ace5a5b9378c0db7bd5527b",
+  "raster_fingerprint": {
+    "region": [
+      639.55078125,
+      568.26171875,
+      923.828125,
+      884.5703125
+    ],
+    "camera": {
+      "position_m": [
+        567.8318438955955,
+        430.0826612075601,
+        698.4012302904856
+      ],
+      "target_m": [
+        13.27462627418344,
+        72.48602003734725,
+        16.454697981165612
+      ],
+      "vertical_span_m": 282.4717461548837,
+      "aspect": 1.7777777777777777
+    },
+    "resolution": [
+      3200,
+      1800
+    ],
+    "source_mtime": 1796762843807376572,
+    "labels_mtime": 1796807134962302264
+  },
+  "reference_image_sha256": "7dfb5dfc367383023943518be3de0c5360df5f2efa05d51cbc25406e6b9bb1d8",
+  "image_sha256": "9143e7dce0cde4c47d227520cf6c7461e719785c49fecd82420b1252ed90f2e1",
+  "layout_image_sha256": "be51018c6b1089bb315c1961319bd1f7f95c587bffee814ea93eccd7f6a2d35d",
+  "camera": {
+    "position_m": [
+      567.8318438955955,
+      430.0826612075601,
+      698.4012302904856
+    ],
+    "target_m": [
+      13.27462627418344,
+      72.48602003734725,
+      16.454697981165612
+    ],
+    "vertical_span_m": 282.4717461548837,
+    "aspect": 1.7777777777777777
+  },
+  "region": [
+    639.55078125,
+    568.26171875,
+    923.828125,
+    884.5703125
+  ],
+  "source_faces": 116062203,
+  "source_label_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "layout_exact_palette_colors": 8,
+  "source_raster_resolution": [
+    3200,
+    1800
+  ],
+  "supersample": 2,
+  "processing": "Exact saved semantic class IDs → original sRGB palette; same vertical flip and Lanczos downsample as native render.",
+  "shading": false,
+  "cast_shadows": false,
+  "tone_mapping": false,
+  "rgb_to_label_matching": false,
+  "geometry_changed": false,
+  "camera_changed": false,
+  "alpha_changed": false,
+  "alpha_mismatched_pixels": 0,
+  "exact_palette_interior_pixels": 456933,
+  "interior_palette_mismatches": 0,
+  "edge_colors": "Original supersampling geometry with antialiased class-boundary colors; no label reassignment.",
+  "new_mesh_rasterization": false,
+  "new_model_inference": false,
+  "gpu_allocated": false,
+  "edge_overlay": {
+    "image": "palette-native-edges.png",
+    "opacity": 1.0,
+    "alpha_baked": true,
+    "max_alpha": 0.34901960784313724,
+    "color_rgb": [
+      24,
+      24,
+      28
+    ],
+    "resolution": [
+      1600,
+      900
+    ],
+    "line_width_display_pixels": 1,
+    "label": 3,
+    "class_name": "building",
+    "normal_angle_threshold_degrees": 45,
+    "normal_support": "3x3 median plane support, raw and supported cross-edge angle at least45degrees",
+    "minimum_depth_gap_m": 2.0,
+    "minimum_tangent_plane_residual_m": 1.0,
+    "normal_candidate_pairs": 8331,
+    "depth_candidate_pairs": 8148,
+    "edge_pixels": 7174,
+    "building_interior_pixels": 423411,
+    "building_interior_fraction": 0.016943348188875586,
+    "minimum_component_extent_pixels": 9,
+    "triangle_wireframe": false,
+    "thinning": "Zhang-Suen",
+    "source_raster_cache": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/native_raster/3dfb58bc7e99b8512e83.pt",
+    "source_attributes": [
+      "normals",
+      "depth",
+      "labels"
+    ],
+    "geometry_changed": false,
+    "camera_changed": false,
+    "alpha_changed": false,
+    "non_edge_rgb_changed_pixels": 0,
+    "new_mesh_rasterization": false,
+    "gpu_allocated": false,
+    "preview_image": "palette-native-edges-preview.png",
+    "image_sha256": "46b86226e1f267ebd1e5c4bb75334a3a267aef900596f13160edeba3f89b1b62"
+  }
+}

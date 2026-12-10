@@ -1,0 +1,30 @@
+{
+  "source": "/data2/jinhk/citygen/publication/project_page/dist/assets/teaser.mp4",
+  "frames_checked": 3060,
+  "analysis_resolution": [
+    160,
+    90
+  ],
+  "edge_order": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+  ],
+  "maximum_outer_edge_black_fraction": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "persistent_black_rows": [],
+  "persistent_black_columns": [],
+  "crop_xyxy": [
+    0,
+    0,
+    1280,
+    720
+  ],
+  "crop_applied": false,
+  "note": "No persistent encoded black margin. Preserve image content; remove dark CSS background/border instead."
+}

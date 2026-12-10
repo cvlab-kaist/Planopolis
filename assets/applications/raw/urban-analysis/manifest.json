@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "tokyo_base",
+      "label": "Before",
+      "analysis": {
+        "source": "/data/sangoh/uwm/work/downstream_urban/analysis/tokyo_base.npz",
+        "file": "assets/applications/raw/urban-analysis/tokyo_base/analysis.npz",
+        "sha256": "48a1008ddd41c60b315101dc743afab336539cd807fa20cdbb82f33c30ca1d9c",
+        "byte_identical": true
+      },
+      "renders": [
+        {
+          "id": "obl_winter10.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/obl_winter10.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/obl_winter10.0.png",
+          "sha256": "0ef9ffdc7c21b484e366d8b891653364f693f969d376f32a2ea6d39c5406805e",
+          "byte_identical": true
+        },
+        {
+          "id": "obl_winter12.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/obl_winter12.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/obl_winter12.0.png",
+          "sha256": "8cdd3005ab9cfe20f222fe3cd8e5f8b91b9dda88cb05a6dc72de17c53b9a2b1c",
+          "byte_identical": true
+        },
+        {
+          "id": "obl_winter14.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/obl_winter14.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/obl_winter14.0.png",
+          "sha256": "927bc483dfe23ee2ea7b4d88ada629cfa2fd90950a7b2cd6f832ba10ae49125d",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter10.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/top_winter10.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/top_winter10.0.png",
+          "sha256": "9a2af0e7e78744ea5699d68ad3a5d72556612a176d32e62fdeb736b6a8e4f9bd",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter12.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/top_winter12.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/top_winter12.0.png",
+          "sha256": "b94aebdf6f10be94ccb9000d6ca8988b5854e7a5c7fd131d4466ddb1c244d28f",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter14.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_base/top_winter14.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_base/top_winter14.0.png",
+          "sha256": "38443aa21fb241771581fcdbe0285c685831557c82f39d7cc9d1493de60c5520",
+          "byte_identical": true
+        }
+      ],
+      "native_generation": {
+        "mesh_raw.ply": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_base/mesh_raw.ply",
+        "mesh_seg.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_base/mesh_seg.npz",
+        "scene.json": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_base/scene.json",
+        "voxels.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_base/voxels.npz",
+        "slat.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_base/slat.npz"
+      },
+      "generation_size_bytes": {
+        "mesh_raw.ply": 1127623845,
+        "mesh_seg.npz": 15147978,
+        "scene.json": 12952,
+        "voxels.npz": 49851,
+        "slat.npz": 6412727
+      },
+      "sun_hours_preview": {
+        "file": "assets/applications/raw/urban-analysis/tokyo_base/sun_hours.png",
+        "source": "analysis.npz",
+        "field": "sun_winter",
+        "range": [
+          0,
+          8
+        ],
+        "colormap": "magma",
+        "dimensions": [
+          665,
+          665
+        ],
+        "unannotated": true,
+        "derived_visualization": true
+      },
+      "svf_preview": {
+        "file": "assets/applications/raw/urban-analysis/tokyo_base/sky_view_factor.png",
+        "source": "analysis.npz",
+        "field": "svf",
+        "range": [
+          0,
+          1
+        ],
+        "colormap": "viridis",
+        "dimensions": [
+          332,
+          332
+        ],
+        "unannotated": true,
+        "derived_visualization": true
+      },
+      "analysis_fields": {
+        "lat": {
+          "shape": [],
+          "dtype": "float64"
+        },
+        "label": {
+          "shape": [
+            665,
+            665
+          ],
+          "dtype": "int8"
+        },
+        "z": {
+          "shape": [
+            665,
+            665
+          ],
+          "dtype": "float32"
+        },
+        "hours": {
+          "shape": [
+            49
+          ],
+          "dtype": "float64"
+        },
+        "sun_winter": {
+          "shape": [
+            49,
+            665,
+            84
+          ],
+          "dtype": "uint8"
+        },
+        "sunvec_winter": {
+          "shape": [
+            49,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "sun_equinox": {
+          "shape": [
+            49,
+            665,
+            84
+          ],
+          "dtype": "uint8"
+        },
+        "sunvec_equinox": {
+          "shape": [
+            49,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "svf": {
+          "shape": [
+            332,
+            332
+          ],
+          "dtype": "float32"
+        },
+        "label4": {
+          "shape": [
+            332,
+            332
+          ],
+          "dtype": "int8"
+        },
+        "sec": {
+          "shape": [],
+          "dtype": "float64"
+        }
+      },
+      "hours_local_solar": [
+        8.0,
+        8.166666666666666,
+        8.333333333333332,
+        8.499999999999998,
+        8.666666666666664,
+        8.83333333333333,
+        8.999999999999996,
+        9.166666666666663,
+        9.333333333333329,
+        9.499999999999995,
+        9.66666666666666,
+        9.833333333333327,
+        9.999999999999993,
+        10.166666666666659,
+        10.333333333333325,
+        10.499999999999991,
+        10.666666666666657,
+        10.833333333333323,
+        10.99999999999999,
+        11.166666666666655,
+        11.333333333333321,
+        11.499999999999988,
+        11.666666666666654,
+        11.83333333333332,
+        11.999999999999986,
+        12.166666666666652,
+        12.333333333333318,
+        12.499999999999984,
+        12.66666666666665,
+        12.833333333333316,
+        12.999999999999982,
+        13.166666666666648,
+        13.333333333333314,
+        13.49999999999998,
+        13.666666666666647,
+        13.833333333333313,
+        13.999999999999979,
+        14.166666666666645,
+        14.33333333333331,
+        14.499999999999977,
+        14.666666666666643,
+        14.833333333333309,
+        14.999999999999975,
+        15.166666666666641,
+        15.333333333333307,
+        15.499999999999973,
+        15.66666666666664,
+        15.833333333333306,
+        15.999999999999972
+      ]
+    },
+    {
+      "id": "tokyo_park",
+      "label": "After",
+      "analysis": {
+        "source": "/data/sangoh/uwm/work/downstream_urban/analysis/tokyo_park.npz",
+        "file": "assets/applications/raw/urban-analysis/tokyo_park/analysis.npz",
+        "sha256": "4e95682d278e59991a20dcebfb21c02f32a91d8f917ffced3ecc3763ce1293fe",
+        "byte_identical": true
+      },
+      "renders": [
+        {
+          "id": "obl_winter10.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/obl_winter10.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/obl_winter10.0.png",
+          "sha256": "dbc18b103852786e50a00c20fa0b5a6985edeac82f99bf25e206ed00532c1d0d",
+          "byte_identical": true
+        },
+        {
+          "id": "obl_winter12.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/obl_winter12.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/obl_winter12.0.png",
+          "sha256": "e47d16b3e62c46333ee9abba345e4c79ee97ae9461fc3f241578e65f18863544",
+          "byte_identical": true
+        },
+        {
+          "id": "obl_winter14.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/obl_winter14.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/obl_winter14.0.png",
+          "sha256": "e64630827a54db3db945394c213b92a841b9aa5cc61c884093b8ce3878a87132",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter10.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/top_winter10.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/top_winter10.0.png",
+          "sha256": "83f895af0ad0a35c09f534d4d98b2cc80fa5744697099f29c95e715b88938141",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter12.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/top_winter12.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/top_winter12.0.png",
+          "sha256": "6a0e6199e8093364f8f440e89ab4f7bb465a5c3ad037a4a81a88c8de144a478b",
+          "byte_identical": true
+        },
+        {
+          "id": "top_winter14.0",
+          "source": "/data/sangoh/uwm/work/downstream_urban/renders/tokyo_park/top_winter14.0.png",
+          "file": "assets/applications/raw/urban-analysis/tokyo_park/top_winter14.0.png",
+          "sha256": "dc5441367de8ac0662bded8765cb7343061881bbd3e958d246e72df4d6dc8208",
+          "byte_identical": true
+        }
+      ],
+      "native_generation": {
+        "mesh_raw.ply": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_park/mesh_raw.ply",
+        "mesh_seg.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_park/mesh_seg.npz",
+        "scene.json": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_park/scene.json",
+        "voxels.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_park/voxels.npz",
+        "slat.npz": "/data/sangoh/uwm/work/downstream_urban/gen/tokyo_park/slat.npz"
+      },
+      "generation_size_bytes": {
+        "mesh_raw.ply": 1065853792,
+        "mesh_seg.npz": 15788984,
+        "scene.json": 12918,
+        "voxels.npz": 48910,
+        "slat.npz": 5930999
+      },
+      "sun_hours_preview": {
+        "file": "assets/applications/raw/urban-analysis/tokyo_park/sun_hours.png",
+        "source": "analysis.npz",
+        "field": "sun_winter",
+        "range": [
+          0,
+          8
+        ],
+        "colormap": "magma",
+        "dimensions": [
+          665,
+          665
+        ],
+        "unannotated": true,
+        "derived_visualization": true
+      },
+      "svf_preview": {
+        "file": "assets/applications/raw/urban-analysis/tokyo_park/sky_view_factor.png",
+        "source": "analysis.npz",
+        "field": "svf",
+        "range": [
+          0,
+          1
+        ],
+        "colormap": "viridis",
+        "dimensions": [
+          332,
+          332
+        ],
+        "unannotated": true,
+        "derived_visualization": true
+      },
+      "analysis_fields": {
+        "lat": {
+          "shape": [],
+          "dtype": "float64"
+        },
+        "label": {
+          "shape": [
+            665,
+            665
+          ],
+          "dtype": "int8"
+        },
+        "z": {
+          "shape": [
+            665,
+            665
+          ],
+          "dtype": "float32"
+        },
+        "hours": {
+          "shape": [
+            49
+          ],
+          "dtype": "float64"
+        },
+        "sun_winter": {
+          "shape": [
+            49,
+            665,
+            84
+          ],
+          "dtype": "uint8"
+        },
+        "sunvec_winter": {
+          "shape": [
+            49,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "sun_equinox": {
+          "shape": [
+            49,
+            665,
+            84
+          ],
+          "dtype": "uint8"
+        },
+        "sunvec_equinox": {
+          "shape": [
+            49,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "svf": {
+          "shape": [
+            332,
+            332
+          ],
+          "dtype": "float32"
+        },
+        "label4": {
+          "shape": [
+            332,
+            332
+          ],
+          "dtype": "int8"
+        },
+        "sec": {
+          "shape": [],
+          "dtype": "float64"
+        }
+      },
+      "hours_local_solar": [
+        8.0,
+        8.166666666666666,
+        8.333333333333332,
+        8.499999999999998,
+        8.666666666666664,
+        8.83333333333333,
+        8.999999999999996,
+        9.166666666666663,
+        9.333333333333329,
+        9.499999999999995,
+        9.66666666666666,
+        9.833333333333327,
+        9.999999999999993,
+        10.166666666666659,
+        10.333333333333325,
+        10.499999999999991,
+        10.666666666666657,
+        10.833333333333323,
+        10.99999999999999,
+        11.166666666666655,
+        11.333333333333321,
+        11.499999999999988,
+        11.666666666666654,
+        11.83333333333332,
+        11.999999999999986,
+        12.166666666666652,
+        12.333333333333318,
+        12.499999999999984,
+        12.66666666666665,
+        12.833333333333316,
+        12.999999999999982,
+        13.166666666666648,
+        13.333333333333314,
+        13.49999999999998,
+        13.666666666666647,
+        13.833333333333313,
+        13.999999999999979,
+        14.166666666666645,
+        14.33333333333331,
+        14.499999999999977,
+        14.666666666666643,
+        14.833333333333309,
+        14.999999999999975,
+        15.166666666666641,
+        15.333333333333307,
+        15.499999999999973,
+        15.66666666666664,
+        15.833333333333306,
+        15.999999999999972
+      ]
+    }
+  ],
+  "raw_video_available": false,
+  "note": "Raw outputs are original generated meshes, original renderer stills, and original analysis arrays. Heatmap PNGs are new unannotated visualizations of the saved numeric results, not model-generated video.",
+  "render_palette": "Original stored renderer palette, copied unchanged.",
+  "analysis_scope": "Winter-solstice 08:00\u201316:00 local solar time; sun maps include all visible surfaces. Sky-view factor is a 0\u20131 fraction.",
+  "edited_analysis_scope": "After-analysis uses the edited region plus a 6 m margin spliced into the baseline; native_generation points to the full model generation. Do not assume these are identical meshes.",
+  "edit_mask": {
+    "source": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/edit_mask.npy",
+    "file": "assets/applications/raw/urban-analysis/edit_mask.npy",
+    "sha256": "0733f03b01708d1772eaf00b69fe240e60753d282eaad0a0ba159723e4208a24",
+    "byte_identical": true
+  },
+  "no_new_model_inference": true,
+  "no_new_3d_render": true
+}

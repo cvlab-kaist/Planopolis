@@ -1,0 +1,70 @@
+{
+  "source": "/data/sangoh/uwm/final_qual/teaser_city/layout_maps_v19b",
+  "canvas": "/data/sangoh/uwm/datasets/teaser_city_v19_b",
+  "maps": {
+    "canvas": "/data/sangoh/uwm/datasets/teaser_city_v19_b",
+    "semantic_rgb": {
+      "palette": {
+        "empty": "#FFFFFF",
+        "road": "#804080",
+        "ground": "#98FB98",
+        "building": "#464646",
+        "vegetation": "#6B8E23",
+        "water": "#2D3C96",
+        "infrastructure": "#966464",
+        "vehicle": "#00008E",
+        "pole": "#999999",
+        "barrier": "#66669C",
+        "other": "#6EBEA0"
+      },
+      "source": "/home/cvlab19/project/sangoh/uwm/workspace/GenRecon_custom/data_toolkit_city/adapters/mix3_v2_labels.json"
+    },
+    "height_gray": {
+      "colormap": "grayscale, black = ground, white = vmax (linear)",
+      "value": "height above ground level",
+      "ground_level_m": 0.15000000596046448,
+      "vmin_m": 0.0,
+      "vmax_m": 136.85000610351562,
+      "vmax_rule": "99.5th percentile",
+      "max_m": 229.78582763671875
+    },
+    "size_px": [
+      10240,
+      10240
+    ],
+    "px_m": 0.09765625,
+    "orientation": "row 0 = north (+y) edge, col 0 = west (x 0)",
+    "class_pixels": {
+      "road": 16539588,
+      "ground": 55244195,
+      "building": 25198707,
+      "vegetation": 2354645,
+      "water": 1280566,
+      "infrastructure": 3943460,
+      "pole": 30302,
+      "barrier": 262076,
+      "other": 4061
+    }
+  },
+  "source_dimensions": [
+    10240,
+    10240
+  ],
+  "extent_m": [
+    1000.0,
+    1000.0
+  ],
+  "display_extent_km": [
+    1.0,
+    1.0
+  ],
+  "resize": {
+    "semantic": "NEAREST 640",
+    "height": "BOX 640"
+  },
+  "source_sha256": {
+    "semantic_rgb.png": "0419e4fcd396a8141bc8a017860a69d09fd76b2d70e7df932a1e3795c6c26f62",
+    "height_gray.png": "74849c4f05cee583650daac2dda8b0301f233880f476cf64daf3c074e48f4aac"
+  },
+  "source_originals_modified": false
+}

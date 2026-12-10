@@ -1,0 +1,13 @@
+{
+  "generated_voxels": 34540,
+  "condition_voxels": 11788,
+  "surface_tiles": 55776,
+  "seed_voxels": 9384,
+  "drop_range_m": [
+    0.0,
+    175.0
+  ],
+  "fill_order": "Per-XY-column downward reveal from max(observed top, result top); existing final occupancy only",
+  "upward_growth_columns": 0,
+  "condition_handoff": "Nearest generated voxel reaches full size before condition cell shrinks"
+}

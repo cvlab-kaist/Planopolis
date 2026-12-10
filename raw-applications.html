@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Planopolis — Raw application outputs</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="raw-shadow-viewer.css"><script type="module" src="raw-shadow-viewer.js"></script>
+<style>
+.raw-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:26px;border-bottom:1px solid var(--line)}
+.raw-main{padding-top:38px;padding-bottom:70px}.raw-main h1{font-size:40px;font-weight:500;letter-spacing:-1.3px;line-height:1.2}.raw-main h2{font-size:31px;letter-spacing:-1px}.raw-main h3{font-size:21px;margin-bottom:17px}.raw-main p{color:var(--muted);max-width:970px;margin-top:13px;font-size:16px}.raw-section{margin-top:57px}.raw-video-row{margin-top:30px}.raw-video-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px}.raw-video-grid video{width:100%;height:auto;aspect-ratio:16/9;background:#fff;border:0;border-radius:8px}.raw-video-grid figcaption{padding-top:8px;text-align:center;font-size:16px;color:var(--ink);font-style:italic;font-synthesis:style}.raw-compare,.raw-sensors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px;margin-top:22px}.raw-sensors{grid-template-columns:repeat(3,minmax(0,1fr))}.raw-compare img,.raw-sensors img{width:100%;height:auto;background:#fff;border-radius:7px}.raw-sensors img{aspect-ratio:16/9;object-fit:contain}.raw-compare figcaption,.raw-sensors figcaption{padding-top:10px;font-size:15px;text-align:center}.raw-analysis-row{margin-top:35px}.raw-links{display:flex;gap:11px;flex-wrap:wrap;margin-top:22px}.raw-links .button{font-size:14px}.raw-note{padding:17px 20px;background:var(--soft);border:1px solid var(--line);border-radius:10px}.raw-status{padding-block:25px;color:var(--muted)}
+@media(max-width:900px){.raw-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.raw-sensors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.raw-main h1{font-size:32px}.raw-header{flex-wrap:wrap}.raw-compare{grid-template-columns:1fr}.raw-video-grid{gap:19px 13px}.raw-video-grid figcaption{font-size:15px}.raw-sensors{grid-template-columns:1fr}.raw-links .button{padding:8px 13px}.raw-main h2{font-size:28px}}
+</style>
+</head>
+<body>
+<header class="shell raw-header"><a class="brand" href="./">Plan<span class="purple">opolis</span></a><a class="button button-light" href="./">Project page</a></header>
+<main class="shell raw-main"><h1>Raw application outputs</h1><p>Native driving videos, original renderer stills, and saved analysis arrays.</p><div class="raw-links"><a class="button button-light" href="#sun-shadow">Shadow playback</a><a class="button button-light" href="#driving-sensor-browser">All sensor frames</a></div><div id="raw-status" class="raw-status" role="status">Loading outputs…</div>
+<section class="raw-section" aria-labelledby="driving-title"><h2 id="driving-title">Driving appearance</h2><p>Twelve native outputs: four styles × three consecutive clips. Each clip has 81 frames at 768 × 432 and 16 fps. The files are copied byte-for-byte from the model outputs.</p><div class="raw-links"><a class="button button-light" href="assets/applications/raw/driving/manifest.json">Video source manifest</a></div><div id="raw-driving"></div><div class="raw-analysis-row" id="driving-sensor-browser"><h3>Rendered sensor sequence</h3><p>All 243 steps are available. RGB clip c, frame i corresponds to global sensor frame 81 × c + i.</p><div class="sensor-timebar"><input id="sensor-frame" class="raw-time-range" type="range" min="0" max="242" step="1" value="175" disabled aria-label="Global driving sensor frame"><output id="sensor-frame-time">Frame 175</output></div><p class="sensor-frame-caption" id="sensor-frame-caption"></p><div id="raw-sensors" class="raw-sensors"></div></div></section>
+<section class="raw-section" aria-labelledby="urban-title"><h2 id="urban-title">Sun-hour analysis</h2><p>Tokyo building-to-park comparison. The raw outputs are generated meshes, saved numeric arrays, and renderer stills. No standalone raw sun-hour video was saved. The time-controlled maps below visualize the saved sun/shadow states; a full 3D shadow movie would require rendering more sun positions.</p><p class="raw-note">The render PNGs below are unchanged original files. Sun-hour and sky-view images are unannotated visualizations exported directly from the saved arrays. The source manifest records native mesh paths and the controlled edit used by the analysis.</p><div class="raw-links"><a class="button button-light" href="assets/applications/raw/urban-analysis/manifest.json">Analysis source manifest</a><a class="button button-light" href="assets/applications/raw/urban-analysis/tokyo_base/analysis.npz" download>Before: raw NPZ</a><a class="button button-light" href="assets/applications/raw/urban-analysis/tokyo_park/analysis.npz" download>After: raw NPZ</a></div><div id="sun-shadow" class="shadow-viewer"><p role="status">Loading saved shadow samples…</p></div><div id="raw-urban"></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+function heading(text){const h=document.createElement('h3');h.textContent=text;return h;}
+function imageFigure(src,caption,width,height){const f=document.createElement('figure'),i=document.createElement('img'),c=document.createElement('figcaption');i.src=src;i.alt=caption;i.loading='lazy';i.width=width;i.height=height;c.textContent=caption;f.append(i,c);return f;}
+async function load(){
+ const [driving,urban]=await Promise.all(['driving','urban-analysis'].map(async name=>{const r=await fetch('assets/applications/raw/'+name+'/manifest.json');if(!r.ok)throw Error('Could not load '+name);return r.json();}));
+ for(let clipIndex=0;clipIndex<3;clipIndex++){
+  const row=document.createElement('div');row.className='raw-video-row';row.dataset.clipIndex=clipIndex;row.append(heading('Clip '+String(clipIndex).padStart(2,'0')));
+  const grid=document.createElement('div');grid.className='raw-video-grid';
+  for(const style of driving.styles){
+   const clip=driving.clips.find(c=>c.clip_index===clipIndex&&c.style===style.id);const f=document.createElement('figure'),v=document.createElement('video'),caption=document.createElement('figcaption');
+   v.src=clip.video;v.poster=clip.turn_poster||clip.poster;v.controls=true;v.muted=true;v.playsInline=true;v.loop=true;v.preload='none';v.width=clip.width;v.height=clip.height;v.setAttribute('aria-label',style.label+' native output, clip '+clipIndex);caption.textContent='"'+style.label+'"';f.append(v,caption);grid.append(f);
+  }
+  row.append(grid);$('#raw-driving').append(row);
+ }
+ let sensorVersion=0;
+ async function showSensorFrame(frame){
+  const version=++sensorVersion,seqs=driving.sensor_sequences;
+  if(!seqs){for(const sensor of driving.sensors)$('#raw-sensors').append(imageFigure(sensor.image,sensor.label,sensor.width,sensor.height));return;}
+  const loaded=await Promise.all(seqs.map(seq=>new Promise((resolve,reject)=>{const image=new Image();image.onload=()=>resolve({seq,image});image.onerror=()=>reject(Error('Sensor frame '+frame+' unavailable'));image.src=seq.path_template.replace('{frame}',String(frame).padStart(seq.filename_digits||5,'0'));})));
+  if(version!==sensorVersion)return;
+  const figures=loaded.map(({seq,image})=>{const figure=document.createElement('figure'),caption=document.createElement('figcaption');image.width=seq.width;image.height=seq.height;image.alt=seq.label+' frame '+frame;caption.textContent=seq.label;figure.append(image,caption);return figure;});
+  $('#raw-sensors').replaceChildren(...figures);$('#raw-sensors').dataset.globalFrame=String(frame);
+  $('#sensor-frame').value=String(frame);$('#sensor-frame').style.setProperty('--played',(100*frame/242)+'%');$('#sensor-frame-time').textContent='Frame '+frame+' / 242';
+  const clip=Math.floor(frame/81),local=frame%81;$('#sensor-frame-caption').textContent='Time '+(frame/16).toFixed(4)+' s · RGB clip '+String(clip).padStart(2,'0')+', local frame '+local;
+ }
+ $('#sensor-frame').disabled=!driving.sensor_sequences;
+ $('#sensor-frame').addEventListener('input',e=>showSensorFrame(Number(e.target.value)).catch(error=>{$('#sensor-frame-caption').textContent=error.message;}));
+ await showSensorFrame(175);
+ for(const [title,field] of [['Original renderer output, winter noon','render'],['Direct sun hours, winter solstice (0–8 hours)','sun_hours_preview'],['Sky-view factor (0–1)','svf_preview']]){
+  const row=document.createElement('div');row.className='raw-analysis-row';row.append(heading(title));const grid=document.createElement('div');grid.className='raw-compare';
+  for(const sample of urban.cases){const image=field==='render'?sample.renders.find(r=>r.id==='obl_winter12.0'):sample[field];const size=field==='render'?[1400,1050]:image.dimensions;grid.append(imageFigure(image.file,sample.label,size[0],size[1]));}
+  row.append(grid);$('#raw-urban').append(row);
+ }
+ $('#raw-status').hidden=true;
+}
+load().catch(error=>{$('#raw-status').textContent=error.message;});
+</script>
+</body></html>

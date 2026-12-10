@@ -1,0 +1,263 @@
+{
+  "image": "shaded-native.png",
+  "preview_image": "shaded-native-preview.png",
+  "contact_image": "shaded-native-contact.png",
+  "resolution": [
+    1600,
+    900
+  ],
+  "region": [
+    639.55078125,
+    568.26171875,
+    923.828125,
+    884.5703125
+  ],
+  "camera": {
+    "position_m": [
+      567.8318438955955,
+      430.0826612075601,
+      698.4012302904856
+    ],
+    "target_m": [
+      13.27462627418344,
+      72.48602003734725,
+      16.454697981165612
+    ],
+    "vertical_span_m": 282.4717461548837,
+    "aspect": 1.7777777777777777
+  },
+  "class_names": [
+    "empty",
+    "road",
+    "ground",
+    "building",
+    "vegetation",
+    "water",
+    "infrastructure",
+    "vehicle",
+    "pole",
+    "barrier",
+    "other"
+  ],
+  "class_colors": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      128,
+      64,
+      128
+    ],
+    [
+      152,
+      251,
+      152
+    ],
+    [
+      70,
+      70,
+      70
+    ],
+    [
+      107,
+      142,
+      35
+    ],
+    [
+      45,
+      60,
+      150
+    ],
+    [
+      150,
+      100,
+      100
+    ],
+    [
+      0,
+      0,
+      142
+    ],
+    [
+      153,
+      153,
+      153
+    ],
+    [
+      102,
+      102,
+      156
+    ],
+    [
+      110,
+      190,
+      160
+    ]
+  ],
+  "source_faces": 116062203,
+  "raster_fingerprint": {
+    "region": [
+      639.55078125,
+      568.26171875,
+      923.828125,
+      884.5703125
+    ],
+    "camera": {
+      "position_m": [
+        567.8318438955955,
+        430.0826612075601,
+        698.4012302904856
+      ],
+      "target_m": [
+        13.27462627418344,
+        72.48602003734725,
+        16.454697981165612
+      ],
+      "vertical_span_m": 282.4717461548837,
+      "aspect": 1.7777777777777777
+    },
+    "resolution": [
+      3200,
+      1800
+    ],
+    "source_mtime": 1796762843807376572,
+    "labels_mtime": 1796807134962302264
+  },
+  "source_raster_cache": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/native_raster/3dfb58bc7e99b8512e83.pt",
+  "source_raster_sha256": "cb54ae67010e5d3f1a9b635d7697a8211b7bfe098ace5a5b9378c0db7bd5527b",
+  "source_raster_resolution": [
+    3200,
+    1800
+  ],
+  "supersample": 2,
+  "shading": true,
+  "cast_shadows": true,
+  "tone_mapping": false,
+  "colored_light_tint": false,
+  "semantic_relabeling": false,
+  "color_processing": "Original encoded sRGB class palette multiplied by one neutral scalar per pixel; no tone mapping or extra gamma.",
+  "lighting": {
+    "ambient": 0.5,
+    "diffuse": 0.45,
+    "fill": 0.05,
+    "maximum_multiplier": 1.0,
+    "sun_direction": [
+      -0.406390517950058,
+      0.8183480501174927,
+      0.406390517950058
+    ],
+    "fill_direction": [
+      0.51787269115448,
+      0.4637666344642639,
+      -0.7188382148742676
+    ]
+  },
+  "shadow_parameters": {
+    "source": "Original saved sun depth map, not a new rasterization",
+    "light_position_three_m": [
+      -230.9052734375,
+      464.9736328125,
+      230.9052734375
+    ],
+    "light_target_three_m": [
+      0,
+      0,
+      0
+    ],
+    "light_matrix": [
+      [
+        0.0014422558613969361,
+        0.0,
+        0.0014422558613969361,
+        2.517393031585893e-17
+      ],
+      [
+        0.001180267240019561,
+        0.0011722382111758903,
+        -0.001180267240019561,
+        9.84106801787816e-17
+      ],
+      [
+        0.00042848953005214237,
+        -0.0008628487796940402,
+        -0.00042848953005214237,
+        -0.4019714628950959
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "shadow_map_resolution": [
+      2048,
+      2048
+    ],
+    "ortho_span_m": 980.556640625,
+    "near_m": 1.0,
+    "far_m": 1897.8515625,
+    "receiver_normal_offset_m": 0.25,
+    "depth_bias_ndc": 0.0016,
+    "filter": "3x3 nine-tap bilinear PCF, align_corners=False, border padding"
+  },
+  "statistics": {
+    "valid_native_pixels": 2169066,
+    "shadowed_native_pixels": 881860,
+    "shadowed_fraction": 0.4065620870918635,
+    "mean_sun_visibility": 0.5825317948629732,
+    "intensity_min": 0.5,
+    "intensity_max": 0.9499080181121826,
+    "intensity_mean": 0.6457599886976843,
+    "class_visible_pixels": [
+      1,
+      82453,
+      219516,
+      1825497,
+      23022,
+      3,
+      13144,
+      10,
+      1597,
+      2490,
+      1333
+    ],
+    "class_shadowed_pixels": [
+      0,
+      26879,
+      72232,
+      761216,
+      6707,
+      0,
+      12975,
+      5,
+      319,
+      885,
+      642
+    ]
+  },
+  "comparison": {
+    "palette_native": "palette-native.png",
+    "original_lit_native": "mesh-native.png",
+    "original_lit_tone_mapping_removed": true,
+    "original_lit_color_tint_removed": true,
+    "alpha_identical_to_palette_native": true
+  },
+  "validation": {
+    "alpha_mismatched_pixels": 0,
+    "geometry_changed": false,
+    "camera_changed": false,
+    "alpha_changed": false,
+    "palette_native_sha256_unchanged": "9143e7dce0cde4c47d227520cf6c7461e719785c49fecd82420b1252ed90f2e1",
+    "source_palette_sha256": "1d52b2b83062fff2333b193a9d8ead8e2c986f87306dfbe8a6da64d1ab1a96b1"
+  },
+  "image_sha256": "33a2604e64bdadb2e3779edd135da2b044ea7ba167ddaf8fdf57ef8f1fba8b65",
+  "new_model_inference": false,
+  "new_ray_casting": false,
+  "new_mesh_rasterization": false,
+  "gpu_allocated": false,
+  "cpu_chunk_rows": 96,
+  "elapsed_seconds": 1.21
+}

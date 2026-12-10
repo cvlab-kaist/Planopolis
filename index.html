@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#E97132"><meta name="robots" content="noindex,nofollow">
+  <title>Planopolis — From a Single Layout to a Realistic 3D Urban World</title>
+  <meta name="description" content="Layout-conditioned urban mesh generation with face semantics and text-controlled video appearance.">
+  <meta property="og:title" content="Planopolis"><meta property="og:description" content="From a Single Layout to a Realistic 3D Urban World"><meta property="og:image" content="assets/social-card.png"><meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav shell" aria-label="Main navigation">
+    <a class="brand" href="#overview" aria-label="Planopolis home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 10 14 3v21L2 31Z" fill="#E97132"/><path d="m17 8 13 7v13l-13-7Z" fill="#D86ECC"/><path d="m2 10 13 7 15-2-13-7Z" fill="#26232b"/></svg><span>Planopolis</span></a>
+    <div class="nav-links"><a href="#idea">Generation</a><a href="#cities">Meshes</a><a href="#appearance">Appearance</a><a href="#applications">Applications</a><a href="#research">Research</a><a href="#citation">BibTeX</a></div>
+  </nav></header>
+  <main id="main">
+    <section class="hero shell" id="overview" aria-labelledby="title">
+      <h1 id="title"><span class="orange">Plan</span><span class="purple">opolis</span></h1>
+      <p class="hero-subtitle">From a Single Layout to a Realistic 3D Urban World</p>
+      <div class="authors" aria-label="Authors">
+          <span>Sangoh Kim<sup>1</sup></span>
+          <span>Jinhyeok Choi<sup>1</sup></span>
+          <span>Soojong Jeon<sup>1</sup></span>
+          <span>Youngjin Shin<sup>1</sup></span>
+          <span>Yoonchan Kim<sup>2</sup></span><i class="author-break" aria-hidden="true"></i>
+          <span>Namwoo Kim<sup>1,3</sup></span>
+          <span>Donghyun Yoon<sup>1,3</sup></span>
+          <span>Yoonjin Yoon<sup>1,3</sup></span>
+          <span>Seungryong Kim<sup>1</sup></span>
+      </div>
+      <div class="affiliations"><span><sup>1</sup> KAIST AI</span><span><sup>2</sup> Yonsei University</span><span><sup>3</sup> KAIST Urban Institute</span></div>
+      <div class="hero-actions"><button class="button button-light button-soon" type="button" disabled aria-label="Paper, coming soon">Paper<span class="soon-tag" aria-hidden="true">Coming soon</span></button><button class="button button-light button-soon" type="button" disabled aria-label="Code, coming soon">Code<span class="soon-tag" aria-hidden="true">Coming soon</span></button><button class="button button-light" type="button" data-open-bibtex aria-haspopup="dialog">BibTeX</button></div>
+      <figure class="teaser"><div class="teaser-frame"><video id="teaser-video" muted loop playsinline preload="metadata" poster="assets/teaser-poster.webp" tabindex="0" aria-label="Planopolis teaser video. Click or press Space to pause."><source src="assets/teaser.mp4" type="video/mp4"></video></div><div class="teaser-controls"><div class="teaser-transport"><button id="teaser-play" type="button" aria-controls="teaser-video">Play</button><button id="teaser-replay" type="button" aria-controls="teaser-video" disabled>Replay</button></div><input id="teaser-timeline" type="range" min="0" max="0" step="0.1" value="0" disabled aria-label="Teaser video time"><output id="teaser-time" for="teaser-timeline">0:00 / 0:00</output></div></figure>
+      <div class="tldr-box"><span>TL;DR</span><p>Planopolis generates 3D urban meshes with face-level semantics from semantic and height layouts, then uses rendered depth and semantics to guide text-controlled video diffusion for realistic urban scene generation.</p></div>
+    </section>
+
+    <section class="idea shell section" id="idea" aria-labelledby="idea-title">
+      <div class="section-heading"><div><p class="eyebrow">Generation</p><h2 id="idea-title">Layout-to-mesh generation</h2></div><p class="section-summary">Semantic and height maps specify the observed surfaces. The model generates a semantic urban mesh.</p></div>
+      <div class="method-animation" id="method-animation" data-ready="false">
+        <div class="method-stage" aria-label="3D animation from layout inputs to generated semantic voxels and a mesh">
+          <img class="method-poster" src="assets/method/poster.png" alt="Generated semantic mesh from the neighborhood used in this animation" loading="lazy">
+          <canvas hidden aria-label="Layout-to-mesh animation shown from a fixed camera"></canvas>
+          <span id="method-loading" class="method-loading" role="status">Preparing the 3D view…</span>
+          <div class="method-input-labels"><span id="method-semantic-label" hidden class="method-map-label method-semantic-label">Semantic map</span><span id="method-height-label" hidden class="method-map-label method-height-label">Height map</span></div>
+        </div>
+        <div class="method-player">
+          <div class="method-phase-copy"><h3 id="method-phase-title">Layout inputs</h3><p id="method-phase-description">A semantic map specifies the city. A height map specifies the observed surface heights.</p></div>
+          <div class="method-transport"><button id="method-play" type="button">Play</button><button id="method-replay" type="button" disabled>Replay</button><span id="method-time">0:00 / 0:16</span></div>
+        </div>
+        <input id="method-timeline" class="method-progress application-timeline" type="range" min="0" max="1000" step="1" value="0" disabled aria-label="Animation time">
+      <ol class="method-steps" aria-label="Generation stages">
+        <li data-method-step="0" class="active"><button type="button" data-method-seek="0.04" aria-pressed="true"><span class="method-step-title"><span class="method-step-number">1</span> Layout inputs</span><span class="method-step-description">A semantic map defines surface classes. A height map defines their observed heights.</span></button></li>
+        <li data-method-step="1"><button type="button" data-method-seek="0.695" aria-pressed="false"><span class="method-step-title"><span class="method-step-number">2</span> Lifted conditions</span><span class="method-step-description">Height pixels rise first. Semantic pixels move to those heights, then become surface voxels.</span></button></li>
+        <li data-method-step="2"><button type="button" data-method-seek="0.865" aria-pressed="false"><span class="method-step-title"><span class="method-step-number">3</span> Semantic voxels</span><span class="method-step-description">The model generates the sparse structure and predicts voxel class probabilities.</span></button></li>
+        <li data-method-step="3"><button type="button" data-method-seek="1" aria-pressed="false"><span class="method-step-title"><span class="method-step-number">4</span> Semantic mesh</span><span class="method-step-description">Voxel semantics guide geometry generation. The mesh receives a label for each face.</span></button></li>
+      </ol>
+      </div>
+    </section>
+
+    <section class="shell section large-scene" id="large-scene" aria-labelledby="large-title">
+      <div class="section-heading"><div><p class="eyebrow">Scene scale</p><h2 id="large-title">Large-scale generation</h2></div><p class="section-summary">A continuous scene generated from a 1 km × 1 km layout. Geometry and face semantics share the same surfaces.</p></div>
+      <div class="large-scale-layout">
+        <div class="large-inputs" aria-label="Input layouts, each covering one square kilometre">
+          <figure class="metric-layout"><div class="metric-map"><img src="assets/large-layout-semantic.webp" alt="Semantic layout, covering 1 km by 1 km" width="640" height="640" loading="lazy"><span class="metric-edge metric-bottom">1 km</span><span class="metric-edge metric-left">1 km</span></div><figcaption>Semantic layout</figcaption></figure>
+          <figure class="metric-layout"><div class="metric-map"><img src="assets/large-layout-height.webp" alt="Height layout, covering 1 km by 1 km" width="640" height="640" loading="lazy"><span class="metric-edge metric-bottom">1 km</span><span class="metric-edge metric-left">1 km</span></div><figcaption>Height layout</figcaption></figure>
+        </div>
+      <figure class="world-figure">
+        <div class="world-comparison" id="world-comparison" style="--reveal:58%">
+          <div class="world-grid" aria-hidden="true"></div>
+          <img class="world-image" src="assets/city-geometry.webp" width="1800" height="1084" alt="A detailed generated city, including towers, streets, trees, and low-rise neighborhoods, shown as an untextured 3D mesh" fetchpriority="high">
+          <div class="semantic-layer" id="semantic-layer"><img class="world-image" src="assets/city-semantics.webp" width="1800" height="1084" alt="The same generated city with semantic labels attached to its mesh faces"></div>
+          <span class="image-label image-label-left"><span class="label-rule orange-bg"></span>Geometry</span>
+          <span class="image-label image-label-right"><span class="label-rule purple-bg"></span>Semantic mesh</span>
+          <div class="reveal-line" aria-hidden="true"><span class="reveal-grip"><svg viewBox="0 0 20 20"><path d="M7 5v10M12 5v10"/></svg></span></div>
+          <input id="reveal" class="reveal-input" type="range" min="0" max="100" value="58" aria-label="Reveal surface semantics on the generated city" aria-valuetext="42 percent surface semantics" aria-controls="semantic-layer" aria-describedby="reveal-help">
+        </div>
+        <figcaption><span>Generated mesh geometry and face semantics.</span><span id="reveal-help" class="drag-hint"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 3v12M11 3v12"/></svg>Drag to explore</span></figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="shell section cities" id="cities" aria-labelledby="cities-title">
+      <div class="section-heading"><div><p class="eyebrow">Generated meshes</p><h2 id="cities-title">Semantic mesh examples</h2></div></div>
+      <div class="orbit-toolbar"><button class="button button-light" id="orbit-toggle" type="button" disabled>Play rotation</button></div>
+      <div class="orbit-gallery" id="orbit-gallery"><video id="orbit-source" class="atlas-source" muted loop playsinline preload="none" aria-hidden="true"></video><div class="city-grid" id="city-grid"></div><p id="orbit-status" class="media-status" role="status">Preparing mesh examples…</p></div>
+    </section>
+
+    <section class="shell section appearance-section" id="appearance" aria-labelledby="appearance-title">
+      <div class="section-heading"><div><p class="eyebrow">Appearance</p><h2 id="appearance-title">Text-controlled video generation</h2></div><p class="section-summary">Rendered depth and semantic maps condition video generation. Text controls lighting, weather, and architectural style.</p></div>
+      <div class="media-toolbar"><button class="button button-light" id="appearance-toggle" type="button" disabled>Play videos</button></div>
+      <div class="atlas-gallery" id="appearance-gallery"><video id="appearance-source" class="atlas-source" muted loop playsinline preload="none" aria-hidden="true"></video><div class="appearance-scenes" id="appearance-scenes" aria-label="Three scenes with rendered inputs and generated styles"></div><p id="appearance-status" class="media-status" role="status">Preparing video examples…</p></div>
+    </section>
+
+    <section class="shell section applications-section" id="applications" aria-labelledby="applications-title">
+      <div class="section-heading"><h2 id="applications-title">Applications</h2></div>
+      <article class="application" id="driving" aria-labelledby="driving-title">
+        <div class="application-heading"><div><h3 id="driving-title">Driving scenarios</h3><p>A driving scenario on a generated city mesh, shown in three consecutive clips and four weather and lighting conditions. Semantic, depth, and LiDAR sensors share the same timeline.</p></div><button class="button button-light" id="driving-toggle" type="button" disabled>Play videos</button></div>
+        <div class="atlas-gallery" id="driving-gallery"><video id="driving-source" class="atlas-source" muted loop playsinline preload="none" aria-hidden="true"></video><div id="driving-scenes" class="driving-scenes" aria-label="Three consecutive driving clips, each with sensors and four generated appearances"></div><p id="driving-status" class="media-status" role="status">Preparing driving examples…</p></div>
+      </article>
+      <article class="application urban-application" id="urban-analysis" aria-labelledby="urban-title">
+        <div class="application-heading"><div><h3 id="urban-title">Layout editing and urban analysis</h3><p>Replace a building block with a park. Compare winter shadows, direct sun hours, and sky view factor before and after the edit.</p></div></div>
+        <div class="atlas-gallery" id="urban-gallery"><video id="urban-source" class="atlas-source" muted loop playsinline preload="none" aria-hidden="true"></video><div id="urban-cases" class="urban-cases" aria-label="Before and after layouts with winter semantic and shadow views"></div><p id="urban-status" class="media-status" role="status">Preparing urban analysis…</p></div>
+        <div class="urban-controls"><div class="teaser-transport"><button id="urban-toggle" type="button" disabled>Play</button><button id="urban-replay" type="button" disabled>Replay</button></div><input id="urban-timeline" class="application-timeline" type="range" min="0" max="48" value="0" step="1" disabled aria-label="Winter shadow time"><output id="urban-time" for="urban-timeline">08:00</output></div>
+        <p class="urban-time-caption">Winter solstice · local solar time</p>
+        <div id="urban-metrics" class="urban-metrics" aria-label="Changes on shared public space"></div>
+        <div id="urban-plots" class="urban-plots" aria-label="Direct sun hours and changes on shared public space"></div>
+        <p class="application-note">Changes are measured on shared public space: roads, ground, and vegetation.</p>
+      </article>
+    </section>
+
+    <section class="section research-content paper-section" id="research" aria-labelledby="research-title">
+      <div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">Paper</p><h2 id="research-title">Abstract</h2></div></div>
+      <div class="abstract-copy"><p>Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce <strong>Planopolis</strong>, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propose <strong>Cascaded Semantic Conditioning</strong>, which progressively integrates semantic conditioning and decoding across generation stages. Height-aware semantic distribution lifting guides sparse structure generation, while predicted voxel semantics guide shape generation and subsequent face semantic decoding. The resulting semantic meshes provide spatially aligned depth and semantic conditions for video diffusion, enabling realistic appearance generation along camera trajectories with flexible text-driven control. Extensive experiments across diverse urban layouts demonstrate that Planopolis achieves state-of-the-art layout adherence and structural coherence while producing realistic and semantically faithful urban appearances.</p></div>
+      <div class="paper-subsection" id="method-details"><h2>Method</h2><div class="architecture-layout"><figure class="paper-figure"><button class="figure-expand" type="button" data-image="assets/paper/architecture.webp" data-caption="Planopolis architecture" aria-label="Enlarge method architecture"><img src="assets/paper/architecture.webp" loading="lazy" width="2400" height="1667" alt="Architecture: layout-conditioned sparse structure, semantic-guided shape generation, face semantics, and video appearance"></button></figure><div class="method-copy"><article><h3>Sparse structure with voxel semantics</h3><p>Height-aware semantic distribution lifting guides sparse structure generation. Voxel semantics are decoded from the generated structure.</p></article><article><h3>Mesh with face semantics</h3><p>Predicted voxel semantics guide shape generation. Face semantics are then decoded, so every mesh face receives a label.</p></article><article><h3>Geometry- and semantics-guided appearance</h3><p>Depth and semantics rendered from the mesh along a camera trajectory condition video diffusion. Text specifies the appearance.</p></article></div></div></div>
+      <div class="paper-subsection" id="comparison"><div class="subsection-heading"><h2>Qualitative comparison</h2><div class="comparison-tabs" role="group" aria-label="Comparison type"><button class="selected" type="button" data-comparison="geometry" aria-pressed="true">Geometry</button><button type="button" data-comparison="appearance" aria-pressed="false">Appearance</button></div></div>
+        <figure class="paper-figure" id="comparison-geometry"><button class="figure-expand" type="button" data-image="assets/paper/geometry-comparison.webp" data-caption="Geometry comparison with Map2World and MajutsuCity" aria-label="Enlarge geometry comparison"><img src="assets/paper/geometry-comparison.webp" loading="lazy" width="2400" height="1396" alt="Geometry generated by Map2World, MajutsuCity, and Planopolis from matching input layouts"></button><figcaption>Untextured meshes generated from the same input layouts. Map2World and MajutsuCity deviate from the layouts; Planopolis follows both the semantic and height maps.</figcaption></figure>
+        <figure class="paper-figure" id="comparison-appearance" hidden><button class="figure-expand" type="button" data-image="assets/paper/appearance-comparison.webp" data-caption="Appearance comparison along matched camera trajectories" aria-label="Enlarge appearance comparison"><img src="assets/paper/appearance-comparison.webp" loading="lazy" width="2400" height="2318" alt="Matched camera views from CityDreamer, GaussianCity, UrbanWorld, MeSS, MajutsuCity, Map2World, and Planopolis"></button><figcaption>Frames from the same camera path for each method. Our views come from video diffusion conditioned on the semantics and depth rendered from our generated mesh.</figcaption></figure>
+      </div>
+      <div class="paper-subsection" id="quantitative"><h2>Quantitative comparison</h2>
+        <article class="quant-item" id="geometry-quality"><h3>Geometry quality</h3><p>Layout-conditioned geometry generation on complete urban scenes. GPT-5.6 Sol compares each pair on five geometry-only views; both methods use the same semantic categories.</p><div class="table-scroll wide-table"><table><thead><tr><th scope="col">Method</th><th scope="col">Classes</th><th scope="col">Spatial alignment ↑</th><th scope="col">Semantic correctness ↑</th><th scope="col">Structural coherence ↑</th><th scope="col">Height MAE (m) ↓</th></tr></thead><tbody><tr class="table-group"><th scope="colgroup" colspan="6">In-domain</th></tr><tr><th scope="row">Map2World</th><td>11</td><td>0.0 ± 0.0</td><td>2.6 ± 4.4</td><td>23.1 ± 0.0</td><td>–</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>11</td><td>100.0 ± 0.0</td><td>97.4 ± 4.4</td><td>76.9 ± 0.0</td><td>–</td></tr><tr><th scope="row">MajutsuCity</th><td>6</td><td>0.0 ± 0.0</td><td>0.0 ± 0.0</td><td>2.6 ± 4.4</td><td>18.75</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>6</td><td>100.0 ± 0.0</td><td>100.0 ± 0.0</td><td>97.4 ± 4.4</td><td>1.29</td></tr><tr class="table-group"><th scope="colgroup" colspan="6">Out-of-domain</th></tr><tr><th scope="row">Map2World</th><td>11</td><td>0.0 ± 0.0</td><td>0.0 ± 0.0</td><td>3.3 ± 2.9</td><td>–</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>11</td><td>100.0 ± 0.0</td><td>100.0 ± 0.0</td><td>96.7 ± 2.9</td><td>–</td></tr><tr><th scope="row">MajutsuCity</th><td>6</td><td>0.0 ± 0.0</td><td>5.0 ± 8.7</td><td>13.3 ± 10.4</td><td>12.08</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>6</td><td>100.0 ± 0.0</td><td>95.0 ± 8.7</td><td>86.7 ± 10.4</td><td>0.46</td></tr></tbody></table></div><p class="table-note">Pairwise win rates (%), mean ± std over three runs. The win rates of a pair sum to 100% minus the tie rate. Height MAE is reported for the MajutsuCity comparison.</p></article>
+        <article class="quant-item narrow" id="semantic-prediction"><h3>Semantic prediction</h3><p>Combining the sparse structure latent with the lifted layout improves voxel semantics. Voxel semantic conditioning further improves face semantics.</p><div class="table-scroll"><table><caption>Values in parentheses are absolute gains over the corresponding latent-only variant.</caption><thead><tr><th scope="col">Method</th><th scope="col">mIoU (%) ↑</th><th scope="col">mAcc (%) ↑</th></tr></thead><tbody><tr class="table-group"><th scope="colgroup" colspan="3">Voxel semantics</th></tr><tr><th scope="row">2D layout lifting</th><td>46.5</td><td>56.3</td></tr><tr><th scope="row">Sparse structure latent only</th><td>62.2</td><td>70.9</td></tr><tr class="ours-row"><th scope="row">Latent + layout (ours)</th><td>79.8 <span class="gain">(+17.6)</span></td><td>87.1 <span class="gain">(+16.2)</span></td></tr><tr class="table-group"><th scope="colgroup" colspan="3">Face semantics</th></tr><tr><th scope="row">2D layout lifting</th><td>46.8</td><td>59.7</td></tr><tr><th scope="row">Shape SLAT only</th><td>68.8</td><td>75.3</td></tr><tr class="ours-row"><th scope="row">Shape SLAT + voxel semantics (ours)</th><td>84.4 <span class="gain">(+15.6)</span></td><td>88.4 <span class="gain">(+13.1)</span></td></tr></tbody></table></div></article>
+        <article class="quant-item narrow" id="appearance-quality"><h3>Appearance quality</h3><p>CLIP-IQA measures perceptual quality. FID measures similarity to real urban images.</p><div class="table-scroll"><table><caption>Appearance evaluation reported in the paper.</caption><thead><tr><th scope="col">Method</th><th scope="col">CLIP-IQA ↑</th><th scope="col">FID ↓</th></tr></thead><tbody><tr><th scope="row">Map2World</th><td>0.205</td><td>166.3</td></tr><tr><th scope="row">MajutsuCity</th><td>0.520</td><td>216.3</td></tr><tr><th scope="row">UrbanWorld</th><td>0.292</td><td>239.4</td></tr><tr><th scope="row">CityDreamer</th><td>0.196</td><td>195.4</td></tr><tr><th scope="row">GaussianCity</th><td>0.146</td><td>244.4</td></tr><tr><th scope="row">MeSS</th><td>0.424</td><td>150.0</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>0.609</td><td>122.1</td></tr></tbody></table></div></article>
+      </div>
+      <div class="paper-subsection" id="ablations"><h2>Ablation studies</h2>
+        <article class="ablation"><h3>Voxel semantics for geometry generation</h3><p>Given the same sparse structure, the variant without semantic conditioning relies only on occupancy, and conditioning on the lifted layout lacks fine 3D semantics. Decoded voxel semantics give class-appropriate geometry such as irregular tree canopies and poles.</p><figure class="paper-figure"><button class="figure-expand" type="button" data-image="assets/paper/voxel-ablation.webp" data-caption="Effect of voxel semantic conditioning" aria-label="Enlarge voxel-semantic ablation"><img src="assets/paper/voxel-ablation.webp" loading="lazy" width="2400" height="375" alt="Given voxels, geometry without voxel semantics, geometry conditioned on the lifted layout, and Planopolis"></button></figure><div class="table-scroll"><table><caption>Mean rank (1–3, lower is better) when GPT-5.6 Sol ranks the three variants, which use identical voxels.</caption><thead><tr><th scope="col">Method</th><th scope="col">Spatial ↓</th><th scope="col">Semantic ↓</th><th scope="col">Structural ↓</th></tr></thead><tbody><tr><th scope="row">w/o voxel semantics</th><td>2.45</td><td>2.53</td><td>2.50</td></tr><tr><th scope="row">Layout only</th><td>1.89</td><td>2.02</td><td>2.08</td></tr><tr class="ours-row"><th scope="row">Planopolis (ours)</th><td>1.65</td><td>1.45</td><td>1.42</td></tr></tbody></table></div></article>
+        <article class="ablation"><h3>Semantic guidance for appearance</h3><p>Adding rendered semantics to depth and text guidance improves agreement with surface categories.</p><figure class="paper-figure"><button class="figure-expand" type="button" data-image="assets/paper/appearance-ablation.webp" data-caption="Depth-only and depth-plus-semantics appearance guidance" aria-label="Enlarge appearance-guidance ablation"><img src="assets/paper/appearance-ablation.webp" loading="lazy" width="2400" height="600" alt="Appearance without semantic guidance, the rendered semantics, and Planopolis with semantic guidance"></button></figure><div class="table-scroll"><table><caption>Identical geometry, cameras, prompts, and sampling seeds.</caption><thead><tr><th scope="col">Video condition</th><th scope="col">CLIP-IQA ↑</th><th scope="col">FID ↓</th></tr></thead><tbody><tr><th scope="row">Depth + text</th><td>0.580</td><td>127.2</td></tr><tr class="ours-row"><th scope="row">Depth + semantics + text (ours)</th><td>0.606</td><td>126.0</td></tr></tbody></table></div></article>
+      </div>
+      </div>
+    </section>
+    <section class="citation-section" id="citation" aria-labelledby="citation-title"><div class="shell"><div class="subsection-heading"><h2 id="citation-title">BibTeX</h2><button class="button button-light copy-bibtex" type="button">Copy BibTeX</button></div><pre class="bibtex"><code>@misc{kim_planopolis,
+  title = {Planopolis: From a Single Layout to a Realistic 3D Urban World},
+  author = {Sangoh Kim and Jinhyeok Choi and Soojong Jeon and Youngjin Shin and
+            Yoonchan Kim and Namwoo Kim and Donghyun Yoon and Yoonjin Yoon and
+            Seungryong Kim},
+  note = {Manuscript}
+}</code></pre></div></section>
+  </main>
+  <footer class="site-footer shell"><a class="brand" href="#overview">Plan<span class="purple">opolis</span></a><span>From a Single Layout to a Realistic 3D Urban World</span><a href="#overview">Back to top</a></footer>
+  <dialog id="bibtex-dialog" class="media-dialog citation-dialog" aria-labelledby="bibtex-title"><div class="dialog-top"><h2 id="bibtex-title">BibTeX</h2><button class="dialog-close" type="button" aria-label="Close BibTeX">Close <span aria-hidden="true">×</span></button></div><pre class="bibtex"><code>@misc{kim_planopolis,
+  title = {Planopolis: From a Single Layout to a Realistic 3D Urban World},
+  author = {Sangoh Kim and Jinhyeok Choi and Soojong Jeon and Youngjin Shin and
+            Yoonchan Kim and Namwoo Kim and Donghyun Yoon and Yoonjin Yoon and
+            Seungryong Kim},
+  note = {Manuscript}
+}</code></pre><button class="button button-dark copy-bibtex" type="button">Copy BibTeX</button></dialog>
+  <dialog id="gallery-dialog" class="media-dialog gallery-dialog" aria-labelledby="gallery-caption"><div class="dialog-top"><h2 id="gallery-caption">Research figure</h2><button class="dialog-close" type="button" aria-label="Close enlarged figure">Close <span aria-hidden="true">×</span></button></div><img id="gallery-image" alt=""></dialog>
+  <div id="copy-status" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript-note">Enable JavaScript for the animation, rotating meshes, and video styles.</p></noscript>
+</body></html>

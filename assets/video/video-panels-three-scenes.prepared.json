@@ -1,0 +1,397 @@
+{
+  "schema_version": 2,
+  "video": "assets/video/text-controls-three-scenes-atlas.mp4",
+  "tile_width": 512,
+  "tile_height": 288,
+  "columns": 6,
+  "rows": 3,
+  "frames": 81,
+  "fps": 16.0,
+  "duration_seconds": 5.0625,
+  "source_resolution": [
+    768,
+    432
+  ],
+  "scenes": [
+    {
+      "id": "street-01",
+      "label": "Street view",
+      "sample_id": "carla_03_w3/supp_road_00",
+      "seed": 1465418813,
+      "controls": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_03_w3/supp_road_00/controls.npz",
+      "controls_sha256": "235f3579f40487b23718d318205b5126317087574e119b8e2bf306ebf197a4ae",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "paris_haussmann",
+        "kyoto_machiya",
+        "santorini_cycladic",
+        "new_york_manhattan"
+      ],
+      "condition_panel_indices": [
+        0,
+        1
+      ],
+      "style_panel_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "aerial-01",
+      "label": "Aerial view",
+      "sample_id": "carla_04_w3/supp_aerial_02",
+      "seed": 3684329659,
+      "controls": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_04_w3/supp_aerial_02/controls.npz",
+      "controls_sha256": "d5e72c71fb5b5b39d1925065ea5ba9af6c06cf6a417bed93f411a9463e289dd0",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "golden_hour_sunset",
+        "winter_snow",
+        "autumn_foliage",
+        "spring_blossom"
+      ],
+      "condition_panel_indices": [
+        6,
+        7
+      ],
+      "style_panel_indices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "street-02",
+      "label": "Dense street view",
+      "sample_id": "hk_01_w3/supp_road_09",
+      "seed": 3741713865,
+      "controls": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/hk_01_w3/supp_road_09/controls.npz",
+      "controls_sha256": "e53886aa65eb6823d17e9e7f1016aa710e47efe2add74757702ba2c51d4d98b0",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "dubai_contemporary",
+        "blue_hour_rain",
+        "misty_morning",
+        "cyberpunk_neon"
+      ],
+      "condition_panel_indices": [
+        12,
+        13
+      ],
+      "style_panel_indices": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "style_rows": 3,
+  "style_columns": 4,
+  "synchronization": "One decoded atlas frame. Within each scene, every output frame i uses that scene’s control frame i and seed.",
+  "semantic_display": "Unified16 RGB palette; unknown255 black; nearest-neighbor resize.",
+  "depth_display": "Normalized inverse-depth model input; near white, invalid black. Sky validity follows each generated.json. Bicubic resize.",
+  "processing": "Native aspect and cadence retained. Output videos decoded once, proportional 512×288 web tiles, H.264 CRF18.",
+  "source_originals_modified": false,
+  "panels": [
+    {
+      "id": "street-01-semantic",
+      "scene_id": "street-01",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_03_w3/supp_road_00/controls.npz",
+      "atlas_index": 0,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/semantic.webp"
+    },
+    {
+      "id": "street-01-depth",
+      "scene_id": "street-01",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_03_w3/supp_road_00/controls.npz",
+      "atlas_index": 1,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/depth.webp"
+    },
+    {
+      "id": "street-01-paris_haussmann",
+      "style_id": "paris_haussmann",
+      "scene_id": "street-01",
+      "label": "Paris",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/paris_haussmann/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/paris_haussmann/generated.json",
+      "atlas_index": 2,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/paris_haussmann.webp"
+    },
+    {
+      "id": "street-01-kyoto_machiya",
+      "style_id": "kyoto_machiya",
+      "scene_id": "street-01",
+      "label": "Kyoto",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/kyoto_machiya/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/kyoto_machiya/generated.json",
+      "atlas_index": 3,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/kyoto_machiya.webp"
+    },
+    {
+      "id": "street-01-santorini_cycladic",
+      "style_id": "santorini_cycladic",
+      "scene_id": "street-01",
+      "label": "Santorini",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/santorini_cycladic/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/santorini_cycladic/generated.json",
+      "atlas_index": 4,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/santorini_cycladic.webp"
+    },
+    {
+      "id": "street-01-new_york_manhattan",
+      "style_id": "new_york_manhattan",
+      "scene_id": "street-01",
+      "label": "New York",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/new_york_manhattan/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_03_w3/supp_road_00/text/new_york_manhattan/generated.json",
+      "atlas_index": 5,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-01/new_york_manhattan.webp"
+    },
+    {
+      "id": "aerial-01-semantic",
+      "scene_id": "aerial-01",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_04_w3/supp_aerial_02/controls.npz",
+      "atlas_index": 6,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/semantic.webp"
+    },
+    {
+      "id": "aerial-01-depth",
+      "scene_id": "aerial-01",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/carla_04_w3/supp_aerial_02/controls.npz",
+      "atlas_index": 7,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/depth.webp"
+    },
+    {
+      "id": "aerial-01-golden_hour_sunset",
+      "style_id": "golden_hour_sunset",
+      "scene_id": "aerial-01",
+      "label": "Golden hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/golden_hour_sunset/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/golden_hour_sunset/generated.json",
+      "atlas_index": 8,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/golden_hour_sunset.webp"
+    },
+    {
+      "id": "aerial-01-winter_snow",
+      "style_id": "winter_snow",
+      "scene_id": "aerial-01",
+      "label": "Winter",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/winter_snow/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/winter_snow/generated.json",
+      "atlas_index": 9,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/winter_snow.webp"
+    },
+    {
+      "id": "aerial-01-autumn_foliage",
+      "style_id": "autumn_foliage",
+      "scene_id": "aerial-01",
+      "label": "Autumn",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/autumn_foliage/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/autumn_foliage/generated.json",
+      "atlas_index": 10,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/autumn_foliage.webp"
+    },
+    {
+      "id": "aerial-01-spring_blossom",
+      "style_id": "spring_blossom",
+      "scene_id": "aerial-01",
+      "label": "Spring",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/spring_blossom/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/carla_04_w3/supp_aerial_02/text/spring_blossom/generated.json",
+      "atlas_index": 11,
+      "available": true,
+      "poster": "assets/video/three-scenes/aerial-01/spring_blossom.webp"
+    },
+    {
+      "id": "street-02-semantic",
+      "scene_id": "street-02",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/hk_01_w3/supp_road_09/controls.npz",
+      "atlas_index": 12,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/semantic.webp"
+    },
+    {
+      "id": "street-02-depth",
+      "scene_id": "street-02",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/final_qual/supp_seg_ct25/conditioning/prepared/hk_01_w3/supp_road_09/controls.npz",
+      "atlas_index": 13,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/depth.webp"
+    },
+    {
+      "id": "street-02-dubai_contemporary",
+      "style_id": "dubai_contemporary",
+      "scene_id": "street-02",
+      "label": "Dubai",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/dubai_contemporary/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/dubai_contemporary/generated.json",
+      "atlas_index": 14,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/dubai_contemporary.webp"
+    },
+    {
+      "id": "street-02-blue_hour_rain",
+      "style_id": "blue_hour_rain",
+      "scene_id": "street-02",
+      "label": "Blue hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/blue_hour_rain/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/blue_hour_rain/generated.json",
+      "atlas_index": 15,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/blue_hour_rain.webp"
+    },
+    {
+      "id": "street-02-misty_morning",
+      "style_id": "misty_morning",
+      "scene_id": "street-02",
+      "label": "Misty morning",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/misty_morning/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/misty_morning/generated.json",
+      "atlas_index": 16,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/misty_morning.webp"
+    },
+    {
+      "id": "street-02-cyberpunk_neon",
+      "style_id": "cyberpunk_neon",
+      "scene_id": "street-02",
+      "label": "Neon nights",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/cyberpunk_neon/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/final_qual/text_ctrl_ct25/generated/step_00003200/hk_01_w3/supp_road_09/text/cyberpunk_neon/generated.json",
+      "atlas_index": 17,
+      "available": true,
+      "poster": "assets/video/three-scenes/street-02/cyberpunk_neon.webp"
+    }
+  ],
+  "contact_sheet": "assets/video/three-scenes/contact-sheet-f40.jpg",
+  "teaser": {
+    "source": "/data2/jinhk/citygen/publication/project_page/dist/assets/teaser.mp4",
+    "frames_checked": 3060,
+    "analysis_resolution": [
+      160,
+      90
+    ],
+    "edge_order": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+    ],
+    "maximum_outer_edge_black_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "persistent_black_rows": [],
+    "persistent_black_columns": [],
+    "crop_xyxy": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "crop_applied": false,
+    "note": "No persistent encoded black margin. Preserve image content; remove dark CSS background/border instead."
+  },
+  "verified_stream": {
+    "width": 3072,
+    "height": 864,
+    "frames": 81,
+    "fps": 16.0
+  },
+  "video_sha256": "5a91f0eb17a945ead47b4bb4dae0e4f50230d8674443c8265a0a1c9785fb6504"
+}

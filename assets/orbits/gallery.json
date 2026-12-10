@@ -1,0 +1,1683 @@
+{
+  "video": "assets/orbits/semantic12-360.mp4",
+  "tile_width": 640,
+  "tile_height": 400,
+  "columns": 3,
+  "rows": 4,
+  "frames": 240,
+  "fps": 24,
+  "duration_seconds": 10,
+  "items": [
+    {
+      "id": "osm-europe-paris",
+      "title": "osm_europe_paris",
+      "source_scene": "osm_europe_paris",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_europe_paris",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_europe_paris/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        67,
+        57,
+        573,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_paris/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_paris/mesh_seg.npz",
+        "source_faces": 22149624,
+        "source_vertices": 10390336,
+        "decimation": false,
+        "ground_shift_m": -6.560812088996172,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 18.44
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_paris/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_paris/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-europe-paris-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-europe-paris-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_europe_paris/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_europe_paris/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        32.0
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-europe-paris.webp"
+    },
+    {
+      "id": "hk-01",
+      "title": "hk_01",
+      "source_scene": "hk_01",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/hk_01",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/hk_01/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        124,
+        4,
+        516,
+        365
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/hk_01/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/hk_01/mesh_seg.npz",
+        "source_faces": 40188460,
+        "source_vertices": 19254453,
+        "decimation": false,
+        "ground_shift_m": -10.581259113241124,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 31.61
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/hk_01/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/hk_01/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-hk-01-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-hk-01-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/hk_01/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/hk_01/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        92.89599609375
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-hk-01.webp"
+    },
+    {
+      "id": "osm-samerica-santiago",
+      "title": "osm_samerica_santiago",
+      "source_scene": "osm_samerica_santiago",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_samerica_santiago",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_samerica_santiago/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        76,
+        53,
+        564,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/mesh_seg.npz",
+        "source_faces": 23264978,
+        "source_vertices": 11194545,
+        "decimation": false,
+        "ground_shift_m": -6.456988211472829,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 23.92
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-samerica-santiago-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-samerica-santiago-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_samerica_santiago/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        38.400001525878906
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-samerica-santiago.webp"
+    },
+    {
+      "id": "osm-samerica-bogota",
+      "title": "osm_samerica_bogota",
+      "source_scene": "osm_samerica_bogota",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_samerica_bogota",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_samerica_bogota/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        76,
+        58,
+        564,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/mesh_seg.npz",
+        "source_faces": 15338460,
+        "source_vertices": 7448825,
+        "decimation": false,
+        "ground_shift_m": -6.491896359988621,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 14.51
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-samerica-bogota-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-samerica-bogota-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_samerica_bogota/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        38.400001525878906
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-samerica-bogota.webp"
+    },
+    {
+      "id": "carla-07",
+      "title": "carla_07",
+      "source_scene": "carla_07",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_07",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_07/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        57,
+        74,
+        583,
+        391
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_07/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_07/mesh_seg.npz",
+        "source_faces": 28634826,
+        "source_vertices": 14703023,
+        "decimation": false,
+        "ground_shift_m": -6.604698716700077,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 23.2
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_07/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_07/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-carla-07-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-carla-07-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_07/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_07/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        17.183143615722656
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-carla-07.webp"
+    },
+    {
+      "id": "carla-04",
+      "title": "carla_04",
+      "source_scene": "carla_04",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_04",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_04/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        58,
+        58,
+        582,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_04/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_04/mesh_seg.npz",
+        "source_faces": 20320594,
+        "source_vertices": 9846047,
+        "decimation": false,
+        "ground_shift_m": -6.507986131259373,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 18.44
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_04/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_04/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-carla-04-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-carla-04-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_04/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_04/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        -1.25,
+        19.041828155517578
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-carla-04.webp"
+    },
+    {
+      "id": "carla-05",
+      "title": "carla_05",
+      "source_scene": "carla_05",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_05",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/carla_05/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        63,
+        54,
+        577,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_05/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_05/mesh_seg.npz",
+        "source_faces": 26542954,
+        "source_vertices": 11805021,
+        "decimation": false,
+        "ground_shift_m": -6.4602568109685725,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 20.86
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_05/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/carla_05/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-carla-05-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-carla-05-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_05/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/carla_05/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        -1.25,
+        26.47585678100586
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-carla-05.webp"
+    },
+    {
+      "id": "osm-europe-barcelona",
+      "title": "osm_europe_barcelona",
+      "source_scene": "osm_europe_barcelona",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_europe_barcelona",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_europe_barcelona/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        78,
+        17,
+        562,
+        393
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/mesh_seg.npz",
+        "source_faces": 22944243,
+        "source_vertices": 10819199,
+        "decimation": false,
+        "ground_shift_m": -6.589017365899952,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 19.26
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-europe-barcelona-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-europe-barcelona-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_europe_barcelona/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        60.0
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-europe-barcelona.webp"
+    },
+    {
+      "id": "osm-namerica-newyork",
+      "title": "osm_namerica_newyork",
+      "source_scene": "osm_namerica_newyork",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_namerica_newyork",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_namerica_newyork/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        67,
+        36,
+        573,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/mesh_seg.npz",
+        "source_faces": 18275747,
+        "source_vertices": 8633645,
+        "decimation": false,
+        "ground_shift_m": -6.479691893888074,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 19.97
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-namerica-newyork-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-namerica-newyork-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_namerica_newyork/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        38.400001525878906
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-namerica-newyork.webp"
+    },
+    {
+      "id": "osm-asia-seoul-hongdae",
+      "title": "osm_asia_seoul_hongdae",
+      "source_scene": "osm_asia_seoul_hongdae",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_asia_seoul_hongdae",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_asia_seoul_hongdae/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        86,
+        19,
+        554,
+        393
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/mesh_seg.npz",
+        "source_faces": 21485266,
+        "source_vertices": 10483990,
+        "decimation": false,
+        "ground_shift_m": -6.499952247580703,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 20.48
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-asia-seoul-hongdae-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-asia-seoul-hongdae-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_asia_seoul_hongdae/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        60.0
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-asia-seoul-hongdae.webp"
+    },
+    {
+      "id": "osm-oceania-sydney",
+      "title": "osm_oceania_sydney",
+      "source_scene": "osm_oceania_sydney",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_oceania_sydney",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_oceania_sydney/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        64,
+        49,
+        576,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/mesh_seg.npz",
+        "source_faces": 13723788,
+        "source_vertices": 6497145,
+        "decimation": false,
+        "ground_shift_m": -6.519758426094055,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "1",
+        "elapsed_seconds": 13.72
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-oceania-sydney-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-oceania-sydney-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_oceania_sydney/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        32.0
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-oceania-sydney.webp"
+    },
+    {
+      "id": "osm-africa-cairo",
+      "title": "osm_africa_cairo",
+      "source_scene": "osm_africa_cairo",
+      "display": "Semantic mesh",
+      "frames": 240,
+      "azimuth_start_degrees": 45,
+      "rotation_degrees": 360,
+      "source_folder": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_africa_cairo",
+      "source_camera": "/data/sangoh/uwm/work/project_page_final_20261210/.runtime/semantic_gallery_final/frames/osm_africa_cairo/views.json",
+      "phase_offset_frames": 0,
+      "direction": 1,
+      "crop": [
+        60,
+        49,
+        580,
+        392
+      ],
+      "native_render": {
+        "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_africa_cairo/mesh_raw.ply",
+        "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_africa_cairo/mesh_seg.npz",
+        "source_faces": 15544788,
+        "source_vertices": 7570478,
+        "decimation": false,
+        "ground_shift_m": -6.673537352146246,
+        "resolution": [
+          640,
+          400
+        ],
+        "supersample": 2,
+        "batch_faces": 8000000,
+        "renderer": "nvdiffrast original indexed triangles, ambient/sun/fill, no cast shadows",
+        "class_names": [
+          "empty",
+          "road",
+          "ground",
+          "building",
+          "vegetation",
+          "water",
+          "infrastructure",
+          "vehicle",
+          "pole",
+          "barrier",
+          "other"
+        ],
+        "class_colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            128,
+            64,
+            128
+          ],
+          [
+            152,
+            251,
+            152
+          ],
+          [
+            70,
+            70,
+            70
+          ],
+          [
+            107,
+            142,
+            35
+          ],
+          [
+            45,
+            60,
+            150
+          ],
+          [
+            150,
+            100,
+            100
+          ],
+          [
+            0,
+            0,
+            142
+          ],
+          [
+            153,
+            153,
+            153
+          ],
+          [
+            102,
+            102,
+            156
+          ],
+          [
+            110,
+            190,
+            160
+          ]
+        ],
+        "phase_start_degrees": 45,
+        "degrees_per_frame": 1.5,
+        "frames": 240,
+        "gpu": "0",
+        "elapsed_seconds": 15.31
+      },
+      "source_mesh": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_africa_cairo/mesh_raw.ply",
+      "source_labels": "/data/sangoh/uwm/work/final_infer_s1lvl22k_20261208/test_scenes_v3_padded_b/scenes/osm_africa_cairo/mesh_seg.npz",
+      "decimation": false,
+      "reused_native_sequence": false,
+      "input_semantic": "assets/orbits/semantic12-osm-africa-cairo-input-semantic.webp",
+      "input_height": "assets/orbits/semantic12-osm-africa-cairo-input-height.webp",
+      "source_semantic": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_africa_cairo/semantic.png",
+      "source_height": "/data/sangoh/uwm/datasets/test_scenes_v3_padded_b/scenes/osm_africa_cairo/height.npy",
+      "input_crop_xywh": [
+        0,
+        13,
+        1331,
+        1331
+      ],
+      "input_extent_m": [
+        129.98046875,
+        129.98046875
+      ],
+      "height_display_range_m": [
+        0.0,
+        26.399999618530273
+      ],
+      "semantic_input_mapping": {
+        "wall": "fence",
+        "guard_rail": "fence",
+        "railway": "other",
+        "tunnel_subway": "other",
+        "elevated_road": "other"
+      },
+      "poster": "assets/orbits/semantic12-osm-africa-cairo.webp"
+    }
+  ],
+  "samples": 12,
+  "semantic_only": true,
+  "source_originals_modified": false
+}

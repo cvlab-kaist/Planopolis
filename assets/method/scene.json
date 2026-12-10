@@ -1,0 +1,119 @@
+{
+  "scene": "Teaser city v19b (final model)",
+  "crop_world_xy_m": [
+    639.55078125,
+    568.26171875,
+    923.828125,
+    884.5703125
+  ],
+  "extent_m": 316.30859375,
+  "width_m": 284.27734375,
+  "depth_m": 316.30859375,
+  "cell_m": 3.125,
+  "class_names": [
+    "empty",
+    "road",
+    "ground",
+    "building",
+    "vegetation",
+    "water",
+    "infrastructure",
+    "vehicle",
+    "pole",
+    "barrier",
+    "other"
+  ],
+  "class_colors": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      128,
+      64,
+      128
+    ],
+    [
+      152,
+      251,
+      152
+    ],
+    [
+      70,
+      70,
+      70
+    ],
+    [
+      107,
+      142,
+      35
+    ],
+    [
+      45,
+      60,
+      150
+    ],
+    [
+      150,
+      100,
+      100
+    ],
+    [
+      0,
+      0,
+      142
+    ],
+    [
+      153,
+      153,
+      153
+    ],
+    [
+      102,
+      102,
+      156
+    ],
+    [
+      110,
+      190,
+      160
+    ]
+  ],
+  "condition_count": 11788,
+  "voxel_count": 34540,
+  "surface_count": 55776,
+  "surface_tile_m": 1.26953125,
+  "surface_source_stride_px": 13,
+  "unknown_rendered": false,
+  "mesh_vertices": 116895,
+  "mesh_faces": 324805,
+  "mesh_height_m": 177.06735229492188,
+  "duration_seconds": 16,
+  "camera": {
+    "position_m": [
+      567.8318438955955,
+      430.0826612075601,
+      698.4012302904856
+    ],
+    "target_m": [
+      13.27462627418344,
+      72.48602003734725,
+      16.454697981165612
+    ],
+    "vertical_span_m": 282.4717461548837,
+    "aspect": 1.7777777777777777
+  },
+  "visualization": "Final-result reveal; no intermediate denoising states.",
+  "conditioning": "Observed surface only; unknown below, empty above.",
+  "native_voxel_m": 0.78125,
+  "display_voxel_pool_factor": 4,
+  "mesh_source": "original",
+  "source_faces_before_lod": 116062203,
+  "three_frame": "X east, Y up, Z south; Z is absolute world height.",
+  "continuity_assets": true,
+  "voxel_fill_direction": "downward_per_column",
+  "native_mesh_render": "mesh-native.png",
+  "native_render_faces": 116062203,
+  "native_mesh_render_decimated": false
+}

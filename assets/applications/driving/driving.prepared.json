@@ -1,0 +1,1054 @@
+{
+  "version": 2,
+  "video": "assets/applications/driving/driving-sensors-styles-unified16-atlas.mp4",
+  "tile_width": 384,
+  "tile_height": 384,
+  "columns": 7,
+  "rows": 3,
+  "frames": 81,
+  "fps": 16.0,
+  "duration_seconds": 5.0625,
+  "source_rect_format": "[x, y, width, height] relative to the physical atlas tile origin",
+  "source_global_index_mapping": {
+    "frames_per_clip": 81,
+    "global_count": 243,
+    "global_frame_formula": "global_frame = 81 * clip_index + local_frame",
+    "source_time_formula": "time_seconds = global_frame / 16",
+    "native_rgb_pts_formula": "local_frame / 16"
+  },
+  "synchronization": "Each row’s three sensors and four RGB styles share its local frame; consecutive clip rows have global offsets 0, 81, and 162.",
+  "independent_generation_note": "Each style has three independently generated 81-frame clips. The underlying scripted trajectory is continuous; appearance continuity between independent generations is not guaranteed.",
+  "source_raw_manifest": "assets/applications/raw/driving/manifest.json",
+  "source_raw_manifest_sha256": "2a7c1210ec5e5bef947e0afd921d454fad72002a24496ff230ca916102ea7cc2",
+  "native_source_files_modified": false,
+  "display_only": true,
+  "processing": "Semantic IDs and prepared normalized inverse-depth grayscale use the video-gallery model-input display policy. Proportional resizing only; wide panels stay uncropped, LiDAR stays square. RGB and LiDAR sources/posters unchanged. No baked titles or intro. Native source assets remain unchanged.",
+  "condition_display": {
+    "palette_matches_video_generation_gallery": true,
+    "reference_manifest": "assets/video-panels.json",
+    "reference_controls": [
+      {
+        "scene_id": "street-01",
+        "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_03/supp_road_00/controls.npz",
+        "controls_sha256": "172f691bb7aae4f3bf8b0f4b96fcb071ce50a674d7507945ebc7cbe7d75e495d"
+      },
+      {
+        "scene_id": "aerial-01",
+        "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_04/supp_aerial_02/controls.npz",
+        "controls_sha256": "017865d21284172e1706526e8128afe46cc2878ef17c78847d6c3ab8b84c2e11"
+      },
+      {
+        "scene_id": "street-02",
+        "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/hk_01/supp_road_09/controls.npz",
+        "controls_sha256": "7d6c8840ab0dac50fdb05e14fb190445244c6f243672fa2eb333a3e29abf959c"
+      }
+    ],
+    "class_names": [
+      "empty",
+      "road",
+      "ground",
+      "building",
+      "vegetation",
+      "water",
+      "bridge",
+      "vehicle",
+      "pole",
+      "traffic_light",
+      "traffic_sign",
+      "fence",
+      "street_furniture",
+      "other",
+      "person",
+      "sky"
+    ],
+    "class_colors": [
+      [
+        255,
+        255,
+        255
+      ],
+      [
+        128,
+        64,
+        128
+      ],
+      [
+        152,
+        251,
+        152
+      ],
+      [
+        70,
+        70,
+        70
+      ],
+      [
+        107,
+        142,
+        35
+      ],
+      [
+        45,
+        60,
+        150
+      ],
+      [
+        150,
+        100,
+        100
+      ],
+      [
+        0,
+        0,
+        142
+      ],
+      [
+        153,
+        153,
+        153
+      ],
+      [
+        250,
+        170,
+        30
+      ],
+      [
+        220,
+        220,
+        0
+      ],
+      [
+        190,
+        153,
+        153
+      ],
+      [
+        110,
+        190,
+        160
+      ],
+      [
+        55,
+        90,
+        80
+      ],
+      [
+        220,
+        20,
+        60
+      ],
+      [
+        135,
+        206,
+        235
+      ]
+    ],
+    "palette_sha256": "8dcc3a55d8d2590d0f4b002ff709fb3f1bac8f30f789346df9b34d8f3951f289",
+    "semantic": "Unified16 RGB from numeric seg_id, unknown255 black; nearest-neighbor resize.",
+    "depth": "Exact numeric depth_gray from controls.npz, validity adapted using generated.json; bicubic resize. Near white, invalid black.",
+    "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+    "approximate_rgb_remap": false,
+    "depth_renormalized": false
+  },
+  "style_ids": [
+    "sunny",
+    "rainy",
+    "sunset",
+    "night"
+  ],
+  "sensor_ids": [
+    "semantic",
+    "depth",
+    "lidar"
+  ],
+  "panels": [
+    {
+      "id": "drive_00-semantic",
+      "kind": "sensor",
+      "sensor_type": "semantic",
+      "label": "Semantic",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 0,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/semantic-model-input.webp",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_00/controls.npz",
+      "source_controls_sha256": "0148b4d187edff3610dc9868aa4b2ee3ef117868b750da02b352ee7772de2bb3",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/semantic/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/sem",
+      "representation": "Exact Unified16 ID palette; unknown255 black; empty0 follows generation policy.",
+      "palette_sha256": "8dcc3a55d8d2590d0f4b002ff709fb3f1bac8f30f789346df9b34d8f3951f289",
+      "resize": "nearest-neighbor",
+      "source_first_frame_rgb_sha256": "620d5ed679ad3f11382d7bca904efe3f320b22ee4c73a01da1a73bcc1df39de2",
+      "source_last_frame_rgb_sha256": "55a478c31ca4e041b0f971077373091e61c2b6cf9eda2cfa4d60ce9b6ea1ccc0"
+    },
+    {
+      "id": "drive_00-depth",
+      "kind": "sensor",
+      "sensor_type": "depth",
+      "label": "Depth",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 1,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/depth-model-input.webp",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_00/controls.npz",
+      "source_controls_sha256": "0148b4d187edff3610dc9868aa4b2ee3ef117868b750da02b352ee7772de2bb3",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/depth/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/depth",
+      "representation": "Exact prepared inverse-depth grayscale; near white, invalid black. No depth renormalization.",
+      "sky_depth_valid": true,
+      "resize": "bicubic",
+      "source_first_frame_rgb_sha256": "ffd8f2752ffd615547ba69a8cbfbf37338b472b8d36d3d6e41d553b151bfb70f",
+      "source_last_frame_rgb_sha256": "39f74b986479badeb6fdc374ebf29de0d6aa01378edd78b6077099fe35ca6fa2"
+    },
+    {
+      "id": "drive_00-lidar",
+      "kind": "sensor",
+      "sensor_type": "lidar",
+      "label": "LiDAR",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 2,
+      "source_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "width": 384,
+      "height": 384,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/lidar.webp",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "raw_source_path_template": "assets/applications/raw/driving/sensor-sequences/lidar/{frame}.png",
+      "original_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/lidar_rc",
+      "raw_source_inventory_sha256": "2d774431d6b261b008918f6a9b79ac34e3368c2d1f4639c1830dc0a836c48616",
+      "source_first_sha256": "cf9a0cb8ea848313c908021fdbaca0ceec40b57a05ca85908d860567b2a819d8",
+      "source_last_sha256": "5551b8c9dd5fc9cb02fd8fa38ba663435ed16dbd05f67f423894e1fe385e47ee"
+    },
+    {
+      "id": "drive_00-sunny",
+      "kind": "style",
+      "style_id": "sunny",
+      "label": "Sunny",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 3,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/sunny.webp",
+      "raw_video": "assets/applications/raw/driving/sunny/drive_00.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunny/drive_00.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.json",
+      "source_video_sha256": "31ca33e0f9a0dc587ad8459d9c6f3a1badbe56c27ae0f41e5710d86e7ecb82e5",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_seed": 2392193021
+    },
+    {
+      "id": "drive_00-rainy",
+      "kind": "style",
+      "style_id": "rainy",
+      "label": "Rainy",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 4,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/rainy.webp",
+      "raw_video": "assets/applications/raw/driving/rainy/drive_00.mp4",
+      "raw_poster": "assets/applications/raw/driving/rainy/drive_00.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_00/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_00/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_00/generated.json",
+      "source_video_sha256": "d243ad127428d083c279d30845015675d7b7de5493ff6e0d9cc5963cf8e7ab89",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_seed": 651489484
+    },
+    {
+      "id": "drive_00-sunset",
+      "kind": "style",
+      "style_id": "sunset",
+      "label": "Sunset",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 5,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/sunset.webp",
+      "raw_video": "assets/applications/raw/driving/sunset/drive_00.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunset/drive_00.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_00/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_00/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_00/generated.json",
+      "source_video_sha256": "a4645a7d60ae89691f563b9227dea848874cde020742f6ec1a746d41a12487cf",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_seed": 1572703985
+    },
+    {
+      "id": "drive_00-night",
+      "kind": "style",
+      "style_id": "night",
+      "label": "Night",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "atlas_index": 6,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_00/night.webp",
+      "raw_video": "assets/applications/raw/driving/night/drive_00.mp4",
+      "raw_poster": "assets/applications/raw/driving/night/drive_00.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_00/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_00/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_00/generated.json",
+      "source_video_sha256": "55993ff2ef12181bea0e4693730c039e06a1b68f9a08fac5fcf4bc4f21d85c16",
+      "source_global_frame_range": [
+        0,
+        80
+      ],
+      "source_seed": 1202652461
+    },
+    {
+      "id": "drive_01-semantic",
+      "kind": "sensor",
+      "sensor_type": "semantic",
+      "label": "Semantic",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 7,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/semantic-model-input.webp",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_01/controls.npz",
+      "source_controls_sha256": "d567e6f8fbd76eebbad78e37a8425928e37e10565d79ba31cceac2997664693f",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/semantic/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/sem",
+      "representation": "Exact Unified16 ID palette; unknown255 black; empty0 follows generation policy.",
+      "palette_sha256": "8dcc3a55d8d2590d0f4b002ff709fb3f1bac8f30f789346df9b34d8f3951f289",
+      "resize": "nearest-neighbor",
+      "source_first_frame_rgb_sha256": "6da6f674578a339a5a0e9cb64084821d8c67f24cd16992a49c3609b810f28691",
+      "source_last_frame_rgb_sha256": "97e531ed57a4f6e2f0c58c14e3f9d89f909c937efa87f94f270ee1bd0a9c5d20"
+    },
+    {
+      "id": "drive_01-depth",
+      "kind": "sensor",
+      "sensor_type": "depth",
+      "label": "Depth",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 8,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/depth-model-input.webp",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_01/controls.npz",
+      "source_controls_sha256": "d567e6f8fbd76eebbad78e37a8425928e37e10565d79ba31cceac2997664693f",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/depth/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/depth",
+      "representation": "Exact prepared inverse-depth grayscale; near white, invalid black. No depth renormalization.",
+      "sky_depth_valid": true,
+      "resize": "bicubic",
+      "source_first_frame_rgb_sha256": "cb4df3ba05a402f42b940b593cc86c45e9ec371c40c04ce98cc8cb2a5c892d90",
+      "source_last_frame_rgb_sha256": "9ea491fe1881f6894f96fabef57e3299a55e6396a2d83cb2936e0d8ed964ebda"
+    },
+    {
+      "id": "drive_01-lidar",
+      "kind": "sensor",
+      "sensor_type": "lidar",
+      "label": "LiDAR",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 9,
+      "source_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "width": 384,
+      "height": 384,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/lidar.webp",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "raw_source_path_template": "assets/applications/raw/driving/sensor-sequences/lidar/{frame}.png",
+      "original_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/lidar_rc",
+      "raw_source_inventory_sha256": "2d774431d6b261b008918f6a9b79ac34e3368c2d1f4639c1830dc0a836c48616",
+      "source_first_sha256": "22b0b5a45e82fb1dab8d27e803f25811dca74ac4820d01d12d3c1c30948b81ce",
+      "source_last_sha256": "56475b2e58503201e5b7205ccd3de9ea778950779575b90b2c3e955ef8cf6235"
+    },
+    {
+      "id": "drive_01-sunny",
+      "kind": "style",
+      "style_id": "sunny",
+      "label": "Sunny",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 10,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/sunny.webp",
+      "raw_video": "assets/applications/raw/driving/sunny/drive_01.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunny/drive_01.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.json",
+      "source_video_sha256": "1204a5e3f3b41606e17cfae24c5f22cd45ee3a485f08cde884797095ca3fd378",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_seed": 1402089995
+    },
+    {
+      "id": "drive_01-rainy",
+      "kind": "style",
+      "style_id": "rainy",
+      "label": "Rainy",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 11,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/rainy.webp",
+      "raw_video": "assets/applications/raw/driving/rainy/drive_01.mp4",
+      "raw_poster": "assets/applications/raw/driving/rainy/drive_01.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_01/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_01/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_01/generated.json",
+      "source_video_sha256": "e0788a436b63562ef122d19f2bbc981de56d76696e15409700a4b330cd5fd892",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_seed": 158479067
+    },
+    {
+      "id": "drive_01-sunset",
+      "kind": "style",
+      "style_id": "sunset",
+      "label": "Sunset",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 12,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/sunset.webp",
+      "raw_video": "assets/applications/raw/driving/sunset/drive_01.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunset/drive_01.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_01/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_01/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_01/generated.json",
+      "source_video_sha256": "5cc9f89197ce2b495516110d77075ebb005b45bdf43eca6db2983cf98cf068de",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_seed": 700048246
+    },
+    {
+      "id": "drive_01-night",
+      "kind": "style",
+      "style_id": "night",
+      "label": "Night",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "atlas_index": 13,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_01/night.webp",
+      "raw_video": "assets/applications/raw/driving/night/drive_01.mp4",
+      "raw_poster": "assets/applications/raw/driving/night/drive_01.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_01/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_01/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_01/generated.json",
+      "source_video_sha256": "834230f401a4878081dea62a62b1330c6ce547ab6b6c9fc9eba274351f2a40cd",
+      "source_global_frame_range": [
+        81,
+        161
+      ],
+      "source_seed": 2272737812
+    },
+    {
+      "id": "drive_02-semantic",
+      "kind": "sensor",
+      "sensor_type": "semantic",
+      "label": "Semantic",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 14,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/semantic-model-input.webp",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_02/controls.npz",
+      "source_controls_sha256": "c47707a57b185f6e1c30abb926bbe8a06242911edd69ea8f3a1e8c3df7a8d854",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/semantic/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/sem",
+      "representation": "Exact Unified16 ID palette; unknown255 black; empty0 follows generation policy.",
+      "palette_sha256": "8dcc3a55d8d2590d0f4b002ff709fb3f1bac8f30f789346df9b34d8f3951f289",
+      "resize": "nearest-neighbor",
+      "source_first_frame_rgb_sha256": "bcd68bfc188cd1393445d71f2639a29ec7d1f60715a8821f0e381a40ce7ce3a3",
+      "source_last_frame_rgb_sha256": "a9536136ea5f372177858d309fba17e1eea662f77d48118a3b660d2cea2ad5c1"
+    },
+    {
+      "id": "drive_02-depth",
+      "kind": "sensor",
+      "sensor_type": "depth",
+      "label": "Depth",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 15,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/depth-model-input.webp",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_data_kind": "exact_generation_prepared_controls",
+      "source_controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_02/controls.npz",
+      "source_controls_sha256": "c47707a57b185f6e1c30abb926bbe8a06242911edd69ea8f3a1e8c3df7a8d854",
+      "source_generation_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.json",
+      "raw_sensor_visualization_path_template": "assets/applications/raw/driving/sensor-sequences/depth/{frame}.png",
+      "raw_sensor_visualization_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/depth",
+      "representation": "Exact prepared inverse-depth grayscale; near white, invalid black. No depth renormalization.",
+      "sky_depth_valid": true,
+      "resize": "bicubic",
+      "source_first_frame_rgb_sha256": "17003e004a7882b162441c499d5715d73d5db4079251473771d7fef5cc07dbd4",
+      "source_last_frame_rgb_sha256": "ba33920eb1f02eabf0277142bfbc66658f5508855cfea54d3060a37319702b6a"
+    },
+    {
+      "id": "drive_02-lidar",
+      "kind": "sensor",
+      "sensor_type": "lidar",
+      "label": "LiDAR",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 16,
+      "source_rect": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "width": 384,
+      "height": 384,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/lidar.webp",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "raw_source_path_template": "assets/applications/raw/driving/sensor-sequences/lidar/{frame}.png",
+      "original_source_dir": "/data/sangoh/uwm/work/urban_sim_final_20261210/sim/midrise_nocar_s0/frames/lidar_rc",
+      "raw_source_inventory_sha256": "2d774431d6b261b008918f6a9b79ac34e3368c2d1f4639c1830dc0a836c48616",
+      "source_first_sha256": "c68f2021b3fccc8af7c2da5eb820498e5e6d57163efe1a317f6511d196a3cb48",
+      "source_last_sha256": "77742b7cc57a4dec1b74beb973fa103b8a956341753f793deebb2bd0927617eb"
+    },
+    {
+      "id": "drive_02-sunny",
+      "kind": "style",
+      "style_id": "sunny",
+      "label": "Sunny",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 17,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/sunny.webp",
+      "raw_video": "assets/applications/raw/driving/sunny/drive_02.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunny/drive_02.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.json",
+      "source_video_sha256": "485ee712df97162e08d14368ad56912b806496a760b47e7f70b2b4263d36dc98",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_seed": 3021856563
+    },
+    {
+      "id": "drive_02-rainy",
+      "kind": "style",
+      "style_id": "rainy",
+      "label": "Rainy",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 18,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/rainy.webp",
+      "raw_video": "assets/applications/raw/driving/rainy/drive_02.mp4",
+      "raw_poster": "assets/applications/raw/driving/rainy/drive_02.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_02/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_02/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_02/generated.json",
+      "source_video_sha256": "4f517cd538cea9c67d800da7419704809ce57a1361f6674f94e3c77ffecfdb84",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_seed": 1980143612
+    },
+    {
+      "id": "drive_02-sunset",
+      "kind": "style",
+      "style_id": "sunset",
+      "label": "Sunset",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 19,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/sunset.webp",
+      "raw_video": "assets/applications/raw/driving/sunset/drive_02.mp4",
+      "raw_poster": "assets/applications/raw/driving/sunset/drive_02.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_02/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_02/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_02/generated.json",
+      "source_video_sha256": "61e737d95c26737fad54debe1f5d103859b3b5c2a4b332f8c8e3c0c756185e08",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_seed": 1772822168
+    },
+    {
+      "id": "drive_02-night",
+      "kind": "style",
+      "style_id": "night",
+      "label": "Night",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "atlas_index": 20,
+      "source_rect": [
+        0,
+        84,
+        384,
+        216
+      ],
+      "width": 384,
+      "height": 216,
+      "available": true,
+      "poster": "assets/applications/driving/drive_02/night.webp",
+      "raw_video": "assets/applications/raw/driving/night/drive_02.mp4",
+      "raw_poster": "assets/applications/raw/driving/night/drive_02.png",
+      "original_source_video": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_02/generated.mp4",
+      "original_source_png_directory": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_02/frames",
+      "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_02/generated.json",
+      "source_video_sha256": "14334c1f5809216e4b8896333ea4ac8e0e938b87b3a796061eeb377928f47054",
+      "source_global_frame_range": [
+        162,
+        242
+      ],
+      "source_seed": 3049445952
+    }
+  ],
+  "clips": [
+    {
+      "id": "drive_00",
+      "clip_id": "drive_00",
+      "clip_index": 0,
+      "label": "Clip 1",
+      "global_frame_range": [
+        0,
+        80
+      ],
+      "source_time_start_seconds": 0.0,
+      "source_time_last_seconds": 5.0,
+      "panel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sensor_panel_indices": [
+        0,
+        1,
+        2
+      ],
+      "style_panel_indices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "model_input_controls": {
+        "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_00/controls.npz",
+        "controls_sha256": "0148b4d187edff3610dc9868aa4b2ee3ef117868b750da02b352ee7772de2bb3",
+        "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.json",
+        "sample_id": "style_sunny/drive_00",
+        "frame_indices": "0..80 unchanged",
+        "numeric_control_payload_sha256": "69fd215c797922f7dd79d92368f82e6fad372fcf7733f86f5f9284435778dd93",
+        "all_four_styles_numeric_controls_identical": true,
+        "styles": [
+          {
+            "style_id": "sunny",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_00/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_00/controls.npz",
+            "controls_sha256": "0148b4d187edff3610dc9868aa4b2ee3ef117868b750da02b352ee7772de2bb3",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "rainy",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_00/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_rainy/drive_00/controls.npz",
+            "controls_sha256": "a3a27006270e3c196744591245b2a5d7e0dbb58689aed9763d86c3845d8dee6d",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "sunset",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_00/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunset/drive_00/controls.npz",
+            "controls_sha256": "f20f172d9055e78ccb06efb7d88cc6bd5e63d5fb2060003917eb49bf510434c0",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "night",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_00/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_night/drive_00/controls.npz",
+            "controls_sha256": "1294c6170551265678f35723d7e3023ab37c45f3b05fdcad972a0bd44b610175",
+            "numeric_controls_match": true
+          }
+        ],
+        "empty_seg_to_unknown": true,
+        "sky_depth_valid": true,
+        "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+        "normalized_depth_recomputed": false,
+        "semantic_rgb_remapped": false
+      }
+    },
+    {
+      "id": "drive_01",
+      "clip_id": "drive_01",
+      "clip_index": 1,
+      "label": "Clip 2",
+      "global_frame_range": [
+        81,
+        161
+      ],
+      "source_time_start_seconds": 5.0625,
+      "source_time_last_seconds": 10.0625,
+      "panel_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sensor_panel_indices": [
+        7,
+        8,
+        9
+      ],
+      "style_panel_indices": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "model_input_controls": {
+        "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_01/controls.npz",
+        "controls_sha256": "d567e6f8fbd76eebbad78e37a8425928e37e10565d79ba31cceac2997664693f",
+        "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.json",
+        "sample_id": "style_sunny/drive_01",
+        "frame_indices": "0..80 unchanged",
+        "numeric_control_payload_sha256": "14b31bb6818d786d25107e3eb548d3a51f6717d8d2dab50273f906b6d53888ad",
+        "all_four_styles_numeric_controls_identical": true,
+        "styles": [
+          {
+            "style_id": "sunny",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_01/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_01/controls.npz",
+            "controls_sha256": "d567e6f8fbd76eebbad78e37a8425928e37e10565d79ba31cceac2997664693f",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "rainy",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_01/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_rainy/drive_01/controls.npz",
+            "controls_sha256": "b786b07ada84d641a419a56b48beca13928245aa2e9a1aacb67553501b8490bc",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "sunset",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_01/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunset/drive_01/controls.npz",
+            "controls_sha256": "f40614a5d080fc9cba563903e3ac631cfc62518949daf9678bcaff51ff342057",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "night",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_01/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_night/drive_01/controls.npz",
+            "controls_sha256": "c8671835907bd862bc95277e1c78d9a136613be8d45646c5bc80fb607b67fb3a",
+            "numeric_controls_match": true
+          }
+        ],
+        "empty_seg_to_unknown": true,
+        "sky_depth_valid": true,
+        "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+        "normalized_depth_recomputed": false,
+        "semantic_rgb_remapped": false
+      }
+    },
+    {
+      "id": "drive_02",
+      "clip_id": "drive_02",
+      "clip_index": 2,
+      "label": "Clip 3",
+      "global_frame_range": [
+        162,
+        242
+      ],
+      "source_time_start_seconds": 10.125,
+      "source_time_last_seconds": 15.125,
+      "panel_indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "sensor_panel_indices": [
+        14,
+        15,
+        16
+      ],
+      "style_panel_indices": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "model_input_controls": {
+        "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_02/controls.npz",
+        "controls_sha256": "c47707a57b185f6e1c30abb926bbe8a06242911edd69ea8f3a1e8c3df7a8d854",
+        "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.json",
+        "sample_id": "style_sunny/drive_02",
+        "frame_indices": "0..80 unchanged",
+        "numeric_control_payload_sha256": "02bbf83a7662ec227475b3121637b65c745ec87179375f8ba6dd1a385ddc0d5b",
+        "all_four_styles_numeric_controls_identical": true,
+        "styles": [
+          {
+            "style_id": "sunny",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunny/drive_02/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunny/drive_02/controls.npz",
+            "controls_sha256": "c47707a57b185f6e1c30abb926bbe8a06242911edd69ea8f3a1e8c3df7a8d854",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "rainy",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_rainy/drive_02/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_rainy/drive_02/controls.npz",
+            "controls_sha256": "abf9f3908027b5d2e7aa711dadaa250e1ac1d060b23beb743402d482320af432",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "sunset",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_sunset/drive_02/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_sunset/drive_02/controls.npz",
+            "controls_sha256": "2d1e9c9886f23b19ebe48f7f51d3dc954f6f51a5762cf3f747535010bcca7e33",
+            "numeric_controls_match": true
+          },
+          {
+            "style_id": "night",
+            "source_sidecar": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/gen/step_00003200/style_night/drive_02/generated.json",
+            "controls": "/data/sangoh/uwm/work/urban_sim_final_20261210/cosmos/conditioning/prepared/style_night/drive_02/controls.npz",
+            "controls_sha256": "2b4a015f01dcf83428d5111c469fa1eba4f4ced52f2549b6a43e9e857712b984",
+            "numeric_controls_match": true
+          }
+        ],
+        "empty_seg_to_unknown": true,
+        "sky_depth_valid": true,
+        "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+        "normalized_depth_recomputed": false,
+        "semantic_rgb_remapped": false
+      }
+    }
+  ],
+  "contact_sheet": "assets/applications/driving/contact-sheet-unified16-f40.jpg",
+  "verified_stream": {
+    "codec": "h264",
+    "width": 2688,
+    "height": 1152,
+    "frame_count": 81,
+    "fps": 16.0,
+    "container_duration_seconds": 5.063
+  },
+  "video_sha256": "a8af4fbb9e0b37041bd88cf56cc8296207ce355e136fe8ddcc0e8c49bcdf96bf"
+}

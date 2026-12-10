@@ -1,0 +1,29 @@
+{
+  "source_canvas": "/data/sangoh/uwm/datasets/teaser_city_v19_b",
+  "source_mesh": "/mnt/storage/sangoh/teaser_city/gen_v19b_final/v19b_4gpu/mesh_raw.ply",
+  "source_labels": "/data/sangoh/uwm/final_qual/teaser_city/render_v19b/tiles_rgpp/relabel.json",
+  "selection_id": "v19b_final",
+  "region": [
+    639.55078125,
+    568.26171875,
+    923.828125,
+    884.5703125
+  ],
+  "saved_camera": {
+    "position_m": [
+      567.8318438955955,
+      430.0826612075601,
+      698.4012302904856
+    ],
+    "target_m": [
+      13.27462627418344,
+      72.48602003734725,
+      16.454697981165612
+    ],
+    "vertical_span_m": 282.4717461548837,
+    "aspect": 1.7777777777777777
+  },
+  "mesh_source": "native",
+  "model_inference_executed": false,
+  "note": "Teaser city v19b (s1v2 lvl5221 22k / p2 x0_layout hkroad 10k / e2_seg w3 14k / mesh_seg hkroad 2k), road/ground/water post-processed face labels (tiles_rgpp), label set B."
+}
