@@ -10,7 +10,7 @@ Yoonchan Kim<sup>2</sup>,
 Namwoo Kim<sup>1,3</sup>,
 Donghyun Yoon<sup>1,3</sup>,
 [Yoonjin Yoon](https://sites.google.com/view/yoonjintrue/home?authuser=0)<sup>1,3</sup>,
-Seungryong Kim<sup>1</sup>
+[Seungryong Kim](https://scholar.google.com/citations?user=cIK1hS8AAAAJ&hl=ko)<sup>1</sup>
 
 <sup>1</sup>KAIST AI &nbsp;&nbsp; <sup>2</sup>Yonsei University &nbsp;&nbsp; <sup>3</sup>KAIST Urban Institute
 
