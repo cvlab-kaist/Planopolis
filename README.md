@@ -17,7 +17,7 @@ Donghyun Yoon<sup>1,3</sup>,
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://cvlab-kaist.github.io/Planopolis/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.16851-b31b1b)](https://arxiv.org/abs/2612.16851)
 
-<a href="https://cvlab-kaist.github.io/Planopolis/"><img src="assets/teaser.webp" alt="Planopolis teaser: a 1 km city generated from a layout, its semantic mesh, and text-controlled videos" width="100%"></a>
+https://github.com/user-attachments/assets/98c438ae-e811-474e-a317-342a5f71967b
 
 </div>
 
