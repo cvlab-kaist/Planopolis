@@ -2,7 +2,7 @@
 Planopolis weights: resolve the released weights (Hugging Face repo or a local folder) and build the models.
 
     w = Weights.resolve()                                  # latest weights from the default repo (revision "main")
-    w = Weights.resolve("cvlab-kaist/Planopolis", revision="<commit or tag>")
+    w = Weights.resolve("sangohkim/Planopolis", revision="<commit or tag>")
     w = Weights.resolve("/path/to/exported/folder")        # tools/export_weights.py output, no download
 
 Weight layout (tools/export_weights.py): planopolis.json (manifest) + one folder per component with config.json and
@@ -18,7 +18,7 @@ from typing import Dict, Optional
 import numpy as np
 import torch
 
-DEFAULT_REPO = os.environ.get("PLANOPOLIS_WEIGHTS", "cvlab-kaist/Planopolis")
+DEFAULT_REPO = os.environ.get("PLANOPOLIS_WEIGHTS", "sangohkim/Planopolis")
 MANIFEST = "planopolis.json"
 FORMAT = 1
 COMPONENTS = ("ss_flow", "voxel_semantic", "slat_flow", "face_semantic")

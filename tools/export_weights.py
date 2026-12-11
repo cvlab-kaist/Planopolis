@@ -3,7 +3,7 @@ Maintainers: pack trained checkpoints into the Hugging Face weight layout that p
 
     python tools/export_weights.py --out OUT_DIR \
         --ss_flow RUN_DIR:STEP --voxel_semantic RUN_DIR:STEP --slat_flow RUN_DIR:STEP --face_semantic CKPT.pt
-    huggingface-cli upload cvlab-kaist/Planopolis OUT_DIR .        # then the inference code picks it up (revision main)
+    huggingface-cli upload sangohkim/Planopolis OUT_DIR .        # then the inference code picks it up (revision main)
 
 Layout written to OUT_DIR:
     planopolis.json                  manifest: format, layout spec (labels, map / voxel geometry), components, the

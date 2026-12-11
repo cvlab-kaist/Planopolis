@@ -12,7 +12,7 @@ Input (MAP_DIR, see README "Input format"):
 
 The map is cut into overlapping 50 m windows that are generated jointly (MultiDiffusion), so any size works;
 time and memory grow with the area (130 x 130 m: 7.4 min, 26 GB of GPU memory with --batch_size 64 on an A6000).
-Weights: the latest release from Hugging Face (--weights, default cvlab-kaist/Planopolis; --revision to pin one).
+Weights: the latest release from Hugging Face (--weights, default sangohkim/Planopolis; --revision to pin one).
 """
 import argparse
 import os
@@ -29,7 +29,7 @@ def parse_args():
     p.add_argument("--region", default=None, help="x0,y0,x1,y1 in m (map frame); default the whole map")
 
     g = p.add_argument_group("weights")
-    g.add_argument("--weights", default=None, help="Hugging Face repo id or local folder (default $PLANOPOLIS_WEIGHTS or cvlab-kaist/Planopolis)")
+    g.add_argument("--weights", default=None, help="Hugging Face repo id or local folder (default $PLANOPOLIS_WEIGHTS or sangohkim/Planopolis)")
     g.add_argument("--revision", default=None, help="repo revision (branch, tag or commit); default the latest (main)")
     g.add_argument("--cache_dir", default=None, help="Hugging Face cache folder (default ~/.cache/huggingface)")
     g.add_argument("--offline", action="store_true", help="use only files already in the cache")

@@ -11,7 +11,7 @@ Python 3.10, PyTorch 2.6 (CUDA 12.4), `flash_attn` 2.7.4, and TRELLIS.2's CUDA e
 
 ## Weights
 
-By default `infer.py` downloads the **latest** release from Hugging Face. This is `cvlab-kaist/Planopolis` at revision
+By default `infer.py` downloads the **latest** release from Hugging Face. This is `sangohkim/Planopolis` at revision
 `main`; you can change the repo with `--weights` or `$PLANOPOLIS_WEIGHTS`. The release holds our four models:
 
 | component | role |
@@ -32,6 +32,8 @@ Weight options:
 - **Already-downloaded folder:** `--weights /path/to/folder`, any folder with `planopolis.json`.
 - **No network:** `--offline`.
 - **Local TRELLIS copies:** set `$PLANOPOLIS_TRELLIS_DIR`, laid out as `<dir>/<repo name>/<path>`.
+- **Private repo** (before the public release): log in first with `hf auth login`, or set `$HF_TOKEN`, using an
+  account with access to the repo.
 
 Maintainers create the release folder from training runs with `tools/export_weights.py`.
 
