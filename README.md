@@ -15,7 +15,7 @@ Donghyun Yoon<sup>1,3</sup>,
 <sup>1</sup>KAIST AI &nbsp;&nbsp; <sup>2</sup>Yonsei University &nbsp;&nbsp; <sup>3</sup>KAIST Urban Institute
 
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://cvlab-kaist.github.io/Planopolis/)
-![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.16851-b31b1b)](https://arxiv.org/abs/2612.16851)
 
 <a href="https://cvlab-kaist.github.io/Planopolis/"><img src="assets/teaser.webp" alt="Planopolis teaser: a 1 km city generated from a layout, its semantic mesh, and text-controlled videos" width="100%"></a>
 
