@@ -50,7 +50,7 @@ python infer.py --input MAP_DIR --output OUT
 `MAP_DIR` holds a semantic map (`semantic.png`), an absolute height map (`height.npy`) and `canvas.json`, at
 0.0977 m per pixel and of any size. The map is generated in overlapping 50 m windows (MultiDiffusion), giving
 `mesh.ply`, `mesh_raw.ply` and per-face semantics (`mesh_seg.ply`, `mesh_seg.npz`). The latest weights are
-downloaded from Hugging Face. See [docs/INFERENCE.md](docs/INFERENCE.md) for installation, the input format,
+downloaded from Hugging Face ([sangohkim/Planopolis](https://huggingface.co/sangohkim/Planopolis)). See [docs/INFERENCE.md](docs/INFERENCE.md) for installation, the input format,
 settings and outputs.
 
 ```bash
@@ -65,7 +65,7 @@ Cosmos; no safety guardrails are included). See [docs/VIDEO.md](docs/VIDEO.md).
 ## License
 
 - **Code:** MIT, see [LICENSE](LICENSE).
-- **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the model card on Hugging Face.
+- **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the [model card](https://huggingface.co/sangohkim/Planopolis) on Hugging Face.
   The video weights are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation under the
   [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
   (copy in [licenses/](licenses/NVIDIA_OPEN_MODEL_LICENSE.txt)); they are released under CC BY-NC 4.0 as its
@@ -77,7 +77,8 @@ Cosmos; no safety guardrails are included). See [docs/VIDEO.md](docs/VIDEO.md).
 
 ## Release Plan
 
-- [ ] Inference code
+- [x] Inference code
+- [x] Model weights
 - [ ] Training code
 - [ ] Data processing
 

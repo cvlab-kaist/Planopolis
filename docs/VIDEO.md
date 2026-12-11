@@ -31,7 +31,7 @@ does not import the TRELLIS.2 code).
 
 ### Weights
 
-- **Planopolis video weights** (`video/` in the Hugging Face repo, 3 GB): the LoRA, both trained control branches and
+- **Planopolis video weights** (`video/` in the [Hugging Face repo](https://huggingface.co/sangohkim/Planopolis), 3 GB): the LoRA, both trained control branches and
   the control embedders. Downloaded on first use like the scene weights (`--weights`, `--revision`, `--offline`).
 - **NVIDIA base models** (gated, [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)):
   accept the terms on Hugging Face for

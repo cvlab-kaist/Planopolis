@@ -43,7 +43,7 @@ SOFTWARE.
 
 ## Model weights
 
-- **The Planopolis weights** on Hugging Face are released under
+- **The Planopolis weights** on Hugging Face ([sangohkim/Planopolis](https://huggingface.co/sangohkim/Planopolis)) are released under
   [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - **The public TRELLIS decoders** the code downloads (`microsoft/TRELLIS-image-large`, `microsoft/TRELLIS.2-4B`) are
   under their own licenses (MIT).
