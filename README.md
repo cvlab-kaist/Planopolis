@@ -42,9 +42,44 @@ Generating realistic 3D urban scenes from top-down layouts remains challenging, 
 2. **Mesh with face semantics.** Predicted voxel semantics guide shape generation. Face semantics are then decoded, so every mesh face receives a label.
 3. **Geometry- and semantics-guided appearance.** Depth and semantics rendered from the mesh along a camera trajectory condition video diffusion. A text prompt sets the appearance.
 
+## Inference
+
+```bash
+python infer.py --input MAP_DIR --output OUT
+```
+
+`MAP_DIR` holds a semantic map (`semantic.png`), an absolute height map (`height.npy`) and `canvas.json`, at
+0.0977 m per pixel and of any size. The map is generated in overlapping 50 m windows (MultiDiffusion), giving
+`mesh.ply`, `mesh_raw.ply` and per-face semantics (`mesh_seg.ply`, `mesh_seg.npz`). The latest weights are
+downloaded from Hugging Face ([sangohkim/Planopolis](https://huggingface.co/sangohkim/Planopolis)). See [docs/INFERENCE.md](docs/INFERENCE.md) for installation, the input format,
+settings and outputs.
+
+```bash
+python video.py render --scene OUT          # camera path (road route by default, or --trajectory FILE) + renders
+python video.py generate --scene OUT        # street-level video (Cosmos-Transfer2.5 environment)
+```
+
+The video step drives a camera along the generated road (or your own camera path), renders semantics and depth from
+the mesh and generates a 5 s, 16 fps video per clip with the fine-tuned Cosmos-Transfer2.5 model (Built on NVIDIA
+Cosmos; no safety guardrails are included). See [docs/VIDEO.md](docs/VIDEO.md).
+
+## License
+
+- **Code:** MIT, see [LICENSE](LICENSE).
+- **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the [model card](https://huggingface.co/sangohkim/Planopolis) on Hugging Face.
+  The video weights are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation under the
+  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
+  (copy in [licenses/](licenses/NVIDIA_OPEN_MODEL_LICENSE.txt)); they are released under CC BY-NC 4.0 as its
+  Section 3.3 provides, and their use must also comply with it. The NVIDIA base models are downloaded from NVIDIA's
+  Hugging Face repositories, not redistributed here.
+- **Third-party code:** TRELLIS.2 and GenRecon (MIT); Cosmos-Transfer2.5 (Apache-2.0, installed separately, with a
+  patch in `patches/`); nvdiffrast is under its own license and installed separately.
+  See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Release Plan
 
-- [ ] Inference code
+- [x] Inference code
+- [x] Model weights
 - [ ] Training code
 - [ ] Data processing
 
