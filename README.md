@@ -41,6 +41,25 @@ Generating realistic 3D urban scenes from top-down layouts remains challenging, 
 2. **Mesh with face semantics.** Predicted voxel semantics guide shape generation. Face semantics are then decoded, so every mesh face receives a label.
 3. **Geometry- and semantics-guided appearance.** Depth and semantics rendered from the mesh along a camera trajectory condition video diffusion. A text prompt sets the appearance.
 
+## Inference
+
+```bash
+python infer.py --input MAP_DIR --output OUT
+```
+
+`MAP_DIR` holds a semantic map (`semantic.png`), an absolute height map (`height.npy`) and `canvas.json`, at
+0.0977 m per pixel and of any size. The map is generated in overlapping 50 m windows (MultiDiffusion), giving
+`mesh.ply`, `mesh_raw.ply` and per-face semantics (`mesh_seg.ply`, `mesh_seg.npz`). The latest weights are
+downloaded from Hugging Face. See [docs/INFERENCE.md](docs/INFERENCE.md) for installation, the input format,
+settings and outputs.
+
+## License
+
+- **Code:** MIT, see [LICENSE](LICENSE).
+- **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the model card on Hugging Face.
+- **Third-party code:** TRELLIS.2 and GenRecon (MIT); nvdiffrast is under its own license and installed separately.
+  See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Release Plan
 
 - [ ] Inference code
