@@ -124,3 +124,4 @@
 @media(max-width:480px){.hero-actions .button-soon{padding-inline:16px;gap:6px}.soon-tag{font-size:10px;padding:2px 6px}}
 /* 12-10: author homepage links */
 .authors a{color:inherit;text-decoration:underline;text-decoration-color:rgba(173,93,162,.35);text-underline-offset:3px;text-decoration-thickness:1px;transition:color .15s,text-decoration-color .15s}.authors a:hover,.authors a:focus-visible{color:#ad5da2;text-decoration-color:currentColor}
+a.button:hover{border-color:var(--purple);color:var(--ink)}
