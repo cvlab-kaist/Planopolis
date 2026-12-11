@@ -16,6 +16,7 @@ Donghyun Yoon<sup>1,3</sup>,
 
 [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://cvlab-kaist.github.io/Planopolis/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.16851-b31b1b)](https://arxiv.org/abs/2612.16851)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107)](https://huggingface.co/sangohkim/Planopolis)
 
 <a href="https://cvlab-kaist.github.io/Planopolis/"><img src="assets/teaser.png" alt="Planopolis teaser" width="100%"></a>
 
