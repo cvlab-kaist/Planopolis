@@ -25,6 +25,7 @@ Official implementation of **Planopolis**. Given a semantic map and a height map
 
 ## News
 
+- **2026-12**: Inference code and [model weights](https://huggingface.co/sangohkim/Planopolis) are released. See [Inference](#inference).
 - **2026-12**: The paper is on [arXiv](https://arxiv.org/abs/2612.16851). Code is coming soon.
 - **2026-12**: The [project page](https://cvlab-kaist.github.io/Planopolis/) is online. The paper and code are coming soon.
 
