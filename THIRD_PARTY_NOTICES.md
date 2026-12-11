@@ -7,7 +7,6 @@
 | `planopolis/` | Forked from GenRecon (Katharina Schmid, MIT; see `LICENSE`). | MIT |
 | `planopolis/models`, `planopolis/modules`, `planopolis/representations`, `planopolis/pipelines/samplers` | Adapted from [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (Microsoft, MIT). | MIT, notice below |
 | `planopolis/utils/mesh_seg.py` | Inference parts of the face semantic decoder, from a TRELLIS.2 fork. | MIT, notice below |
-| `planopolis_video/cosmos/`, `planopolis_video/road_grow.py` | Inference code of the Planopolis video model (Planopolis authors), built on [Cosmos-Transfer2.5](https://github.com/nvidia-cosmos/cosmos-transfer2.5) (NVIDIA, Apache-2.0), which it imports. | MIT (this repository); Cosmos-Transfer2.5: Apache-2.0 |
 | `patches/cosmos-transfer2.5-2ff49d0-control-gating.patch` | A modification of Cosmos-Transfer2.5's `minimal_v4_lvg_dit_control_vace.py` (Apache-2.0). | Apache-2.0 |
 
 ```
