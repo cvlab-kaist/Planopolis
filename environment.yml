@@ -1,0 +1,35 @@
+# Planopolis inference environment (infer.py, video.py render). Tested on Linux x86_64, NVIDIA driver >= 550.
+#   conda env create -f environment.yml
+#   conda activate planopolis
+#   bash install_extensions.sh        # flash-attn and TRELLIS.2's CUDA extensions (needs a GPU; 15-30 min of compiling)
+# The video model (video.py generate) runs in a separate Cosmos-Transfer2.5 environment, see docs/VIDEO.md.
+name: planopolis
+channels:
+  - nvidia/label/cuda-12.4.1
+  - conda-forge
+dependencies:
+  - python=3.10
+  - cuda-toolkit=12.4.1          # nvcc + headers to build the CUDA extensions (matches torch's cu124)
+  - gxx_linux-64=12              # host compiler supported by CUDA 12.4
+  - git
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.6.0
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - trimesh==5.1.1
+      - plyfile==1.1.5
+      - safetensors==0.8.0
+      - huggingface_hub==1.33.0
+      - hf-xet
+      - easydict==1.13
+      - pillow
+      - tqdm
+      - zstandard
+      - opencv-python-headless==5.0.0.93
+      - imageio==2.38.0
+      - imageio-ffmpeg
+      - ninja
+      - setuptools
+      - wheel

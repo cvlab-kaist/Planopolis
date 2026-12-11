@@ -4,10 +4,23 @@
 
 ## Installation
 
-Planopolis runs in the [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) environment. The code was tested with
-Python 3.10, PyTorch 2.6 (CUDA 12.4), `flash_attn` 2.7.4, and TRELLIS.2's CUDA extensions `o_voxel`, `cumesh`,
-`flex_gemm`, `nvdiffrast` and `utils3d`. On top of that it uses `trimesh`, `scipy`, `safetensors`,
-`huggingface_hub`, `easydict` and `pillow`.
+Linux with an NVIDIA GPU (driver >= 550) and [conda](https://docs.conda.io/en/latest/miniconda.html):
+
+```bash
+git clone https://github.com/cvlab-kaist/Planopolis.git && cd Planopolis
+conda env create -f environment.yml     # Python 3.10, PyTorch 2.6 (CUDA 12.4), CUDA toolkit 12.4 for the builds
+conda activate planopolis
+bash install_extensions.sh              # flash-attn + TRELLIS.2's CUDA extensions
+```
+
+The environment downloads about 5 GB. Compiling the extensions takes 15-30 min.
+
+`install_extensions.sh` installs `flash_attn` 2.7.4.post1 (prebuilt wheel) and builds `nvdiffrast` 0.4.0 and
+TRELLIS.2's `cumesh`, `flex_gemm` and `o_voxel` from pinned commits, for the GPUs it finds. To build for other
+GPUs, set `TORCH_CUDA_ARCH_LIST` (e.g. `"8.0;8.6;8.9"`). `MAX_JOBS` sets the number of parallel compile jobs
+(default 4). This is the [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) environment, reduced to what inference
+needs. The same environment runs `video.py render`; the video model itself needs a second environment (see
+[VIDEO.md](VIDEO.md)).
 
 ## Weights
 
