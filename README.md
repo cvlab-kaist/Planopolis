@@ -86,14 +86,15 @@ Cosmos; no safety guardrails are included). See [docs/VIDEO.md](docs/VIDEO.md).
 
 ## Citation
 
-If you find this work useful, please cite:
+If you find this work useful, please cite the [paper](https://arxiv.org/abs/2612.16851):
 
 ```bibtex
-@misc{kim_planopolis,
-  title  = {Planopolis: From a Single Layout to a Realistic 3D Urban World},
+@article{kim2026planopolis,
+  title = {Planopolis: From a Single Layout to a Realistic 3D Urban World},
   author = {Sangoh Kim and Jinhyeok Choi and Soojong Jeon and Youngjin Shin and
             Yoonchan Kim and Namwoo Kim and Donghyun Yoon and Yoonjin Yoon and
             Seungryong Kim},
-  note   = {Manuscript}
+  journal = {arXiv preprint arXiv:2612.16851},
+  year = {2026}
 }
 ```
