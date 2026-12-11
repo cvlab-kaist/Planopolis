@@ -50,5 +50,7 @@ SOFTWARE.
 - **The NVIDIA Cosmos models** the video step downloads (`nvidia/Cosmos-Transfer2.5-2B`, `nvidia/Cosmos-Predict2.5-2B`,
   `nvidia/Cosmos-Reason1-7B`) are under the
   [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
-  (gated on Hugging Face). The Planopolis video weights are derived from Cosmos-Transfer2.5-2B and are also subject
-  to that license.
+  (gated on Hugging Face; a copy of the agreement is in [licenses/](licenses/NVIDIA_OPEN_MODEL_LICENSE.txt)).
+- **The Planopolis video weights** are a Derivative Model of Cosmos-Transfer2.5-2B: Licensed by NVIDIA Corporation
+  under the NVIDIA Open Model License. Built on NVIDIA Cosmos. They are released under CC BY-NC 4.0 as provided for in
+  Section 3.3 of that agreement, and their use must also comply with it. No safety guardrails are included.

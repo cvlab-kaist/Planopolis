@@ -42,6 +42,18 @@ does not import the TRELLIS.2 code).
   checkpoints (base DiT), the Wan2.1 VAE (`tokenizer.pth`) and the Reason1 text encoder (~17 GB). They are downloaded
   into the Hugging Face cache, not redistributed with Planopolis.
 
+### License and safety
+
+Built on NVIDIA Cosmos. The video weights are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA
+Corporation under the NVIDIA Open Model License. They are released under CC BY-NC 4.0 as provided for in Section 3.3
+of that agreement, and their use must also comply with it (`video/NOTICE` and a copy of the agreement,
+`video/NVIDIA_OPEN_MODEL_LICENSE.txt`, come with the weights; the copy is also in `licenses/`).
+
+No safety guardrails are included: `video.py` runs the model without the prompt and video guardrails of the Cosmos
+inference pipeline (prompt blocklist and classifier, video content filter, face blur). If you deploy the model, you
+are responsible for adding appropriate safety mechanisms, e.g. the guardrails of
+[cosmos-transfer2.5](https://github.com/nvidia-cosmos/cosmos-transfer2.5).
+
 ## Camera path (step 1)
 
 ```bash

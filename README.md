@@ -59,16 +59,18 @@ python video.py generate --scene OUT        # street-level video (Cosmos-Transfe
 ```
 
 The video step drives a camera along the generated road (or your own camera path), renders semantics and depth from
-the mesh and generates a 5 s, 16 fps video per clip with the fine-tuned Cosmos-Transfer2.5 model. See
-[docs/VIDEO.md](docs/VIDEO.md).
+the mesh and generates a 5 s, 16 fps video per clip with the fine-tuned Cosmos-Transfer2.5 model (Built on NVIDIA
+Cosmos; no safety guardrails are included). See [docs/VIDEO.md](docs/VIDEO.md).
 
 ## License
 
 - **Code:** MIT, see [LICENSE](LICENSE).
 - **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the model card on Hugging Face.
-  The video weights are a fine-tune of NVIDIA Cosmos-Transfer2.5-2B and are also subject to the
-  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/);
-  the NVIDIA base models are downloaded from NVIDIA's Hugging Face repositories, not redistributed here.
+  The video weights are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation under the
+  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
+  (copy in [licenses/](licenses/NVIDIA_OPEN_MODEL_LICENSE.txt)); they are released under CC BY-NC 4.0 as its
+  Section 3.3 provides, and their use must also comply with it. The NVIDIA base models are downloaded from NVIDIA's
+  Hugging Face repositories, not redistributed here.
 - **Third-party code:** TRELLIS.2 and GenRecon (MIT); Cosmos-Transfer2.5 (Apache-2.0, installed separately, with a
   patch in `patches/`); nvdiffrast is under its own license and installed separately.
   See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

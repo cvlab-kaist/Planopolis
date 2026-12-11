@@ -182,9 +182,11 @@ def main():
 
 VIDEO_LICENSE = """
 
-The video weights (`video/`) are derived from NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation under the
-[NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/);
-their use is also subject to that license."""
+The video weights (`video/`) are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation
+under the [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/).
+They are released under CC BY-NC 4.0 as provided for in its Section 3.3, and their use, reproduction and distribution
+must also comply with that agreement. `video/NOTICE` and `video/NVIDIA_OPEN_MODEL_LICENSE.txt` (a copy of the agreement)
+go with them."""
 
 
 def model_card(m: dict) -> str:
@@ -206,6 +208,12 @@ rendered from the generated mesh along a camera path into a 5 s, 16 fps street-l
 from the code repository (docs/VIDEO.md). The NVIDIA base models are downloaded from NVIDIA's gated repos (accept their
 terms on Hugging Face first) at pinned revisions, not stored here:
 {ext_list("video")}
+
+Built on NVIDIA Cosmos.
+
+No safety guardrails are included: `video.py` runs the model without the prompt and video guardrails of the Cosmos
+inference pipeline. If you deploy the model, you are responsible for adding appropriate safety mechanisms, e.g. the
+guardrails of [cosmos-transfer2.5](https://github.com/nvidia-cosmos/cosmos-transfer2.5).
 """
     labels = ", ".join(f"{i} {n}" for i, n in enumerate(m["spec"]["label_names"]))
     return f"""---

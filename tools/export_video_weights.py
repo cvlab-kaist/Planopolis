@@ -46,6 +46,23 @@ DEFAULT_PROMPTS = {
                "visible. The camera motion remains smooth and steady throughout."),
 }
 
+# NVIDIA Open Model License section 3.1: a copy of the agreement and this notice go with the derivative weights
+NVIDIA_LICENSE = Path(__file__).resolve().parents[1] / "licenses" / "NVIDIA_OPEN_MODEL_LICENSE.txt"
+NOTICE = """Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+
+Built on NVIDIA Cosmos.
+
+The Planopolis video weights in this folder (model.safetensors) are a Derivative Model of NVIDIA Cosmos-Transfer2.5-2B
+(https://huggingface.co/nvidia/Cosmos-Transfer2.5-2B): LoRA adapters plus the seg and depth control branches and
+control embedders, fine-tuned from NVIDIA's checkpoints. They are licensed under CC BY-NC 4.0
+(https://creativecommons.org/licenses/by-nc/4.0/), as provided for in Section 3.3 of the NVIDIA Open Model License;
+their use, reproduction and distribution must also comply with that agreement (NVIDIA_OPEN_MODEL_LICENSE.txt in this
+folder). The NVIDIA base models are not included; they are downloaded from NVIDIA's repositories under their own terms.
+
+No safety guardrails are included. If you deploy the model, you are responsible for adding appropriate safety
+mechanisms, e.g. the guardrails of https://github.com/nvidia-cosmos/cosmos-transfer2.5.
+"""
+
 
 def read_model_state(checkpoint):
     import torch
@@ -80,6 +97,8 @@ def main():
     vdir.mkdir(parents=True, exist_ok=True)
     save_file({k: v.contiguous() for k, v in state.items()}, str(vdir / "model.safetensors"),
               metadata={"format": "pt", "step": str(meta["step"])})
+    (vdir / "NOTICE").write_text(NOTICE)
+    (vdir / "NVIDIA_OPEN_MODEL_LICENSE.txt").write_text(NVIDIA_LICENSE.read_text())
     n_params = sum(v.numel() for k, v in state.items() if not k.endswith("_extra_state"))
     lora = sum(v.numel() for k, v in state.items() if "lora_" in k)
     config = dict(
