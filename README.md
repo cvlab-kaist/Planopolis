@@ -53,11 +53,24 @@ python infer.py --input MAP_DIR --output OUT
 downloaded from Hugging Face. See [docs/INFERENCE.md](docs/INFERENCE.md) for installation, the input format,
 settings and outputs.
 
+```bash
+python video.py render --scene OUT          # camera path (road route by default, or --trajectory FILE) + renders
+python video.py generate --scene OUT        # street-level video (Cosmos-Transfer2.5 environment)
+```
+
+The video step drives a camera along the generated road (or your own camera path), renders semantics and depth from
+the mesh and generates a 5 s, 16 fps video per clip with the fine-tuned Cosmos-Transfer2.5 model. See
+[docs/VIDEO.md](docs/VIDEO.md).
+
 ## License
 
 - **Code:** MIT, see [LICENSE](LICENSE).
 - **Model weights:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see the model card on Hugging Face.
-- **Third-party code:** TRELLIS.2 and GenRecon (MIT); nvdiffrast is under its own license and installed separately.
+  The video weights are a fine-tune of NVIDIA Cosmos-Transfer2.5-2B and are also subject to the
+  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/);
+  the NVIDIA base models are downloaded from NVIDIA's Hugging Face repositories, not redistributed here.
+- **Third-party code:** TRELLIS.2 and GenRecon (MIT); Cosmos-Transfer2.5 (Apache-2.0, installed separately, with a
+  patch in `patches/`); nvdiffrast is under its own license and installed separately.
   See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Release Plan

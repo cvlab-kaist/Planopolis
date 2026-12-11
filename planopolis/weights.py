@@ -56,7 +56,8 @@ class Weights:
             from huggingface_hub import snapshot_download
 
             log(f"weights: {weights}@{revision or 'main'} (Hugging Face)")
-            root = snapshot_download(repo_id=weights, revision=revision, cache_dir=cache_dir, local_files_only=local_files_only)
+            root = snapshot_download(repo_id=weights, revision=revision, cache_dir=cache_dir, local_files_only=local_files_only,
+                                     ignore_patterns=["video/*"])  # the video model: planopolis_video, only when used
             source = f"{weights}@{revision or 'main'}"
         path = os.path.join(root, MANIFEST)
         if not os.path.exists(path):
@@ -69,6 +70,8 @@ class Weights:
             raise ValueError(f"{path}: missing components {missing}")
         external = {}
         for name, e in manifest["external"].items():
+            if e.get("group", "scene") != "scene":  # e.g. the NVIDIA video base models: planopolis_video fetches them
+                continue
             external[name] = cls._fetch_external(e, cache_dir, local_files_only)
         return cls(root, manifest, external, source)
 
@@ -110,7 +113,8 @@ class Weights:
     def describe(self) -> dict:
         return {"source": self.source, "version": self.manifest.get("version"), "created": self.manifest.get("created"),
                 "components": {k: v.get("source") for k, v in self.manifest["components"].items()},
-                "external": {k: f"{v['repo']}@{v.get('revision')}:{v['path']}" for k, v in self.manifest["external"].items()}}
+                "external": {k: f"{v['repo']}@{v.get('revision')}:{v['path']}" for k, v in self.manifest["external"].items()
+                             if v.get("group", "scene") == "scene"}}
 
     # ---- models ---------------------------------------------------------------------------------------
     def ss_flow(self, device="cuda"):

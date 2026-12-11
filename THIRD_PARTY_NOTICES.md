@@ -7,6 +7,8 @@
 | `planopolis/` | Forked from GenRecon (Katharina Schmid, MIT; see `LICENSE`). | MIT |
 | `planopolis/models`, `planopolis/modules`, `planopolis/representations`, `planopolis/pipelines/samplers` | Adapted from [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (Microsoft, MIT). | MIT, notice below |
 | `planopolis/utils/mesh_seg.py` | Inference parts of the face semantic decoder, from a TRELLIS.2 fork. | MIT, notice below |
+| `planopolis_video/cosmos/`, `planopolis_video/road_grow.py` | Inference code of the Planopolis video model (Planopolis authors), built on [Cosmos-Transfer2.5](https://github.com/nvidia-cosmos/cosmos-transfer2.5) (NVIDIA, Apache-2.0), which it imports. | MIT (this repository); Cosmos-Transfer2.5: Apache-2.0 |
+| `patches/cosmos-transfer2.5-2ff49d0-control-gating.patch` | A modification of Cosmos-Transfer2.5's `minimal_v4_lvg_dit_control_vace.py` (Apache-2.0). | Apache-2.0 |
 
 ```
 MIT License
@@ -37,6 +39,8 @@ SOFTWARE.
 - `nvdiffrast` (and `nvdiffrec`, if installed) are under the NVIDIA Source Code License (non-commercial).
   They are installed separately and not redistributed here.
 - `o_voxel`, `cumesh` and `flex_gemm` come with TRELLIS.2 (MIT).
+- `cosmos-transfer2.5` / `cosmos-oss` ([nvidia-cosmos/cosmos-transfer2.5](https://github.com/nvidia-cosmos/cosmos-transfer2.5),
+  Apache-2.0) and their dependencies form the environment of the video step. They are installed separately.
 
 ## Model weights
 
@@ -44,3 +48,8 @@ SOFTWARE.
   [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - **The public TRELLIS decoders** the code downloads (`microsoft/TRELLIS-image-large`, `microsoft/TRELLIS.2-4B`) are
   under their own licenses (MIT).
+- **The NVIDIA Cosmos models** the video step downloads (`nvidia/Cosmos-Transfer2.5-2B`, `nvidia/Cosmos-Predict2.5-2B`,
+  `nvidia/Cosmos-Reason1-7B`) are under the
+  [NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
+  (gated on Hugging Face). The Planopolis video weights are derived from Cosmos-Transfer2.5-2B and are also subject
+  to that license.

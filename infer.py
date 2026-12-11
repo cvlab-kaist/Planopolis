@@ -13,6 +13,8 @@ Input (MAP_DIR, see README "Input format"):
 The map is cut into overlapping 50 m windows that are generated jointly (MultiDiffusion), so any size works;
 time and memory grow with the area (130 x 130 m: 7.4 min, 26 GB of GPU memory with --batch_size 64 on an A6000).
 Weights: the latest release from Hugging Face (--weights, default sangohkim/Planopolis; --revision to pin one).
+Video: --video renders a street-level camera path (the road route, or --trajectory) and, with --video_python (the
+Cosmos-Transfer2.5 environment), generates its appearance video; see video.py and docs/VIDEO.md.
 """
 import argparse
 import os
@@ -54,6 +56,16 @@ def parse_args():
     g.add_argument("--raw_seg_ply", action="store_true", help="also write mesh_raw_seg.ply (all faces, coloured)")
     g.add_argument("--world_coords", action="store_true", help="meshes in the map frame (default: metres from the grid origin)")
     g.add_argument("--y_up", action="store_true", help="export meshes y-up (default z-up)")
+
+    g = p.add_argument_group("video (video.py; needs face semantics)")
+    g.add_argument("--video", action="store_true", help="also render a camera path through the scene (video.py render) and, "
+                   "with --video_python, generate its video (video.py generate)")
+    g.add_argument("--trajectory", default=None, help="camera file for the video (default: the road route)")
+    g.add_argument("--video_clips", default="1", help="5 s clips along the path: 1 (default), N or all")
+    g.add_argument("--prompt", default=None, help="video text prompt (default: the release's street prompt)")
+    g.add_argument("--video_python", default=os.environ.get("PLANOPOLIS_VIDEO_PYTHON"),
+                   help="python of the Cosmos-Transfer2.5 environment (default $PLANOPOLIS_VIDEO_PYTHON); "
+                        "without it the video step stops after the renders and prints the command")
     return p.parse_args()
 
 
@@ -82,6 +94,29 @@ def main():
         seed=opt.seed, ss_w=opt.ss_w, slat_w=opt.slat_w, overlap=opt.overlap, min_coverage=opt.min_coverage,
         subdiv_thresh=opt.subdiv_thresh,
     )
+    if opt.video:
+        run_video(opt)
+
+
+def run_video(opt):
+    import shlex
+    import subprocess
+
+    if opt.no_face_semantics:
+        raise SystemExit("--video needs the face semantics (drop --no_face_semantics)")
+    from planopolis_video.controls import render_clips
+
+    clips = "all" if opt.video_clips == "all" else int(opt.video_clips)
+    dirs = render_clips(opt.output, camera_file=opt.trajectory, clips=clips, prompt=opt.prompt, device=opt.device)
+    cmd = ["video.py", "generate", "--scene", opt.output, "--name", os.path.basename(os.path.dirname(dirs[0]))]
+    for k in ("weights", "revision", "cache_dir"):
+        if getattr(opt, k):
+            cmd += [f"--{k}", getattr(opt, k)]
+    cmd += ["--offline"] if opt.offline else []
+    if not opt.video_python:
+        print("video step 2 (Cosmos-Transfer2.5 environment):\n  python " + " ".join(shlex.quote(c) for c in cmd))
+        return
+    subprocess.run([opt.video_python, os.path.join(ROOT, cmd[0])] + cmd[1:], check=True, cwd=ROOT)
 
 
 if __name__ == "__main__":

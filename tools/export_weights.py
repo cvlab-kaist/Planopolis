@@ -180,10 +180,33 @@ def main():
     print("wrote", os.path.join(opt.out, "planopolis.json"), "and README.md (model card)")
 
 
+VIDEO_LICENSE = """
+
+The video weights (`video/`) are derived from NVIDIA Cosmos-Transfer2.5-2B, licensed by NVIDIA Corporation under the
+[NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/);
+their use is also subject to that license."""
+
+
 def model_card(m: dict) -> str:
     rows = "\n".join(f"| `{k}` | {v['params'] / 1e6:.0f} M | {v['source'].get('run', '')} (step {v['source'].get('step')}) |"
                      for k, v in m["components"].items())
-    ext = "\n".join(f"- `{k}`: `{v['repo']}` @ `{v['revision'][:7]}`, `{v['path']}`" for k, v in m["external"].items())
+    def ext_list(group):
+        return "\n".join(f"- `{k}`: `{v['repo']}` @ `{v['revision'][:7]}`" + (f", `{v['path']}`" if v.get("path") else " (snapshot)")
+                         for k, v in m["external"].items() if v.get("group", "scene") == group)
+
+    ext = ext_list("scene")
+    video = ""
+    if "video" in m["components"]:
+        video = f"""
+## Video
+
+`video/` holds the appearance video model: a fine-tune (LoRA r32 plus the seg and depth control branches) of
+[NVIDIA Cosmos-Transfer2.5-2B](https://huggingface.co/nvidia/Cosmos-Transfer2.5-2B) that turns semantics and depth
+rendered from the generated mesh along a camera path into a 5 s, 16 fps street-level video. Use it with `video.py`
+from the code repository (docs/VIDEO.md). The NVIDIA base models are downloaded from NVIDIA's gated repos (accept their
+terms on Hugging Face first) at pinned revisions, not stored here:
+{ext_list("video")}
+"""
     labels = ", ".join(f"{i} {n}" for i, n in enumerate(m["spec"]["label_names"]))
     return f"""---
 license: cc-by-nc-4.0
@@ -210,12 +233,12 @@ The public TRELLIS decoders are downloaded from Microsoft's repos (MIT) at pinne
 {ext}
 
 **Classes** (`semantic.png` stores the class id + 1): {labels}.
-
+{video}
 ## License
 
 The weights in this repository are licensed under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use, with attribution.
-The code is MIT.
+The code is MIT.{VIDEO_LICENSE if video else ""}
 """
 
 
