@@ -1,0 +1,53 @@
+{
+  "sources": {
+    "city-geometry.webp": "/data/sangoh/uwm/final_qual/teaser_city/render_v19b_full_rgpp/render/final/untextured_user_az116.png",
+    "city-semantics.webp": "/data/sangoh/uwm/final_qual/teaser_city/render_v19b_full_rgpp/render/final/segmented_user_az116.png"
+  },
+  "source_sha256": {
+    "/data/sangoh/uwm/final_qual/teaser_city/render_v19b_full_rgpp/render/final/untextured_user_az116.png": "38caebb2eead622535449f53593153823a2208675a95a5d85332fdecc41b239b",
+    "/data/sangoh/uwm/final_qual/teaser_city/render_v19b_full_rgpp/render/final/segmented_user_az116.png": "56308930c74a3776895b593efd631a3de5701833258043a1bdb5a9d1d75c334d"
+  },
+  "camera": [
+    {
+      "name": "user_az116",
+      "type": "persp",
+      "eye": [
+        2136.359,
+        -258.133,
+        1080.8709392089843
+      ],
+      "target": [
+        591.21,
+        511.707,
+        -0.306060791015625
+      ],
+      "fov_x": 36.0,
+      "res": [
+        3200,
+        2504
+      ],
+      "canvas_eye": [
+        2136.359,
+        -258.133,
+        1081.177
+      ],
+      "canvas_target": [
+        591.21,
+        511.707,
+        0
+      ]
+    }
+  ],
+  "mesh": "/mnt/storage/sangoh/teaser_city/gen_v19b_final/v19b_4gpu (job-7 models; road/ground/water post-processed)",
+  "crop_xyxy": [
+    0,
+    427,
+    3200,
+    2354
+  ],
+  "size": [
+    1800,
+    1084
+  ],
+  "processing": "white background connected to border -> transparent; shared crop; LANCZOS resize"
+}

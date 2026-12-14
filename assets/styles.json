@@ -1,0 +1,57 @@
+[
+  {
+    "id": "golden_hour_sunset",
+    "title": "Golden hour",
+    "caption": "Sunset lighting",
+    "prompt": "Sunset, warm light, and long shadows.",
+    "video": "assets/style-golden_hour_sunset.mp4",
+    "poster": "assets/style-golden_hour_sunset.webp",
+    "source_sample_id": "carla_03_w3/supp_road_00",
+    "seed": 1465418813,
+    "full_prompt": "Show the neighborhood during the final warm minutes before sunset. A low sun outside the camera view sends long, consistent diagonal shadows across the road and illuminates facade edges with rich amber and copper light. Windows catch soft orange reflections, while shaded walls and pavement retain cool blue-violet tones with visible texture. The sky transitions gently from pale gold near the horizon to dusty peach and muted lavender above. Tree canopies glow around their edges, and small existing lamps or interior windows begin to show a restrained warm light. Keep the air mostly clear with only a delicate atmospheric depth in the distance. Use realistic exposure and a wide but natural tonal range, preserving detail in both bright masonry and deep shade. The mood is warm, tranquil, cinematic, and distinctly late in the day.\n\nA cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity."
+  },
+  {
+    "id": "winter_snow",
+    "title": "Winter",
+    "caption": "Snow and overcast lighting",
+    "prompt": "Winter snowfall under an overcast sky.",
+    "video": "assets/style-winter_snow.mp4",
+    "poster": "assets/style-winter_snow.webp",
+    "source_sample_id": "carla_03_w3/supp_road_00",
+    "seed": 1465418813,
+    "full_prompt": "Show the neighborhood during a gentle winter snowfall under a bright overcast sky. Fresh snow rests on roofs, ledges, branches, wall tops, and the edges of the existing sidewalks. The controlled road remains visibly continuous, with a thin compacted snowy surface, darker slushy patches, and subtle granular texture rather than a featureless white sheet. Existing vegetation has a winter appearance with sparse foliage, frost-coated branches, or snow-dusted evergreen surfaces as appropriate to its silhouette. Warm window light provides small amber accents against a cool palette of white, pale blue, charcoal, and muted stone. A few soft snowflakes drift through the foreground at believable sizes. Use diffuse light, soft contact shadows, detailed snow accumulation, and stable exposure to convey a cold, quiet winter day while keeping the underlying street geometry legible.\n\nA cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity."
+  },
+  {
+    "id": "blue_hour_rain",
+    "title": "Blue hour",
+    "caption": "Rain after sunset",
+    "prompt": "Rain and wet surfaces after sunset.",
+    "video": "assets/style-blue_hour_rain.mp4",
+    "poster": "assets/style-blue_hour_rain.webp",
+    "source_sample_id": "carla_03_w3/supp_road_00",
+    "seed": 1465418813,
+    "full_prompt": "Show the same street during steady rain at blue hour, shortly after sunset. The sky is a deep desaturated blue, and diffuse cool ambient light fills the scene. Existing street lamps, storefront windows, and small signs emit warm amber light that stretches into broken reflections across wet asphalt and shallow puddles. Render rain-darkened stone, damp plaster, glossy leaves, tiny water beads on metal, and gentle ripples where rain strikes standing water. Fine rain streaks are visible against darker surfaces without obscuring the architecture or creating a heavy visual veil. Keep reflections tied to the locations of the actual light sources and stable as the camera moves. The contrast between cool outdoor light and warm interiors should produce a quiet, immersive rainy-evening atmosphere with realistic water behavior and richly detailed surfaces.\n\nA cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity."
+  },
+  {
+    "id": "paris_haussmann",
+    "title": "Paris",
+    "caption": "Haussmann-style buildings",
+    "prompt": "Parisian limestone facades and iron balconies.",
+    "video": "assets/style-paris_haussmann.mp4",
+    "poster": "assets/style-paris_haussmann.webp",
+    "source_sample_id": "carla_03_w3/supp_road_00",
+    "seed": 1465418813,
+    "full_prompt": "Give this street the refined character of a Parisian Haussmann neighborhood. Dress the existing building volumes in softly weathered cream limestone, with tall regularly spaced French windows, carved horizontal cornices, dark wrought-iron balconies, and gray zinc roof finishes. At street level, use deep green and burgundy shopfronts, striped canvas awnings, restrained French-style signage, and warm cafe interiors behind reflective glass. Existing sidewalk furniture should resemble small wicker cafe chairs, round metal tables, dark bollards, and traditional street lamps. Plane-tree foliage casts broken shadows across textured asphalt and pale stone curbs. Soft late-morning daylight reveals the grain of the masonry, faint soot beneath ledges, and subtle reflections in the windows. The mood is elegant, inhabited, and observational rather than a monumental tourist postcard.\n\nA cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity."
+  },
+  {
+    "id": "cyberpunk_neon",
+    "title": "Neon nights",
+    "caption": "Night lighting and neon signs",
+    "prompt": "Nighttime with cyan and magenta neon lighting.",
+    "video": "assets/style-cyberpunk_neon.mp4",
+    "poster": "assets/style-cyberpunk_neon.webp",
+    "source_sample_id": "carla_03_w3/supp_road_00",
+    "seed": 1465418813,
+    "full_prompt": "Give the controlled street a dense cyberpunk-night appearance while retaining its recognizable urban structure. Existing facades are clad in dark brushed metal, worn concrete, smoked glass, compact luminous sign panels, and fine exposed utility details. Cyan, magenta, violet, and warm red light sources create localized pools of color and coherent reflections on rain-wet asphalt. Use readable architectural layering, dark window recesses, small illuminated storefront details, and restrained surface wear rather than a uniform neon glow. Vegetation, where present, is lit by the nearby colored lights and remains rooted in its controlled location. A thin atmospheric haze softens distant light sources without hiding foreground depth. The sky is very dark blue. The scene should feel technologically dense, nocturnal, cinematic, and physically grounded, with stable signage, consistent light placement, and believable wet-surface reflections.\n\nA cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "source_mesh": "/mnt/storage/sangoh/teaser_city/gen_v19b_final/v19b_4gpu/mesh_raw.ply",
+  "source_labels": "/data/sangoh/uwm/final_qual/teaser_city/render_v19b/tiles_rgpp/relabel.json",
+  "region": [
+    639.55078125,
+    568.26171875,
+    923.828125,
+    884.5703125
+  ],
+  "camera": {
+    "position_m": [
+      567.8318438955955,
+      430.0826612075601,
+      698.4012302904856
+    ],
+    "target_m": [
+      13.27462627418344,
+      72.48602003734725,
+      16.454697981165612
+    ],
+    "vertical_span_m": 282.4717461548837,
+    "aspect": 1.7777777777777777
+  },
+  "source_faces": 116062203,
+  "tiles": 9,
+  "decimation": false,
+  "resolution": [
+    1600,
+    900
+  ],
+  "supersample": 2,
+  "renderer": "nvdiffrast bounded original-triangle rasterization with sun shadows",
+  "elapsed_seconds": 236.06,
+  "gpu": "0"
+}

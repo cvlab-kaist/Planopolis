@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "video": "assets/applications/urban-analysis/v2-330e5d950670-winter-semantic-shadows.mp4",
+  "tile_width": 768,
+  "tile_height": 768,
+  "columns": 2,
+  "rows": 1,
+  "frames": 49,
+  "fps": 5,
+  "duration_seconds": 9.8,
+  "hours": [
+    8.0,
+    8.166666666666666,
+    8.333333333333332,
+    8.499999999999998,
+    8.666666666666664,
+    8.83333333333333,
+    8.999999999999996,
+    9.166666666666663,
+    9.333333333333329,
+    9.499999999999995,
+    9.66666666666666,
+    9.833333333333327,
+    9.999999999999993,
+    10.166666666666659,
+    10.333333333333325,
+    10.499999999999991,
+    10.666666666666657,
+    10.833333333333323,
+    10.99999999999999,
+    11.166666666666655,
+    11.333333333333321,
+    11.499999999999988,
+    11.666666666666654,
+    11.83333333333332,
+    11.999999999999986,
+    12.166666666666652,
+    12.333333333333318,
+    12.499999999999984,
+    12.66666666666665,
+    12.833333333333316,
+    12.999999999999982,
+    13.166666666666648,
+    13.333333333333314,
+    13.49999999999998,
+    13.666666666666647,
+    13.833333333333313,
+    13.999999999999979,
+    14.166666666666645,
+    14.33333333333331,
+    14.499999999999977,
+    14.666666666666643,
+    14.833333333333309,
+    14.999999999999975,
+    15.166666666666641,
+    15.333333333333307,
+    15.499999999999973,
+    15.66666666666664,
+    15.833333333333306,
+    15.999999999999972
+  ],
+  "time_basis": "local solar time",
+  "sample_interval_minutes": 10,
+  "season": "winter",
+  "season_label": "Winter solstice",
+  "declination_degrees": -23.44,
+  "latitude": 35.69284138163016,
+  "panels": [
+    {
+      "id": "before",
+      "label": "Before",
+      "poster": "assets/applications/urban-analysis/v2-330e5d950670-shadow-before-poster.png",
+      "atlas_index": 0,
+      "poster_frame": 0,
+      "poster_hour": 8.0
+    },
+    {
+      "id": "after",
+      "label": "After",
+      "poster": "assets/applications/urban-analysis/v2-330e5d950670-shadow-after-poster.png",
+      "atlas_index": 1,
+      "poster_frame": 0,
+      "poster_hour": 8.0
+    }
+  ],
+  "layouts": {
+    "before": {
+      "semantic": "assets/applications/urban-analysis/v2-330e5d950670-layout-semantic-before.png",
+      "height": "assets/applications/urban-analysis/v2-330e5d950670-layout-height-before.png",
+      "width": 1331,
+      "height_px": 1331,
+      "height_limits_m": [
+        0.0,
+        59.88999938964844
+      ],
+      "semantic_source": "/home/cvlab19/project/sangoh/uwm/cvpr27_writing/figures/drafts/assets/downstream/tokyo_park_layout_before.png",
+      "height_source": "/data/sangoh/uwm/datasets/test_scenes_v3_padded/scenes/osm_asia_tokyo_shinjuku/height.npy"
+    },
+    "after": {
+      "semantic": "assets/applications/urban-analysis/v2-330e5d950670-layout-semantic-after.png",
+      "height": "assets/applications/urban-analysis/v2-330e5d950670-layout-height-after.png",
+      "width": 1331,
+      "height_px": 1331,
+      "height_limits_m": [
+        0.0,
+        59.88999938964844
+      ],
+      "semantic_source": "/home/cvlab19/project/sangoh/uwm/cvpr27_writing/figures/drafts/assets/downstream/tokyo_park_layout_after.png",
+      "height_source": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/height.npy"
+    },
+    "height_limits_m": [
+      0.0,
+      59.88999938964844
+    ]
+  },
+  "plots": [
+    {
+      "id": "sun-hours-before",
+      "label": "Direct sun hours · Before",
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-sun-hours-before.png",
+      "colorbar": "assets/applications/urban-analysis/v2-330e5d950670-colorbar-magma.png",
+      "limits": [
+        0,
+        8
+      ],
+      "units": "h",
+      "colormap": "magma",
+      "width": 665,
+      "height": 665,
+      "domain": "all valid first-hit surface receivers"
+    },
+    {
+      "id": "sun-hours-after",
+      "label": "Direct sun hours · After",
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-sun-hours-after.png",
+      "colorbar": "assets/applications/urban-analysis/v2-330e5d950670-colorbar-magma.png",
+      "limits": [
+        0,
+        8
+      ],
+      "units": "h",
+      "colormap": "magma",
+      "width": 665,
+      "height": 665,
+      "domain": "all valid first-hit surface receivers"
+    },
+    {
+      "id": "sun-hours-change",
+      "label": "Change in direct sun hours",
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-sun-hours-change.png",
+      "colorbar": "assets/applications/urban-analysis/v2-330e5d950670-colorbar-RdBu.png",
+      "limits": [
+        -4,
+        4
+      ],
+      "units": "h",
+      "colormap": "RdBu",
+      "width": 665,
+      "height": 665,
+      "domain": "shared public space",
+      "mask": "assets/applications/urban-analysis/v2-330e5d950670-mask-public-sun.png"
+    },
+    {
+      "id": "sky-view-change",
+      "label": "Change in sky view factor",
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-sky-view-change.png",
+      "colorbar": "assets/applications/urban-analysis/v2-330e5d950670-colorbar-RdBu.png",
+      "limits": [
+        -0.3,
+        0.3
+      ],
+      "units": "SVF",
+      "colormap": "RdBu",
+      "width": 332,
+      "height": 332,
+      "domain": "shared public space",
+      "mask": "assets/applications/urban-analysis/v2-330e5d950670-mask-public-svf.png"
+    }
+  ],
+  "metrics": {
+    "edit": "tokyo_park",
+    "scene": "osm_asia_tokyo_shinjuku",
+    "note": "57.5 m block replaced by a park (ground + tree crowns 8-12 m)",
+    "lat": 35.69284138163016,
+    "public_m2": 7648.735046386719,
+    "public_mean_sun_h_before": 3.4351402527925043,
+    "public_mean_sun_h_after": 3.647104589864693,
+    "public_m2_lose_ge1h": 3.35693359375,
+    "public_m2_gain_ge1h": 651.9699096679688,
+    "public_frac_ge2h_continuous_9_15_before": 0.4508969761654207,
+    "public_frac_ge2h_continuous_9_15_after": 0.4651957288274225,
+    "public_mean_svf_before": 0.4223683774471283,
+    "public_mean_svf_after": 0.4640735983848572
+  },
+  "masks": {
+    "public_classes": [
+      1,
+      2,
+      4
+    ],
+    "public_class_names": [
+      "road",
+      "ground",
+      "vegetation"
+    ],
+    "definition": "Same receiver classified as public in both before and after; invalid receivers excluded.",
+    "sun_change": {
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-mask-public-sun.png",
+      "native_grid": [
+        665,
+        665
+      ],
+      "step_m": 0.1953125,
+      "receivers": 200507,
+      "area_m2": 7648.735046386719
+    },
+    "sky_view_change": {
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-mask-public-svf.png",
+      "native_grid": [
+        332,
+        332
+      ],
+      "step_m": 0.390625,
+      "receivers": 49879
+    },
+    "invalid_surface_color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "outside_shared_public_color_rgb": [
+      187,
+      187,
+      187
+    ],
+    "edit": {
+      "image": "assets/applications/urban-analysis/v2-330e5d950670-mask-edit.png",
+      "source": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/edit_mask.npy",
+      "display_outlines": true,
+      "outline": {
+        "view_box": [
+          0,
+          0,
+          1331,
+          1331
+        ],
+        "path_d": "M 811.5,624.5 L 811.5,625.5 L 806.5,630.5 L 806.5,633.5 L 803.5,635.5 L 803.5,638.5 L 801.5,641.5 L 801.5,643.5 L 799.5,645.5 L 798.5,645.5 L 798.5,648.5 L 795.5,651.5 L 796.5,653.5 L 794.5,655.5 L 793.5,655.5 L 793.5,659.5 L 790.5,661.5 L 790.5,664.5 L 788.5,667.5 L 788.5,669.5 L 786.5,671.5 L 785.5,671.5 L 785.5,674.5 L 782.5,677.5 L 783.5,679.5 L 781.5,681.5 L 780.5,681.5 L 780.5,685.5 L 777.5,687.5 L 777.5,690.5 L 775.5,693.5 L 775.5,695.5 L 773.5,697.5 L 772.5,697.5 L 772.5,703.5 L 769.5,706.5 L 770.5,707.5 L 769.5,709.5 L 767.5,710.5 L 767.5,713.5 L 764.5,716.5 L 764.5,719.5 L 762.5,720.5 L 762.5,723.5 L 759.5,726.5 L 759.5,729.5 L 756.5,732.5 L 757.5,733.5 L 756.5,735.5 L 754.5,736.5 L 754.5,739.5 L 751.5,742.5 L 751.5,745.5 L 749.5,746.5 L 749.5,749.5 L 746.5,752.5 L 746.5,755.5 L 743.5,758.5 L 744.5,759.5 L 743.5,761.5 L 741.5,762.5 L 741.5,765.5 L 738.5,768.5 L 738.5,771.5 L 736.5,772.5 L 736.5,775.5 L 733.5,778.5 L 733.5,781.5 L 730.5,784.5 L 731.5,785.5 L 730.5,787.5 L 728.5,788.5 L 728.5,791.5 L 725.5,794.5 L 725.5,797.5 L 723.5,798.5 L 723.5,801.5 L 720.5,804.5 L 720.5,807.5 L 717.5,810.5 L 718.5,811.5 L 717.5,813.5 L 715.5,814.5 L 715.5,817.5 L 712.5,820.5 L 712.5,823.5 L 710.5,824.5 L 709.5,826.5 L 713.5,831.5 L 716.5,831.5 L 719.5,834.5 L 720.5,833.5 L 722.5,834.5 L 723.5,836.5 L 726.5,836.5 L 729.5,839.5 L 732.5,839.5 L 733.5,841.5 L 737.5,841.5 L 739.5,844.5 L 742.5,844.5 L 745.5,847.5 L 746.5,846.5 L 748.5,847.5 L 749.5,849.5 L 753.5,851.5 L 751.5,853.5 L 751.5,857.5 L 749.5,858.5 L 749.5,861.5 L 746.5,864.5 L 746.5,867.5 L 744.5,868.5 L 743.5,870.5 L 744.5,871.5 L 741.5,874.5 L 741.5,877.5 L 739.5,879.5 L 738.5,879.5 L 738.5,883.5 L 736.5,884.5 L 736.5,887.5 L 733.5,890.5 L 733.5,893.5 L 731.5,894.5 L 730.5,896.5 L 731.5,897.5 L 728.5,900.5 L 728.5,903.5 L 726.5,905.5 L 725.5,905.5 L 725.5,909.5 L 723.5,910.5 L 723.5,913.5 L 720.5,916.5 L 720.5,919.5 L 718.5,920.5 L 717.5,922.5 L 718.5,923.5 L 715.5,926.5 L 715.5,929.5 L 713.5,931.5 L 712.5,931.5 L 712.5,935.5 L 710.5,936.5 L 710.5,939.5 L 707.5,942.5 L 707.5,945.5 L 705.5,946.5 L 704.5,948.5 L 705.5,949.5 L 702.5,952.5 L 702.5,955.5 L 700.5,957.5 L 699.5,957.5 L 699.5,961.5 L 697.5,962.5 L 697.5,965.5 L 694.5,968.5 L 694.5,971.5 L 692.5,972.5 L 691.5,974.5 L 692.5,975.5 L 689.5,978.5 L 689.5,981.5 L 687.5,983.5 L 686.5,983.5 L 686.5,987.5 L 684.5,988.5 L 684.5,991.5 L 681.5,994.5 L 681.5,997.5 L 679.5,998.5 L 678.5,1000.5 L 679.5,1001.5 L 676.5,1004.5 L 676.5,1007.5 L 674.5,1009.5 L 673.5,1009.5 L 673.5,1013.5 L 671.5,1014.5 L 671.5,1017.5 L 668.5,1020.5 L 668.5,1023.5 L 666.5,1024.5 L 665.5,1026.5 L 666.5,1027.5 L 663.5,1030.5 L 663.5,1033.5 L 661.5,1035.5 L 660.5,1035.5 L 660.5,1039.5 L 658.5,1040.5 L 658.5,1043.5 L 655.5,1046.5 L 655.5,1049.5 L 653.5,1050.5 L 653.5,1053.5 L 650.5,1056.5 L 650.5,1059.5 L 648.5,1061.5 L 647.5,1061.5 L 647.5,1065.5 L 645.5,1066.5 L 645.5,1069.5 L 642.5,1072.5 L 642.5,1075.5 L 640.5,1076.5 L 640.5,1079.5 L 637.5,1082.5 L 637.5,1085.5 L 634.5,1088.5 L 634.5,1090.5 L 636.5,1092.5 L 638.5,1092.5 L 639.5,1093.5 L 645.5,1093.5 L 648.5,1096.5 L 656.5,1096.5 L 659.5,1099.5 L 663.5,1098.5 L 666.5,1101.5 L 677.5,1101.5 L 679.5,1104.5 L 685.5,1104.5 L 688.5,1106.5 L 695.5,1106.5 L 697.5,1108.5 L 697.5,1109.5 L 706.5,1109.5 L 708.5,1112.5 L 716.5,1112.5 L 718.5,1114.5 L 724.5,1114.5 L 726.5,1117.5 L 734.5,1117.5 L 738.5,1119.5 L 744.5,1119.5 L 747.5,1122.5 L 755.5,1122.5 L 757.5,1124.5 L 757.5,1125.5 L 763.5,1125.5 L 764.5,1124.5 L 766.5,1125.5 L 767.5,1127.5 L 776.5,1127.5 L 778.5,1130.5 L 784.5,1130.5 L 787.5,1132.5 L 793.5,1132.5 L 796.5,1135.5 L 804.5,1135.5 L 807.5,1138.5 L 815.5,1138.5 L 817.5,1140.5 L 822.5,1140.5 L 825.5,1143.5 L 833.5,1143.5 L 833.5,1142.5 L 835.5,1140.5 L 836.5,1140.5 L 836.5,1137.5 L 839.5,1134.5 L 839.5,1131.5 L 841.5,1130.5 L 841.5,1126.5 L 844.5,1124.5 L 844.5,1121.5 L 847.5,1118.5 L 846.5,1116.5 L 848.5,1114.5 L 849.5,1114.5 L 849.5,1111.5 L 852.5,1108.5 L 852.5,1105.5 L 854.5,1104.5 L 854.5,1100.5 L 857.5,1098.5 L 857.5,1095.5 L 860.5,1092.5 L 859.5,1090.5 L 861.5,1088.5 L 862.5,1088.5 L 862.5,1085.5 L 865.5,1082.5 L 865.5,1079.5 L 869.5,1075.5 L 870.5,1075.5 L 870.5,1071.5 L 872.5,1070.5 L 872.5,1067.5 L 875.5,1064.5 L 875.5,1061.5 L 878.5,1059.5 L 878.5,1056.5 L 880.5,1054.5 L 880.5,1051.5 L 882.5,1049.5 L 883.5,1049.5 L 883.5,1045.5 L 885.5,1044.5 L 885.5,1041.5 L 888.5,1038.5 L 888.5,1035.5 L 891.5,1033.5 L 891.5,1030.5 L 893.5,1028.5 L 893.5,1025.5 L 895.5,1023.5 L 896.5,1023.5 L 896.5,1019.5 L 898.5,1018.5 L 898.5,1015.5 L 901.5,1012.5 L 901.5,1009.5 L 904.5,1007.5 L 904.5,1004.5 L 906.5,1002.5 L 906.5,999.5 L 908.5,997.5 L 909.5,997.5 L 909.5,993.5 L 911.5,992.5 L 911.5,989.5 L 914.5,986.5 L 914.5,983.5 L 916.5,982.5 L 918.5,979.5 L 919.5,979.5 L 919.5,976.5 L 922.5,973.5 L 922.5,970.5 L 925.5,964.5 L 927.5,963.5 L 927.5,960.5 L 930.5,957.5 L 930.5,954.5 L 932.5,953.5 L 932.5,950.5 L 935.5,947.5 L 935.5,944.5 L 938.5,938.5 L 940.5,937.5 L 940.5,934.5 L 943.5,931.5 L 943.5,928.5 L 945.5,927.5 L 945.5,924.5 L 948.5,921.5 L 948.5,918.5 L 950.5,916.5 L 950.5,914.5 L 953.5,911.5 L 953.5,908.5 L 956.5,905.5 L 956.5,902.5 L 958.5,901.5 L 958.5,898.5 L 961.5,895.5 L 961.5,892.5 L 963.5,890.5 L 963.5,888.5 L 966.5,885.5 L 966.5,882.5 L 969.5,879.5 L 969.5,876.5 L 971.5,875.5 L 971.5,872.5 L 974.5,869.5 L 974.5,866.5 L 976.5,864.5 L 976.5,862.5 L 979.5,859.5 L 979.5,856.5 L 982.5,853.5 L 982.5,850.5 L 984.5,849.5 L 984.5,846.5 L 987.5,843.5 L 987.5,840.5 L 991.5,836.5 L 992.5,836.5 L 992.5,832.5 L 995.5,830.5 L 995.5,827.5 L 997.5,825.5 L 997.5,822.5 L 999.5,820.5 L 1000.5,820.5 L 1000.5,817.5 L 1002.5,815.5 L 1002.5,812.5 L 1004.5,810.5 L 1005.5,810.5 L 1005.5,806.5 L 1008.5,804.5 L 1008.5,801.5 L 1010.5,799.5 L 1010.5,796.5 L 1012.5,794.5 L 1013.5,794.5 L 1013.5,791.5 L 1015.5,789.5 L 1015.5,786.5 L 1017.5,784.5 L 1018.5,784.5 L 1018.5,780.5 L 1021.5,778.5 L 1021.5,775.5 L 1023.5,773.5 L 1023.5,770.5 L 1021.5,768.5 L 1021.5,765.5 L 1018.5,763.5 L 1018.5,757.5 L 1015.5,754.5 L 1015.5,751.5 L 1013.5,750.5 L 1013.5,747.5 L 1010.5,744.5 L 1010.5,741.5 L 1009.5,741.5 L 1007.5,738.5 L 1008.5,737.5 L 1008.5,734.5 L 1005.5,732.5 L 1005.5,728.5 L 1004.5,728.5 L 1002.5,726.5 L 1002.5,722.5 L 1000.5,719.5 L 1000.5,716.5 L 997.5,713.5 L 997.5,710.5 L 994.5,707.5 L 988.5,707.5 L 986.5,704.5 L 981.5,705.5 L 979.5,703.5 L 979.5,702.5 L 968.5,702.5 L 965.5,699.5 L 960.5,699.5 L 956.5,697.5 L 950.5,697.5 L 947.5,694.5 L 939.5,694.5 L 936.5,691.5 L 932.5,692.5 L 929.5,689.5 L 921.5,689.5 L 918.5,686.5 L 910.5,686.5 L 907.5,684.5 L 900.5,684.5 L 898.5,681.5 L 889.5,681.5 L 887.5,678.5 L 883.5,679.5 L 881.5,678.5 L 880.5,676.5 L 871.5,676.5 L 869.5,673.5 L 861.5,673.5 L 858.5,671.5 L 851.5,671.5 L 849.5,669.5 L 849.5,668.5 L 845.5,668.5 L 844.5,666.5 L 846.5,664.5 L 846.5,661.5 L 848.5,659.5 L 849.5,659.5 L 849.5,656.5 L 852.5,653.5 L 852.5,650.5 L 854.5,649.5 L 854.5,645.5 L 857.5,643.5 L 859.5,639.5 L 858.5,639.5 L 856.5,637.5 L 848.5,637.5 L 846.5,635.5 L 846.5,634.5 L 840.5,634.5 L 838.5,632.5 L 833.5,632.5 L 830.5,629.5 L 822.5,629.5 L 819.5,627.5 L 815.5,627.5 L 813.5,625.5 L 813.5,624.5 Z",
+        "stroke": "#E53935",
+        "stroke_width": 2.2,
+        "scope": "Before/after semantic and height input layouts",
+        "image": "assets/applications/urban-analysis/v2-330e5d950670-edit-outline.svg"
+      }
+    }
+  },
+  "crop": {
+    "rows": [
+      13,
+      1344
+    ],
+    "columns": [
+      0,
+      1331
+    ],
+    "native_size": [
+      1344,
+      1344
+    ],
+    "cropped_size": [
+      1331,
+      1331
+    ]
+  },
+  "layout_extent_m": [
+    129.98046875,
+    129.98046875
+  ],
+  "native_surface_grid": [
+    665,
+    665
+  ],
+  "shadow_rendering": {
+    "sunlit_multiplier": 1.0,
+    "shadow_multiplier": 0.3,
+    "invalid_color_rgb": [
+      255,
+      255,
+      255
+    ],
+    "outlines": false,
+    "titles": false,
+    "spatial_resize": "nearest",
+    "temporal_interpolation": false,
+    "scope": "Top-down first-hit semantic surface receivers with saved winter sun-visibility flags."
+  },
+  "sun_hours_computation": {
+    "samples": 48,
+    "interval_hours": [
+      8,
+      16
+    ],
+    "end_exclusive": true,
+    "sample_duration_hours": 0.16666666666666666,
+    "total_hours": 8
+  },
+  "provenance": {
+    "scene": "osm_asia_tokyo_shinjuku",
+    "before": "tokyo_base",
+    "after": "tokyo_park",
+    "source_shadow_manifest": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/manifest.json",
+    "statistics": "/data/sangoh/uwm/paper_results/downstream_urban_planning/figs/whatif_tokyo_park.json",
+    "sources": [
+      {
+        "path": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/manifest.json",
+        "sha256": "e10ebac7947d8c0c57e1f9b4d229e8d7a8bd74b02991280a9f5e829b3d38949a",
+        "bytes": 14075
+      },
+      {
+        "path": "/data/sangoh/uwm/paper_results/downstream_urban_planning/figs/whatif_tokyo_park.json",
+        "sha256": "80aee0bc2ce88a93b798ebd6d881b4b4ce96fed96bfad3b5481a1a2149dd5822",
+        "bytes": 594
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/analysis/tokyo_base.npz",
+        "sha256": "48a1008ddd41c60b315101dc743afab336539cd807fa20cdbb82f33c30ca1d9c",
+        "bytes": 1529186
+      },
+      {
+        "path": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/tokyo_base/winter.sun.bin",
+        "sha256": "fc52ddf19be240b8b516f80ca0ae7fc8bfafeb424a03d573e8c91534828242d3",
+        "bytes": 2737140
+      },
+      {
+        "path": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/tokyo_base/surface-context.png",
+        "sha256": "3e8b461614a8c7def8a776bd27debb2e70c9b55ff3c9b78788e82724746b5c5e",
+        "bytes": 32947
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/analysis/tokyo_park.npz",
+        "sha256": "4e95682d278e59991a20dcebfb21c02f32a91d8f917ffced3ecc3763ce1293fe",
+        "bytes": 1680723
+      },
+      {
+        "path": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/tokyo_park/winter.sun.bin",
+        "sha256": "f5006c1b367b855e178219a095c33c28b506b80ba84fdf0c2a176ba7f5d2d028",
+        "bytes": 2737140
+      },
+      {
+        "path": "/data2/jinhk/citygen/publication/project_page/dist/assets/applications/raw/urban-analysis/shadow-time/tokyo_park/surface-context.png",
+        "sha256": "02714f4e2fd56e58cd6fff02ee4aaaafec43356fb854296997fd658eda5b498a",
+        "bytes": 34268
+      },
+      {
+        "path": "/data/sangoh/uwm/datasets/test_scenes_v3_padded/scenes/osm_asia_tokyo_shinjuku/semantic.png",
+        "sha256": "a4e30d16de868bc09f04fa75255ff2fc0b2c89aee6abc434280ea28b997e9121",
+        "bytes": 48103
+      },
+      {
+        "path": "/data/sangoh/uwm/datasets/test_scenes_v3_padded/scenes/osm_asia_tokyo_shinjuku/height.npy",
+        "sha256": "28117bd645ae6d84204a062e41038be8e7f43398a2c6bb5f04cd15f9abf46f47",
+        "bytes": 7225472
+      },
+      {
+        "path": "/data/sangoh/uwm/datasets/test_scenes_v3_padded/scenes/osm_asia_tokyo_shinjuku/canvas.json",
+        "sha256": "dd9f77c5cf19ecd5ba465b6c45c977d0daeafc0fbc65993a13cdc1a94d94f516",
+        "bytes": 5343
+      },
+      {
+        "path": "/home/cvlab19/project/sangoh/uwm/cvpr27_writing/figures/drafts/assets/downstream/tokyo_park_layout_before.png",
+        "sha256": "81515bb6eb6c91fb727d915c671bea1903152268a4373d3b0ecfc762fe72133d",
+        "bytes": 56666
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/semantic.png",
+        "sha256": "8162f60d285edb7fc96e860c9f2be9c30d22b63496e0d1253177bd9216137710",
+        "bytes": 41660
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/height.npy",
+        "sha256": "2b92e3ccb1b4448eee6c230bb9aab836b6038efaad940f08adba31ddb69ba0fd",
+        "bytes": 7225472
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/canvas.json",
+        "sha256": "dd9f77c5cf19ecd5ba465b6c45c977d0daeafc0fbc65993a13cdc1a94d94f516",
+        "bytes": 5343
+      },
+      {
+        "path": "/home/cvlab19/project/sangoh/uwm/cvpr27_writing/figures/drafts/assets/downstream/tokyo_park_layout_after.png",
+        "sha256": "66b23c4f3d00711e27403c638b8feaf7471c15791dce6157506c1f1607a10169",
+        "bytes": 57414
+      },
+      {
+        "path": "/data/sangoh/uwm/work/downstream_urban/canvases/tokyo_park/edit_mask.npy",
+        "sha256": "0733f03b01708d1772eaf00b69fe240e60753d282eaad0a0ba159723e4208a24",
+        "bytes": 1806464
+      }
+    ],
+    "source_canvas_origin": [
+      40.625,
+      40.625
+    ],
+    "after_scene": "Edited-generation faces within edit mask dilated by 6m, unchanged base outside; splicing was performed by the original analysis.",
+    "original_assets_modified": false,
+    "new_model_inference": false,
+    "new_ray_casting": false,
+    "new_3d_render": false
+  },
+  "verification": {
+    "native_flags_match_analysis": true,
+    "metrics_match_saved_statistics": true,
+    "video_probe": {
+      "width": 1536,
+      "height": 768,
+      "r_frame_rate": "5/1",
+      "duration": "9.800000",
+      "nb_frames": "49"
+    },
+    "contact_sheet": "assets/applications/urban-analysis/v2-330e5d950670-contact-sheet.png"
+  }
+}

@@ -1,0 +1,747 @@
+{
+  "schema_version": 3,
+  "video": "assets/video/text-controls-three-scenes-eight-styles-atlas.mp4",
+  "tile_width": 512,
+  "tile_height": 288,
+  "columns": 5,
+  "rows": 6,
+  "frames": 81,
+  "fps": 16.0,
+  "duration_seconds": 5.0625,
+  "source_resolution": [
+    768,
+    432
+  ],
+  "scenes": [
+    {
+      "id": "street-01",
+      "label": "Street view",
+      "sample_id": "carla_03/supp_road_00",
+      "seed": 1465418813,
+      "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_03/supp_road_00/controls.npz",
+      "controls_sha256": "172f691bb7aae4f3bf8b0f4b96fcb071ce50a674d7507945ebc7cbe7d75e495d",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "paris_haussmann",
+        "kyoto_machiya",
+        "santorini_cycladic",
+        "new_york_manhattan",
+        "golden_hour_sunset",
+        "winter_snow",
+        "blue_hour_rain",
+        "cyberpunk_neon"
+      ],
+      "condition_panel_indices": [
+        0,
+        1
+      ],
+      "style_panel_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "style_grid": {
+        "rows": 2,
+        "columns": 4
+      },
+      "style_rows": 2,
+      "style_columns": 4,
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "contact_sheet": "assets/video/three-scenes-eight-styles/street-01/contact-sheet-f40.jpg",
+      "base_prompt": "A cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity.",
+      "base_prompt_sha256": "6154a87465f6fb5a993a1cb61f5fef6ab524178ce62ed1c1c9c868519706e131"
+    },
+    {
+      "id": "aerial-01",
+      "label": "Aerial view",
+      "sample_id": "carla_04/supp_aerial_02",
+      "seed": 3684329659,
+      "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_04/supp_aerial_02/controls.npz",
+      "controls_sha256": "017865d21284172e1706526e8128afe46cc2878ef17c78847d6c3ab8b84c2e11",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "paris_haussmann",
+        "kyoto_machiya",
+        "santorini_cycladic",
+        "new_york_manhattan",
+        "golden_hour_sunset",
+        "winter_snow",
+        "blue_hour_rain",
+        "cyberpunk_neon"
+      ],
+      "condition_panel_indices": [
+        10,
+        11
+      ],
+      "style_panel_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "style_grid": {
+        "rows": 2,
+        "columns": 4
+      },
+      "style_rows": 2,
+      "style_columns": 4,
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "contact_sheet": "assets/video/three-scenes-eight-styles/aerial-01/contact-sheet-f40.jpg",
+      "base_prompt": "A cinematic, photorealistic urban video filmed by a smoothly moving aerial camera following the supplied trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity.",
+      "base_prompt_sha256": "b07b7b59025c008611978777cf34fcb33d414d51c2d3a14610561387baac49f2"
+    },
+    {
+      "id": "street-02",
+      "label": "Dense street view",
+      "sample_id": "hk_01/supp_road_09",
+      "seed": 3741713865,
+      "controls": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/hk_01/supp_road_09/controls.npz",
+      "controls_sha256": "7d6c8840ab0dac50fdb05e14fb190445244c6f243672fa2eb333a3e29abf959c",
+      "frames": 81,
+      "fps": 16.0,
+      "source_resolution": [
+        768,
+        432
+      ],
+      "depth_normalization": "camera-Z -> inverse depth, clip-wide 0.5/99.5 percentiles; near white, invalid black",
+      "style_ids": [
+        "paris_haussmann",
+        "kyoto_machiya",
+        "santorini_cycladic",
+        "new_york_manhattan",
+        "golden_hour_sunset",
+        "winter_snow",
+        "blue_hour_rain",
+        "cyberpunk_neon"
+      ],
+      "condition_panel_indices": [
+        20,
+        21
+      ],
+      "style_panel_indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "style_grid": {
+        "rows": 2,
+        "columns": 4
+      },
+      "style_rows": 2,
+      "style_columns": 4,
+      "empty_seg_to_unknown": true,
+      "sky_depth_valid": true,
+      "panel_indices": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "contact_sheet": "assets/video/three-scenes-eight-styles/street-02/contact-sheet-f40.jpg",
+      "base_prompt": "A cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory. Use the supplied segmentation and depth controls to preserve the road footprint, building masses, vegetation placement, foreground objects, depth ordering, and camera trajectory. Express the requested style through surface detail, materials, illumination, color, and atmosphere while keeping the controlled scene layout recognizable. Maintain a consistent architectural identity, lighting direction, and material appearance throughout one continuous shot, with coherent perspective, shadows, reflections, and natural temporal continuity.",
+      "base_prompt_sha256": "6154a87465f6fb5a993a1cb61f5fef6ab524178ce62ed1c1c9c868519706e131"
+    }
+  ],
+  "shared_style_ids": [
+    "paris_haussmann",
+    "kyoto_machiya",
+    "santorini_cycladic",
+    "new_york_manhattan",
+    "golden_hour_sunset",
+    "winter_snow",
+    "blue_hour_rain",
+    "cyberpunk_neon"
+  ],
+  "style_rows": 2,
+  "style_columns": 4,
+  "synchronization": "One decoded atlas frame. Within each scene, every output frame i uses that scene’s control frame i and seed.",
+  "semantic_display": "Unified16 RGB palette; unknown255 black; nearest-neighbor resize.",
+  "depth_display": "Normalized inverse-depth model input; near white, invalid black. Sky validity follows each generated.json. Bicubic resize.",
+  "processing": "Native aspect and cadence retained. Output videos decoded once, proportional 512×288 web tiles, H.264 CRF18.",
+  "source_originals_modified": false,
+  "panels": [
+    {
+      "id": "street-01-semantic",
+      "scene_id": "street-01",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_03/supp_road_00/controls.npz",
+      "atlas_index": 0,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/semantic.webp"
+    },
+    {
+      "id": "street-01-depth",
+      "scene_id": "street-01",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_03/supp_road_00/controls.npz",
+      "atlas_index": 1,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/depth.webp"
+    },
+    {
+      "id": "street-01-paris_haussmann",
+      "style_id": "paris_haussmann",
+      "scene_id": "street-01",
+      "label": "Paris",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/paris_haussmann/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/paris_haussmann/generated.json",
+      "atlas_index": 2,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/paris_haussmann.webp",
+      "full_prompt_sha256": "071634273b60d3083a9d948b0352379221bb250d38ccf01d9d7ad6798aecbb7e",
+      "style_instruction_sha256": "fe1821288e97e12e042b7a9e91f2b4ce84f77600b4b8593a0520a2248f64703b"
+    },
+    {
+      "id": "street-01-kyoto_machiya",
+      "style_id": "kyoto_machiya",
+      "scene_id": "street-01",
+      "label": "Kyoto",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/kyoto_machiya/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/kyoto_machiya/generated.json",
+      "atlas_index": 3,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/kyoto_machiya.webp",
+      "full_prompt_sha256": "95ca985857c768312ab7f1c1f53ee86fd72a01cc9b8a4f4d5265cdaeeac3ed80",
+      "style_instruction_sha256": "baff49ca316fb2685eb0fb1b6894e424978d130fe0d12cbc79f5bd5fc171da88"
+    },
+    {
+      "id": "street-01-santorini_cycladic",
+      "style_id": "santorini_cycladic",
+      "scene_id": "street-01",
+      "label": "Santorini",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/santorini_cycladic/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/santorini_cycladic/generated.json",
+      "atlas_index": 4,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/santorini_cycladic.webp",
+      "full_prompt_sha256": "4f2dff01a5f634cae2a3d7f7d1d4c7e4e8e018ffa7d1a4ab54ee417f1a74aa02",
+      "style_instruction_sha256": "2f8c4e92a4aaeb57d2d6c4dd9d63aa1106ff769ac561e21b2becc44bd8e72d76"
+    },
+    {
+      "id": "street-01-new_york_manhattan",
+      "style_id": "new_york_manhattan",
+      "scene_id": "street-01",
+      "label": "New York",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/new_york_manhattan/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/new_york_manhattan/generated.json",
+      "atlas_index": 5,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/new_york_manhattan.webp",
+      "full_prompt_sha256": "ed2a74ab575bfeb0830e2bbf122ad585972d4ee53a145e8828f36e4149c54224",
+      "style_instruction_sha256": "0ed17facd0857a5cc9490aa5be9d7d91627ed078172cbe318dd8eab98b570f73"
+    },
+    {
+      "id": "street-01-golden_hour_sunset",
+      "style_id": "golden_hour_sunset",
+      "scene_id": "street-01",
+      "label": "Golden hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/golden_hour_sunset/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/golden_hour_sunset/generated.json",
+      "atlas_index": 6,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/golden_hour_sunset.webp",
+      "full_prompt_sha256": "4f8ae3d6fd2e5d173c2981e7017dbceaba5a368ab58de843532e650da4d2297f",
+      "style_instruction_sha256": "c4a38baee79f93a572949d5cafa2b24dd4c214c12a59f1f1ba77d1a0eba00bff"
+    },
+    {
+      "id": "street-01-winter_snow",
+      "style_id": "winter_snow",
+      "scene_id": "street-01",
+      "label": "Winter",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/winter_snow/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/winter_snow/generated.json",
+      "atlas_index": 7,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/winter_snow.webp",
+      "full_prompt_sha256": "007d569e0e4f26bb9ee2a5b434578804c3d152c68fcaf68f9bed2c19ed2e480c",
+      "style_instruction_sha256": "4f9c6c3ebd58941e7e4921ebecd6587d40fdccd2a69d7a29f7ce969cd8b79983"
+    },
+    {
+      "id": "street-01-blue_hour_rain",
+      "style_id": "blue_hour_rain",
+      "scene_id": "street-01",
+      "label": "Blue hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/blue_hour_rain/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/blue_hour_rain/generated.json",
+      "atlas_index": 8,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/blue_hour_rain.webp",
+      "full_prompt_sha256": "afd0ffa948503f735ec6e897b42140508320173b740b1ff2669f7f9a0b122c83",
+      "style_instruction_sha256": "dea691b3a0bb58ef00a79620ed6e497801dc7bc3c86c1c97eb3f4e15f0ba504c"
+    },
+    {
+      "id": "street-01-cyberpunk_neon",
+      "style_id": "cyberpunk_neon",
+      "scene_id": "street-01",
+      "label": "Neon nights",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/cyberpunk_neon/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_03/supp_road_00/text/cyberpunk_neon/generated.json",
+      "atlas_index": 9,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-01/cyberpunk_neon.webp",
+      "full_prompt_sha256": "16b0c6e532f3e4e30364e943270f77707fe490f02bf4fed9d515efbf6f8f5bd4",
+      "style_instruction_sha256": "3e4a47d90ae526d9f7e8a4ec8202bead238d61bc9bb3f5d4eb85a4c168ab78db"
+    },
+    {
+      "id": "aerial-01-semantic",
+      "scene_id": "aerial-01",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_04/supp_aerial_02/controls.npz",
+      "atlas_index": 10,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/semantic.webp"
+    },
+    {
+      "id": "aerial-01-depth",
+      "scene_id": "aerial-01",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/carla_04/supp_aerial_02/controls.npz",
+      "atlas_index": 11,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/depth.webp"
+    },
+    {
+      "id": "aerial-01-paris_haussmann",
+      "style_id": "paris_haussmann",
+      "scene_id": "aerial-01",
+      "label": "Paris",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/paris_haussmann/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/paris_haussmann/generated.json",
+      "atlas_index": 12,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/paris_haussmann.webp",
+      "full_prompt_sha256": "cf007ab61d15d0a34bc5d114bf5ff32616c17e4f854dde93a56bea9fe46c65dc",
+      "style_instruction_sha256": "fe1821288e97e12e042b7a9e91f2b4ce84f77600b4b8593a0520a2248f64703b"
+    },
+    {
+      "id": "aerial-01-kyoto_machiya",
+      "style_id": "kyoto_machiya",
+      "scene_id": "aerial-01",
+      "label": "Kyoto",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/kyoto_machiya/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/kyoto_machiya/generated.json",
+      "atlas_index": 13,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/kyoto_machiya.webp",
+      "full_prompt_sha256": "9ffb79ba4f6927d116650b2ef2b7404505e28826c2ef66e6a0d17297f3bf4c6c",
+      "style_instruction_sha256": "baff49ca316fb2685eb0fb1b6894e424978d130fe0d12cbc79f5bd5fc171da88"
+    },
+    {
+      "id": "aerial-01-santorini_cycladic",
+      "style_id": "santorini_cycladic",
+      "scene_id": "aerial-01",
+      "label": "Santorini",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/santorini_cycladic/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/santorini_cycladic/generated.json",
+      "atlas_index": 14,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/santorini_cycladic.webp",
+      "full_prompt_sha256": "d51db54a413657b4acb9fa38a37c2bc615388f7baacbe766ef7f3174e99c28dc",
+      "style_instruction_sha256": "2f8c4e92a4aaeb57d2d6c4dd9d63aa1106ff769ac561e21b2becc44bd8e72d76"
+    },
+    {
+      "id": "aerial-01-new_york_manhattan",
+      "style_id": "new_york_manhattan",
+      "scene_id": "aerial-01",
+      "label": "New York",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/new_york_manhattan/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/new_york_manhattan/generated.json",
+      "atlas_index": 15,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/new_york_manhattan.webp",
+      "full_prompt_sha256": "22969ab489ab115632acd595b34bc75554495d3933ccab1088449d6bd3090b8c",
+      "style_instruction_sha256": "0ed17facd0857a5cc9490aa5be9d7d91627ed078172cbe318dd8eab98b570f73"
+    },
+    {
+      "id": "aerial-01-golden_hour_sunset",
+      "style_id": "golden_hour_sunset",
+      "scene_id": "aerial-01",
+      "label": "Golden hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/golden_hour_sunset/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/golden_hour_sunset/generated.json",
+      "atlas_index": 16,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/golden_hour_sunset.webp",
+      "full_prompt_sha256": "56d54d5a1d6086213f71e4f3016291491e632327454e361e39da336e035dbe7b",
+      "style_instruction_sha256": "c4a38baee79f93a572949d5cafa2b24dd4c214c12a59f1f1ba77d1a0eba00bff"
+    },
+    {
+      "id": "aerial-01-winter_snow",
+      "style_id": "winter_snow",
+      "scene_id": "aerial-01",
+      "label": "Winter",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/winter_snow/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/winter_snow/generated.json",
+      "atlas_index": 17,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/winter_snow.webp",
+      "full_prompt_sha256": "ca19932723a24c722e32debd3b34e6018d7746421525d7191ec315442b1c670d",
+      "style_instruction_sha256": "4f9c6c3ebd58941e7e4921ebecd6587d40fdccd2a69d7a29f7ce969cd8b79983"
+    },
+    {
+      "id": "aerial-01-blue_hour_rain",
+      "style_id": "blue_hour_rain",
+      "scene_id": "aerial-01",
+      "label": "Blue hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/blue_hour_rain/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/blue_hour_rain/generated.json",
+      "atlas_index": 18,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/blue_hour_rain.webp",
+      "full_prompt_sha256": "9b9d64eb70620d6c186bb3fb330b507c6aaf1c1c1b9d43199524ab832905fd4f",
+      "style_instruction_sha256": "dea691b3a0bb58ef00a79620ed6e497801dc7bc3c86c1c97eb3f4e15f0ba504c"
+    },
+    {
+      "id": "aerial-01-cyberpunk_neon",
+      "style_id": "cyberpunk_neon",
+      "scene_id": "aerial-01",
+      "label": "Neon nights",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/cyberpunk_neon/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/carla_04/supp_aerial_02/text/cyberpunk_neon/generated.json",
+      "atlas_index": 19,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/aerial-01/cyberpunk_neon.webp",
+      "full_prompt_sha256": "29449ea4ba5b930a5404539d7a048284ebbab9b76c477bd1c795b038485a777a",
+      "style_instruction_sha256": "3e4a47d90ae526d9f7e8a4ec8202bead238d61bc9bb3f5d4eb85a4c168ab78db"
+    },
+    {
+      "id": "street-02-semantic",
+      "scene_id": "street-02",
+      "condition_kind": "semantic",
+      "label": "Semantic condition",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/hk_01/supp_road_09/controls.npz",
+      "atlas_index": 20,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/semantic.webp"
+    },
+    {
+      "id": "street-02-depth",
+      "scene_id": "street-02",
+      "condition_kind": "depth",
+      "label": "Depth",
+      "kind": "condition",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/conditioning/prepared/hk_01/supp_road_09/controls.npz",
+      "atlas_index": 21,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/depth.webp"
+    },
+    {
+      "id": "street-02-paris_haussmann",
+      "style_id": "paris_haussmann",
+      "scene_id": "street-02",
+      "label": "Paris",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/paris_haussmann/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/paris_haussmann/generated.json",
+      "atlas_index": 22,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/paris_haussmann.webp",
+      "full_prompt_sha256": "071634273b60d3083a9d948b0352379221bb250d38ccf01d9d7ad6798aecbb7e",
+      "style_instruction_sha256": "fe1821288e97e12e042b7a9e91f2b4ce84f77600b4b8593a0520a2248f64703b"
+    },
+    {
+      "id": "street-02-kyoto_machiya",
+      "style_id": "kyoto_machiya",
+      "scene_id": "street-02",
+      "label": "Kyoto",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/kyoto_machiya/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/kyoto_machiya/generated.json",
+      "atlas_index": 23,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/kyoto_machiya.webp",
+      "full_prompt_sha256": "95ca985857c768312ab7f1c1f53ee86fd72a01cc9b8a4f4d5265cdaeeac3ed80",
+      "style_instruction_sha256": "baff49ca316fb2685eb0fb1b6894e424978d130fe0d12cbc79f5bd5fc171da88"
+    },
+    {
+      "id": "street-02-santorini_cycladic",
+      "style_id": "santorini_cycladic",
+      "scene_id": "street-02",
+      "label": "Santorini",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/santorini_cycladic/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/santorini_cycladic/generated.json",
+      "atlas_index": 24,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/santorini_cycladic.webp",
+      "full_prompt_sha256": "4f2dff01a5f634cae2a3d7f7d1d4c7e4e8e018ffa7d1a4ab54ee417f1a74aa02",
+      "style_instruction_sha256": "2f8c4e92a4aaeb57d2d6c4dd9d63aa1106ff769ac561e21b2becc44bd8e72d76"
+    },
+    {
+      "id": "street-02-new_york_manhattan",
+      "style_id": "new_york_manhattan",
+      "scene_id": "street-02",
+      "label": "New York",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/new_york_manhattan/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/new_york_manhattan/generated.json",
+      "atlas_index": 25,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/new_york_manhattan.webp",
+      "full_prompt_sha256": "ed2a74ab575bfeb0830e2bbf122ad585972d4ee53a145e8828f36e4149c54224",
+      "style_instruction_sha256": "0ed17facd0857a5cc9490aa5be9d7d91627ed078172cbe318dd8eab98b570f73"
+    },
+    {
+      "id": "street-02-golden_hour_sunset",
+      "style_id": "golden_hour_sunset",
+      "scene_id": "street-02",
+      "label": "Golden hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/golden_hour_sunset/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/golden_hour_sunset/generated.json",
+      "atlas_index": 26,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/golden_hour_sunset.webp",
+      "full_prompt_sha256": "4f8ae3d6fd2e5d173c2981e7017dbceaba5a368ab58de843532e650da4d2297f",
+      "style_instruction_sha256": "c4a38baee79f93a572949d5cafa2b24dd4c214c12a59f1f1ba77d1a0eba00bff"
+    },
+    {
+      "id": "street-02-winter_snow",
+      "style_id": "winter_snow",
+      "scene_id": "street-02",
+      "label": "Winter",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/winter_snow/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/winter_snow/generated.json",
+      "atlas_index": 27,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/winter_snow.webp",
+      "full_prompt_sha256": "007d569e0e4f26bb9ee2a5b434578804c3d152c68fcaf68f9bed2c19ed2e480c",
+      "style_instruction_sha256": "4f9c6c3ebd58941e7e4921ebecd6587d40fdccd2a69d7a29f7ce969cd8b79983"
+    },
+    {
+      "id": "street-02-blue_hour_rain",
+      "style_id": "blue_hour_rain",
+      "scene_id": "street-02",
+      "label": "Blue hour",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/blue_hour_rain/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/blue_hour_rain/generated.json",
+      "atlas_index": 28,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/blue_hour_rain.webp",
+      "full_prompt_sha256": "afd0ffa948503f735ec6e897b42140508320173b740b1ff2669f7f9a0b122c83",
+      "style_instruction_sha256": "dea691b3a0bb58ef00a79620ed6e497801dc7bc3c86c1c97eb3f4e15f0ba504c"
+    },
+    {
+      "id": "street-02-cyberpunk_neon",
+      "style_id": "cyberpunk_neon",
+      "scene_id": "street-02",
+      "label": "Neon nights",
+      "kind": "style",
+      "source": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/cyberpunk_neon/generated.mp4",
+      "source_sidecar": "/data/sangoh/uwm/work/text_ctrl_s1lvl22k_20261209/generated/step_00003200/hk_01/supp_road_09/text/cyberpunk_neon/generated.json",
+      "atlas_index": 29,
+      "available": true,
+      "poster": "assets/video/three-scenes-eight-styles/street-02/cyberpunk_neon.webp",
+      "full_prompt_sha256": "16b0c6e532f3e4e30364e943270f77707fe490f02bf4fed9d515efbf6f8f5bd4",
+      "style_instruction_sha256": "3e4a47d90ae526d9f7e8a4ec8202bead238d61bc9bb3f5d4eb85a4c168ab78db"
+    }
+  ],
+  "contact_sheet": "assets/video/three-scenes-eight-styles/contact-sheet-f40.jpg",
+  "teaser": {
+    "source": "/data2/jinhk/citygen/publication/project_page/dist/assets/teaser.mp4",
+    "frames_checked": 3060,
+    "analysis_resolution": [
+      160,
+      90
+    ],
+    "edge_order": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+    ],
+    "maximum_outer_edge_black_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "persistent_black_rows": [],
+    "persistent_black_columns": [],
+    "crop_xyxy": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "crop_applied": false,
+    "note": "No persistent encoded black margin. Preserve image content; remove dark CSS background/border instead."
+  },
+  "shared_style_prompts": {
+    "paris_haussmann": {
+      "text": "Give this street the refined character of a Parisian Haussmann neighborhood. Dress the existing building volumes in softly weathered cream limestone, with tall regularly spaced French windows, carved horizontal cornices, dark wrought-iron balconies, and gray zinc roof finishes. At street level, use deep green and burgundy shopfronts, striped canvas awnings, restrained French-style signage, and warm cafe interiors behind reflective glass. Existing sidewalk furniture should resemble small wicker cafe chairs, round metal tables, dark bollards, and traditional street lamps. Plane-tree foliage casts broken shadows across textured asphalt and pale stone curbs. Soft late-morning daylight reveals the grain of the masonry, faint soot beneath ledges, and subtle reflections in the windows. The mood is elegant, inhabited, and observational rather than a monumental tourist postcard.",
+      "sha256": "fe1821288e97e12e042b7a9e91f2b4ce84f77600b4b8593a0520a2248f64703b",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "071634273b60d3083a9d948b0352379221bb250d38ccf01d9d7ad6798aecbb7e",
+        "aerial-01": "cf007ab61d15d0a34bc5d114bf5ff32616c17e4f854dde93a56bea9fe46c65dc",
+        "street-02": "071634273b60d3083a9d948b0352379221bb250d38ccf01d9d7ad6798aecbb7e"
+      }
+    },
+    "kyoto_machiya": {
+      "text": "Give the neighborhood the intimate, carefully maintained appearance of an old Kyoto street. Finish the existing facades with aged cedar and dark timber latticework, warm cream plaster, modest sliding-door details, charcoal ceramic roof tiles, and deep shadow beneath the eaves. Small storefronts carry indigo noren curtains, discreet vertical Japanese-style signs, softly glowing paper lanterns, and views into quiet tea shops. Use stone thresholds, narrow drainage channels along the existing road edge, moss-darkened masonry, and potted greenery beside entrances. Existing trees should suggest delicate maple foliage. Clear, gentle afternoon light warms the wood grain while shaded recesses remain cool and detailed. The palette is restrained: cedar brown, charcoal gray, ivory, muted indigo, and natural green. Convey a calm everyday residential atmosphere with precise material textures and subtle signs of age.",
+      "sha256": "baff49ca316fb2685eb0fb1b6894e424978d130fe0d12cbc79f5bd5fc171da88",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "95ca985857c768312ab7f1c1f53ee86fd72a01cc9b8a4f4d5265cdaeeac3ed80",
+        "aerial-01": "9ffb79ba4f6927d116650b2ef2b7404505e28826c2ef66e6a0d17297f3bf4c6c",
+        "street-02": "95ca985857c768312ab7f1c1f53ee86fd72a01cc9b8a4f4d5265cdaeeac3ed80"
+      }
+    },
+    "santorini_cycladic": {
+      "text": "Transform the surface appearance into a sunlit Cycladic village inspired by Santorini. Give the controlled building masses bright white limewashed stucco with softly rounded plaster edges, simple arched entrance details, and fine handmade surface irregularities. Use saturated cobalt-blue doors, shutters, window frames, and restrained roof accents, with pale limestone paving and chalky retaining-wall finishes along the existing street. Vegetated regions carry sparse olive-green foliage and vivid magenta bougainvillea, accompanied by weathered terracotta details near entrances. Strong Mediterranean daylight creates crisp, clean shadows and luminous reflected light between white walls. The sky is clear and pale blue; the overall palette is white, cobalt, sand, and small warm floral accents. Suggest the dry warmth and clarity of an Aegean afternoon while retaining the supplied urban geometry and road layout.",
+      "sha256": "2f8c4e92a4aaeb57d2d6c4dd9d63aa1106ff769ac561e21b2becc44bd8e72d76",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "4f2dff01a5f634cae2a3d7f7d1d4c7e4e8e018ffa7d1a4ab54ee417f1a74aa02",
+        "aerial-01": "d51db54a413657b4acb9fa38a37c2bc615388f7baacbe766ef7f3174e99c28dc",
+        "street-02": "4f2dff01a5f634cae2a3d7f7d1d4c7e4e8e018ffa7d1a4ab54ee417f1a74aa02"
+      }
+    },
+    "new_york_manhattan": {
+      "text": "Give the streetscape the layered metropolitan character of a New York neighborhood. Reinterpret existing facades using richly textured red-brown brick, dark cast-iron storefront detailing, aged stone trim, black metal window frames, and compact fire-escape-like facade accents. Ground-floor shops have broad glass windows, small fabric awnings, practical signs, and warm interior light visible behind cooler street reflections. Existing poles and street furniture should have robust dark-painted metal finishes, with worn curb paint, utility covers, repaired asphalt patches, and believable everyday grime. Use a cool, clear early-autumn afternoon with low angled light revealing brick relief and metallic edges. Keep the scale of the supplied building volumes while expressing the recognizable rhythm of dense New York streets through materials, facade detail, and a lively but grounded urban color palette.",
+      "sha256": "0ed17facd0857a5cc9490aa5be9d7d91627ed078172cbe318dd8eab98b570f73",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "ed2a74ab575bfeb0830e2bbf122ad585972d4ee53a145e8828f36e4149c54224",
+        "aerial-01": "22969ab489ab115632acd595b34bc75554495d3933ccab1088449d6bd3090b8c",
+        "street-02": "ed2a74ab575bfeb0830e2bbf122ad585972d4ee53a145e8828f36e4149c54224"
+      }
+    },
+    "golden_hour_sunset": {
+      "text": "Show the neighborhood during the final warm minutes before sunset. A low sun outside the camera view sends long, consistent diagonal shadows across the road and illuminates facade edges with rich amber and copper light. Windows catch soft orange reflections, while shaded walls and pavement retain cool blue-violet tones with visible texture. The sky transitions gently from pale gold near the horizon to dusty peach and muted lavender above. Tree canopies glow around their edges, and small existing lamps or interior windows begin to show a restrained warm light. Keep the air mostly clear with only a delicate atmospheric depth in the distance. Use realistic exposure and a wide but natural tonal range, preserving detail in both bright masonry and deep shade. The mood is warm, tranquil, cinematic, and distinctly late in the day.",
+      "sha256": "c4a38baee79f93a572949d5cafa2b24dd4c214c12a59f1f1ba77d1a0eba00bff",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "4f8ae3d6fd2e5d173c2981e7017dbceaba5a368ab58de843532e650da4d2297f",
+        "aerial-01": "56d54d5a1d6086213f71e4f3016291491e632327454e361e39da336e035dbe7b",
+        "street-02": "4f8ae3d6fd2e5d173c2981e7017dbceaba5a368ab58de843532e650da4d2297f"
+      }
+    },
+    "winter_snow": {
+      "text": "Show the neighborhood during a gentle winter snowfall under a bright overcast sky. Fresh snow rests on roofs, ledges, branches, wall tops, and the edges of the existing sidewalks. The controlled road remains visibly continuous, with a thin compacted snowy surface, darker slushy patches, and subtle granular texture rather than a featureless white sheet. Existing vegetation has a winter appearance with sparse foliage, frost-coated branches, or snow-dusted evergreen surfaces as appropriate to its silhouette. Warm window light provides small amber accents against a cool palette of white, pale blue, charcoal, and muted stone. A few soft snowflakes drift through the foreground at believable sizes. Use diffuse light, soft contact shadows, detailed snow accumulation, and stable exposure to convey a cold, quiet winter day while keeping the underlying street geometry legible.",
+      "sha256": "4f9c6c3ebd58941e7e4921ebecd6587d40fdccd2a69d7a29f7ce969cd8b79983",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "007d569e0e4f26bb9ee2a5b434578804c3d152c68fcaf68f9bed2c19ed2e480c",
+        "aerial-01": "ca19932723a24c722e32debd3b34e6018d7746421525d7191ec315442b1c670d",
+        "street-02": "007d569e0e4f26bb9ee2a5b434578804c3d152c68fcaf68f9bed2c19ed2e480c"
+      }
+    },
+    "blue_hour_rain": {
+      "text": "Show the same street during steady rain at blue hour, shortly after sunset. The sky is a deep desaturated blue, and diffuse cool ambient light fills the scene. Existing street lamps, storefront windows, and small signs emit warm amber light that stretches into broken reflections across wet asphalt and shallow puddles. Render rain-darkened stone, damp plaster, glossy leaves, tiny water beads on metal, and gentle ripples where rain strikes standing water. Fine rain streaks are visible against darker surfaces without obscuring the architecture or creating a heavy visual veil. Keep reflections tied to the locations of the actual light sources and stable as the camera moves. The contrast between cool outdoor light and warm interiors should produce a quiet, immersive rainy-evening atmosphere with realistic water behavior and richly detailed surfaces.",
+      "sha256": "dea691b3a0bb58ef00a79620ed6e497801dc7bc3c86c1c97eb3f4e15f0ba504c",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "afd0ffa948503f735ec6e897b42140508320173b740b1ff2669f7f9a0b122c83",
+        "aerial-01": "9b9d64eb70620d6c186bb3fb330b507c6aaf1c1c1b9d43199524ab832905fd4f",
+        "street-02": "afd0ffa948503f735ec6e897b42140508320173b740b1ff2669f7f9a0b122c83"
+      }
+    },
+    "cyberpunk_neon": {
+      "text": "Give the controlled street a dense cyberpunk-night appearance while retaining its recognizable urban structure. Existing facades are clad in dark brushed metal, worn concrete, smoked glass, compact luminous sign panels, and fine exposed utility details. Cyan, magenta, violet, and warm red light sources create localized pools of color and coherent reflections on rain-wet asphalt. Use readable architectural layering, dark window recesses, small illuminated storefront details, and restrained surface wear rather than a uniform neon glow. Vegetation, where present, is lit by the nearby colored lights and remains rooted in its controlled location. A thin atmospheric haze softens distant light sources without hiding foreground depth. The sky is very dark blue. The scene should feel technologically dense, nocturnal, cinematic, and physically grounded, with stable signage, consistent light placement, and believable wet-surface reflections.",
+      "sha256": "3e4a47d90ae526d9f7e8a4ec8202bead238d61bc9bb3f5d4eb85a4c168ab78db",
+      "full_prompt_sha256_by_scene": {
+        "street-01": "16b0c6e532f3e4e30364e943270f77707fe490f02bf4fed9d515efbf6f8f5bd4",
+        "aerial-01": "29449ea4ba5b930a5404539d7a048284ebbab9b76c477bd1c795b038485a777a",
+        "street-02": "16b0c6e532f3e4e30364e943270f77707fe490f02bf4fed9d515efbf6f8f5bd4"
+      }
+    }
+  },
+  "prompt_audit": {
+    "style_instructions_identical_across_scenes": true,
+    "full_prompts_identical_across_scenes": false,
+    "base_prompt_difference": "Only the camera-description first sentence differs: street-level road trajectory versus aerial trajectory.",
+    "camera_description_by_scene": {
+      "street-01": "A cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory.",
+      "aerial-01": "A cinematic, photorealistic urban video filmed by a smoothly moving aerial camera following the supplied trajectory.",
+      "street-02": "A cinematic, photorealistic urban video filmed by a smoothly moving street-level camera following the supplied road trajectory."
+    },
+    "remaining_base_text_identical": true
+  },
+  "verified_stream": {
+    "width": 2560,
+    "height": 1728,
+    "frames": 81,
+    "fps": 16.0
+  },
+  "video_sha256": "8ae22ca890dd5ce8cdf1a8e665c973cb70c158089ae466660d2f4736b16a9081"
+}
