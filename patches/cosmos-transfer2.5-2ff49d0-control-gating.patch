@@ -1,0 +1,77 @@
+diff --git a/cosmos_transfer2/_src/transfer2/networks/minimal_v4_lvg_dit_control_vace.py b/cosmos_transfer2/_src/transfer2/networks/minimal_v4_lvg_dit_control_vace.py
+index 63f3254..1851516 100644
+--- a/cosmos_transfer2/_src/transfer2/networks/minimal_v4_lvg_dit_control_vace.py
++++ b/cosmos_transfer2/_src/transfer2/networks/minimal_v4_lvg_dit_control_vace.py
+@@ -916,9 +916,15 @@ class MinimalV4LVGControlVaceDiT(MiniTrainDITImageContext):
+         data_type: Optional[DataType] = DataType.VIDEO,
+         img_context_emb: Optional[torch.Tensor] = None,
+         control_context_scale: float | torch.Tensor = 1.0,
++        active_zero_control_branches: Optional[Tuple[int, ...]] = None,
+         **kwargs,
+     ) -> torch.Tensor | List[torch.Tensor] | Tuple[torch.Tensor, List[torch.Tensor]]:
+         del kwargs
++        active_zero_control_branches = frozenset(active_zero_control_branches or ())
++        if active_zero_control_branches and self.training:
++            raise ValueError('Activating zero control branches is an inference-only ablation')
++        if any(nc < 0 or nc >= self.num_control_branches for nc in active_zero_control_branches):
++            raise ValueError('Invalid active zero control branch index')
+         assert not (self.training and self.use_cuda_graphs), "CUDA Graphs are supported only for inference"
+         # control branch forward
+         # Get the original shape
+@@ -982,8 +988,12 @@ class MinimalV4LVGControlVaceDiT(MiniTrainDITImageContext):
+                         embedder=self.control_embedder[nc],
+                     )
+                 )
+-                if not control_B_C_T_H_W_i.any():
+-                    control_B_T_H_W_D_i = torch.zeros_like(control_B_T_H_W_D_i)
++                # Keep the embedder connected to autograd for dropped controls.
++                # zeros_like would leave rank-dependent unused FSDP parameters.
++                control_active_B = control_B_C_T_H_W_i.flatten(1).any(dim=1)
++                if nc in active_zero_control_branches:
++                    control_active_B = torch.ones_like(control_active_B)
++                control_B_T_H_W_D_i = control_B_T_H_W_D_i * control_active_B[:, None, None, None, None]
+                 control_B_T_H_W_D.append(control_B_T_H_W_D_i)
+         else:
+             control_B_T_H_W_D, rope_emb_L_1_1_D_for_control, extra_pos_emb_B_T_H_W_D_or_T_H_W_B_D_for_control = (
+@@ -1061,10 +1071,16 @@ class MinimalV4LVGControlVaceDiT(MiniTrainDITImageContext):
+ 
+         if self.num_control_branches > 1:
+             hints = []
+-            has_hint_nc = [c.any() for c in control_B_T_H_W_D]
++            # Null conditions are per sample; other batch members must not activate them.
++            has_hint_B_nc = [c.flatten(1).any(dim=1) for c in control_B_T_H_W_D]
++            # v3 deliberately treats a zero latent as an active branch. Its
++            # residual can depend on noisy x, time and text, even with no seg.
++            for nc in active_zero_control_branches:
++                has_hint_B_nc[nc] = torch.ones_like(has_hint_B_nc[nc])
++            has_hint_nc = [active.any() for active in has_hint_B_nc]
+             for i in range(len(self.control_layers)):
+                 for nc in range(self.num_control_branches):
+-                    if has_hint_nc[nc] or torch.is_grad_enabled():
++                    if getattr(self, "force_control_branch_execution", False) or torch.is_grad_enabled() or has_hint_nc[nc]:
+                         block = getattr(self, f"control_blocks_{nc}")[i]
+                         control_B_T_H_W_D[nc] = block(
+                             c=control_B_T_H_W_D[nc],
+@@ -1075,7 +1091,9 @@ class MinimalV4LVGControlVaceDiT(MiniTrainDITImageContext):
+                             adaln_lora_B_T_3D=adaln_lora_B_T_3D_for_control,
+                             extra_per_block_pos_emb=extra_pos_emb_B_T_H_W_D_or_T_H_W_B_D_for_control,
+                         )
+-                        control_B_T_H_W_D[nc] = control_B_T_H_W_D[nc] * has_hint_nc[nc]
++                        hint = control_B_T_H_W_D[nc]
++                        mask_shape = [1] * (hint.ndim - 5) + [B, 1, 1, 1, 1]
++                        control_B_T_H_W_D[nc] = hint * has_hint_B_nc[nc].view(mask_shape)
+                 if self.use_after_proj_for_multi_branch:
+                     # Normalize activations based on number of active branches
+                     num_active_branches = sum(has_hint_nc)
+@@ -1083,6 +1101,11 @@ class MinimalV4LVGControlVaceDiT(MiniTrainDITImageContext):
+                     hints.append(self.after_proj[i](control_B_T_H_W_D_concat))
+             if not self.use_after_proj_for_multi_branch:
+                 weight_maps_scalar_or_B_T_H_W_D = _get_control_weight(control_context_scale)
++                observer = getattr(self, 'control_branch_observer', None)
++                if observer is not None:
++                    # Optional inference diagnostics, after null gating and
++                    # immediately before the exact weighted branch sum.
++                    observer(control_B_T_H_W_D, weight_maps_scalar_or_B_T_H_W_D)
+                 control_B_T_H_W_D_sum = sum([c * w for c, w in zip(control_B_T_H_W_D, weight_maps_scalar_or_B_T_H_W_D)])
+                 hints = torch.unbind(control_B_T_H_W_D_sum)[:-1]  # list of layerwise control modulations
+                 control_context_scale = 1.0  # already scaled hints by control_context_scale
