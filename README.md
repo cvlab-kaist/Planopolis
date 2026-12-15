@@ -91,11 +91,9 @@ If you find this work useful, please cite the [paper](https://arxiv.org/abs/2612
 
 ```bibtex
 @article{kim2026planopolis,
-  title = {Planopolis: From a Single Layout to a Realistic 3D Urban World},
-  author = {Sangoh Kim and Jinhyeok Choi and Soojong Jeon and Youngjin Shin and
-            Yoonchan Kim and Namwoo Kim and Donghyun Yoon and Yoonjin Yoon and
-            Seungryong Kim},
-  journal = {arXiv preprint arXiv:2612.16851},
-  year = {2026}
+  title={Planopolis: From a Single Layout to a Realistic 3D Urban World},
+  author={Kim, Sangoh and Choi, Jinhyeok and Jeon, Soojong and Shin, Youngjin and Kim, Yoonchan and Kim, Namwoo and Yoon, Donghyun and Yoon, Yoonjin and Kim, Seungryong},
+  journal={arXiv preprint arXiv:2612.16851},
+  year={2026}
 }
 ```
